@@ -3,8 +3,9 @@
 ### Food
 
 Blue Sky Stewardship, under MIST, is a 501(c)3 certified organization
-and, whith enough lead-time, qualified to get event donations from
-many of the businesses around town. If we can swarm the on-the-ground footwork.
+and, with enough lead-time, qualified to get event donations from
+many of the businesses around town. If we can swarm the on-the-ground
+footwork.
 
 Business around town get called daily asking for donations, so better
 to visit the business in person. If you visit any of the following
@@ -14,11 +15,11 @@ up!
 
 Feel free to add businesses that we should approach.
 
-* [x] Good Food Store - Stopped there and filled out a form for $50-$100 gift card for condements and such. - Will
+* [x] Good Food Store - Stopped there and filled out a form for $50-$100 gift card for condiments and such. - Will
 * [x] Kip Courvill. Grass Fed, Grass Finished Beef - Will
 * [x] Blue Sky Stewardship, vegetables and dried fruit - Will
 * [ ] Le Petit - bread
-* [ ] Break Expresso - this is a Hackathon! We're gonna need some caffeen.
+* [ ] Break Expresso - this is a Hackathon! We're gonna need some caffeine.
 * [ ] Butterfly Herbs - not everyone drinks coffee.
 
 
