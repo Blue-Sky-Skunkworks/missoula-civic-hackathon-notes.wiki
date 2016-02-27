@@ -1,6 +1,8 @@
 ## Projects for Hackathons
 
-### Managing the Urban Forest :evergreen_tree: :deciduous_tree:
+### Managing the Urban Forest
+
+:evergreen_tree: :deciduous_tree:
 
 The urban forests of most US cities are in serious decline and most of
 the citizens of these towns are truly unaware of the future of their
@@ -9,7 +11,9 @@ bring civic involvement back to the urban forest.
 
 -- Will Halliburton
 
-### Time Bank :gift:
+### Time Bank
+
+:hourglass: :dollar: :gift: :gift_heart:
 
 The Missoula Time Bank could use an app. An alternative currency that
 gives equal value towards the often-times underrated services such as
@@ -18,7 +22,9 @@ directly for the good of other people without all the modern
 "conveniences" such as pointed-haired bosses, federal reserve notes,
 and TPS Reports.
 
-### Interactive Trail Map :bike: :mountain_bicyclist: :feet:
+### Interactive Trail Map
+
+:bike: :mountain_bicyclist: :feet:
 
 An interactive map of all the bike and hiking trails in the
 surrounding area. Could be chock full of useful information such as
@@ -59,7 +65,9 @@ surrounding area. Could be chock full of useful information such as
   expends its own last energy on its own destruction.
 
 
-### Pesticide Spraying Map :skull:
+### Pesticide Spraying Map
+
+:skull: :earth_americas:
 
 Glyphosate has been recently classified as a carcinogen by the World
 Health Organization and there are numerous reasons to question its
@@ -80,7 +88,7 @@ poisoning the soil, our bodies, or the earth.
 
 ### Illustrative Agricultural Land Development Map
 
-:ram: :cow2: :pig2: :apple: :cherries: :pear: :honey_pot:
+:sheep: :ram: :horse: :cow2: :pig2: :goat: :rabbit2: :apple: :pear: :eggplant: :melon: :grapes: :cherries: :chestnuts: :mushroom: :herb: :honey_pot:
 
 The development of agricultural land around Missoua has been a hot
 topic lately. Let's build an interactive map of Missoula's
@@ -89,7 +97,9 @@ land has been turned into housing developments and how much more is to
 be lost under the current plans and the various proposed plans.
 
 
-### A Lyft/Uber style application for Pedicabs and Cargo Bikes :bike: :package:
+### A Lyft/Uber style application for Pedicabs and Cargo Bikes
+
+:bike: :package:
 
 With the recent changes in the Montana laws with regards to taxi cabs,
 new information companies such as Uber and Lyft can now move into this
