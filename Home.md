@@ -15,7 +15,7 @@ If you are git savvy, you can
 and push markdown text commits to your heart's contents.
 
 
-* [[Hackathons Around the World][Hackathons-Around-The-World]]
+* [[Hackathons Around the World]]
 
 
 * [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
