@@ -14,12 +14,13 @@ If you are git savvy, you can
 
 and push markdown text commits to your heart's contents.
 
-
-* [[Hackathons Around the World]]
-
+* [[Hackathons]]
+* [[Datasets]]
+* [[Projects]]
+* [[Sponsorship]]]
 
 * [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
-* :computer: [Emoji Cheat Sheet](http://www.emoji-cheat-sheet.com/) :evergreen_tree:
+* [Emoji Cheat Sheet](http://www.emoji-cheat-sheet.com/) :evergreen_tree:
 * [More Github Wiki Help](https://help.github.com/categories/wiki/)
 
 
