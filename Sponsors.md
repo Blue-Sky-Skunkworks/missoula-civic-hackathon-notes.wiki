@@ -26,7 +26,7 @@ Feel free to add businesses that we should approach.
 ### Capital
 
 * [x] Phillis J. Washington Foundation, $500
-
+[[https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/images/sponsors/WC.png]]
 
 ### Services
 
