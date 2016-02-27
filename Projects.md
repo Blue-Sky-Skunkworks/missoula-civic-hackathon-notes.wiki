@@ -2,10 +2,10 @@
 
 ### Managing the Urban Forest
 
-The urban forests of most US cities are in serious decline and the
-citzens of these towns are unaware of the future of their beloved
-trees. I would like to build an open-source application to bring civic
-involvement back to the urban forest.
+The urban forests of most US cities are in serious decline and most of
+the citizens of these towns are truly unaware of the future of their
+beloved trees. I would like to build an open-source application to
+bring civic involvement back to the urban forest.
 
 - Will Halliburton
 
@@ -15,6 +15,71 @@ The Missoula Time Bank could use an app. An alternative currency that
 gives equal value towards the often-times underrated services such as
 child, elderly, and disabled care and facilitates people working
 directly for the good of other people without all the modern
-"convieniences" such as bosses, currency, and TPS Reports.
+"conveniences" such as pointed-haired bosses, federal reserve notes,
+and TPS Reports.
 
+### Interactive Trail Map
+
+An interactive map of all the bike and hiking trails in the
+surrounding area. Could be chock full of useful information such as
+
+  + a social element to schedule group outings
+  + a dating element, tinder style, to meet up for bike rides and nature walks
+  + a fitness element, to track your distances and routines
+  + leash regulations, dog runs
+  + hours
+  + parking
+  + warnings for recent pesticide spraying
+
+  As an aside, I have a story here. A few years ago I went up to the
+  Rattlesnake trail-head to hike and the US Forest Service service, in
+  their own way of "saving" the forest, had closed off the parking lot
+  to spray the trees along the walking and bikings trails with
+  carbaryle, known by the EPA as
+  ["likely to be carcinogenic to humans"](http://npic.orst.edu/factsheets/carbgen.pdf). I
+  questioned the forest service employee about it and she assured me
+  of it's safety
+
+     "Oh, don't worry, they use it in our food supply."
+
+  "Our" being the United Sates and Mexico, as carbarly use has been
+  banned in Europe and abroad for quite some while. Carcinogenic and
+  toxic to pollinators, [especially bees](http://extoxnet.orst.edu/pips/carbaryl.htm).
+
+  If anything, the science says its persistent for at least a week in
+  the environment.
+
+  So I go back to the trail-head the next day and not a trace that the
+  forest service was there the day before spraying and not a trace the
+  trees that I and the many other people that day walked next to had a
+  small film of a known poison slowly diffusing into the environment
+  before it begins to break down. And by "break down", aren't we really
+  just talking about the poison doing it's job - killing life as it
+  expends its own last energy on its own destruction.
+
+
+### Pesticide Spraying Map
+
+Glyphosate has been recently classified as a carcinogen by the World
+Health Organization and there are numerous reasons to question its
+further dispersal into populated environments or food supplies when
+safer alternatives are available. Many cities, such as Dalarago CO,
+had adopted no-spray parks and public spaces, and achieve the same
+"weed" management with civic volunteers. If citizens concerned about
+the spraying of public spaces with known toxins were informed of the
+locations and schedules of the spraying they would be more inclined to
+act toward their mitigation. At the same time as this could be
+considered inciting confrontation with the spraying "authorities", we
+can turn that aside and bring the sprayers into the fold and turn the
+"spraying" map into a "needing weeding" map and get the job done
+cooperatively without poisoning the soil, our bodies, or the earth.
+
+
+### Agricultural Land Development Illustration
+
+The development of agricultural land around Missoua has been a hot
+topic lately. Let's build an interactive map of Missoula's
+agricultural past, present, and possible futures. How much fertile
+land has been turned into housing developments and how much more is to
+be lost under the current plans and the various proposed plans.
 
