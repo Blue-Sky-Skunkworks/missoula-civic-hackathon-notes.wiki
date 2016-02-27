@@ -1,6 +1,6 @@
 ## Projects for Hackathons
 
-### Managing the Urban Forest
+### Managing the Urban Forest :evergreen_tree: :deciduous_tree:
 
 The urban forests of most US cities are in serious decline and most of
 the citizens of these towns are truly unaware of the future of their
@@ -9,7 +9,7 @@ bring civic involvement back to the urban forest.
 
 -- Will Halliburton
 
-### Time Bank
+### Time Bank :gift:
 
 The Missoula Time Bank could use an app. An alternative currency that
 gives equal value towards the often-times underrated services such as
@@ -18,7 +18,7 @@ directly for the good of other people without all the modern
 "conveniences" such as pointed-haired bosses, federal reserve notes,
 and TPS Reports.
 
-### Interactive Trail Map
+### Interactive Trail Map :bike: :mountain_bicyclist: :feet:
 
 An interactive map of all the bike and hiking trails in the
 surrounding area. Could be chock full of useful information such as
@@ -59,7 +59,7 @@ surrounding area. Could be chock full of useful information such as
   expends its own last energy on its own destruction.
 
 
-### Pesticide Spraying Map
+### Pesticide Spraying Map :skull:
 
 Glyphosate has been recently classified as a carcinogen by the World
 Health Organization and there are numerous reasons to question its
@@ -78,7 +78,7 @@ a "needing weeding" map and get the job done cooperatively without
 poisoning the soil, our bodies, or the earth.
 
 
-### Illustrative Agricultural Land Development Map
+### Illustrative Agricultural Land Development Map :ram: :cow2: :pig2: :apple: :cherries: :pear: :honey_pot:
 
 The development of agricultural land around Missoua has been a hot
 topic lately. Let's build an interactive map of Missoula's
@@ -87,7 +87,7 @@ land has been turned into housing developments and how much more is to
 be lost under the current plans and the various proposed plans.
 
 
-### A Lyft/Uber style application for Pedicabs and Cargo Bikes
+### A Lyft/Uber style application for Pedicabs and Cargo Bikes :bike:
 
 With the recent changes in the Montana laws with regards to taxi cabs,
 new information companies such as Uber and Lyft can now move into this
