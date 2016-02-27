@@ -88,7 +88,7 @@ poisoning the soil, our bodies, or the earth.
 
 ### Illustrative Agricultural Land Development Map
 
-:sheep: :ram: :horse: :cow2: :pig2: :goat: :rabbit2: :apple: :pear: :eggplant: :melon: :grapes: :cherries: :chestnuts: :mushroom: :herb: :honey_pot:
+:sheep: :ram: :horse: :cow2: :pig2: :goat: :rabbit2: :apple: :pear: :eggplant: :melon: :grapes: :cherries: :chestnut: :mushroom: :herb: :honey_pot:
 
 The development of agricultural land around Missoua has been a hot
 topic lately. Let's build an interactive map of Missoula's
