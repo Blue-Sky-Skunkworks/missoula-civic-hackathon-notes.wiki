@@ -24,7 +24,7 @@ and TPS Reports.
 
 ### Interactive Trail Map
 
-:bike: :mountain_bicyclist: :feet:
+:bike: :mountain_bicyclist: :runner: :couple: :family:
 
 An interactive map of all the bike and hiking trails in the
 surrounding area. Could be chock full of useful information such as
@@ -99,7 +99,7 @@ be lost under the current plans and the various proposed plans.
 
 ### A Lyft/Uber style application for Pedicabs and Cargo Bikes
 
-:bike: :package:
+:bike: :package: :pizza: :apple:
 
 With the recent changes in the Montana laws with regards to taxi cabs,
 new information companies such as Uber and Lyft can now move into this
