@@ -1,4 +1,4 @@
-## Editing this Wiki
+## Editing This Wiki
 
 "edit" any page to see how it is constructed.
 
