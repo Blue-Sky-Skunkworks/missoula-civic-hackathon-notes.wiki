@@ -26,7 +26,7 @@ and TPS Reports.
 
 ### Interactive Trail Map
 
-:bike: :mountain_bicyclist: :runner: :couple: :family:
+:bike: :mountain_bicyclist: :runner: :couple_with_heart: :family: :
 
 An interactive map of all the bike and hiking trails in the
 surrounding area. Could be chock full of useful information such as

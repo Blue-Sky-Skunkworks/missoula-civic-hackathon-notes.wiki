@@ -1,11 +1,10 @@
 ## Sponsorship for the 2016 Missoula Civic Hackathon
 
-### Food
+### Food :meat_on_bone: :stew: :bread: :coffee: :tea: :apple:
 
 Blue Sky Stewardship, under MIST, is a 501(c)3 certified organization
-and, with enough lead-time, qualified to get event donations from
-many of the businesses around town. If we can swarm the on-the-ground
-footwork.
+and, with enough lead-time, qualified to get event donations from many
+businesses around town. If we can swarm the on-the-ground footwork.
 
 Business around town get called daily asking for donations, so better
 to visit the business in person. If you visit any of the following
@@ -23,12 +22,12 @@ Feel free to add businesses that we should approach.
 * [ ] Butterfly Herbs - not everyone drinks coffee.
 
 
-### Capital
+### Capital :heavy_dollar_sign:
 
 * [x] Phillis J. Washington Foundation, $500
 [[https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/images/sponsors/WC.png]]
 
-### Services
+### Services :computer:
 
 * [ ] Submittable
 * [ ] Code for America
