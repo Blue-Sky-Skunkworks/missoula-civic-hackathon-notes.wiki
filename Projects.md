@@ -7,7 +7,7 @@ the citizens of these towns are truly unaware of the future of their
 beloved trees. I would like to build an open-source application to
 bring civic involvement back to the urban forest.
 
-- Will Halliburton
+-- Will Halliburton
 
 ### Time Bank
 
