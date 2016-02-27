@@ -1,7 +1,26 @@
 ## Welcome to the Missoula Civic Hackathon wiki!
 
-This is a shared notebook for ideas related to Civic Hackathons and the Upcoming 2016 Missoula Civic Hackathon.
+This is a shared notebook for ideas related to Civic Hackathons and
+the Upcoming 2016 Missoula Civic Hackathon.
+
+Contributing to the wiki is one good way for us all to move this
+forward collaboratively.
+
+As this is a wiki, add any pages you'd like to see.
+
+If you are git savvy, you can
+
+    git clone git@github.com:Blue-Sky-Skunkworks/missoula-civic-hackathon-notes.wiki.git
+
+and push markdown text commits to your heart's contents.
+
+
+* [[Hackathons Around the World][Hackathons]]
+
 
 * [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
+* :computer: [Emoji Cheat Sheet](http://www.emoji-cheat-sheet.com/) :evergreen_tree;
+* [More Github Wiki Help](https://help.github.com/categories/wiki/)
+
 
 
