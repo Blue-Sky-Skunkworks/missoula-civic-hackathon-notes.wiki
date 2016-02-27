@@ -75,7 +75,7 @@ can turn that aside and bring the sprayers into the fold and turn the
 cooperatively without poisoning the soil, our bodies, or the earth.
 
 
-### Agricultural Land Development Illustration
+### Illustrative Agricultural Land Development Map
 
 The development of agricultural land around Missoua has been a hot
 topic lately. Let's build an interactive map of Missoula's
