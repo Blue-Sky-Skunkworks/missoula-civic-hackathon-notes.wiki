@@ -34,8 +34,8 @@ surrounding area. Could be chock full of useful information such as
   As an aside, I have a story here. A few years ago I went up to the
   Rattlesnake trail-head to hike and the US Forest Service service, in
   their own way of "saving" the forest, had closed off the parking lot
-  to spray the trees along the walking and bikings trails with
-  carbaryle, known by the EPA as
+  to spray the trees along the walking and bike trails with carbaryl,
+  known by the EPA as
   ["likely to be carcinogenic to humans"](http://npic.orst.edu/factsheets/carbgen.pdf). I
   questioned the forest service employee about it and she assured me
   of it's safety
@@ -63,16 +63,18 @@ surrounding area. Could be chock full of useful information such as
 Glyphosate has been recently classified as a carcinogen by the World
 Health Organization and there are numerous reasons to question its
 further dispersal into populated environments or food supplies when
-safer alternatives are available. Many cities, such as Dalarago CO,
-had adopted no-spray parks and public spaces, and achieve the same
-"weed" management with civic volunteers. If citizens concerned about
-the spraying of public spaces with known toxins were informed of the
-locations and schedules of the spraying they would be more inclined to
-act toward their mitigation. At the same time as this could be
-considered inciting confrontation with the spraying "authorities", we
-can turn that aside and bring the sprayers into the fold and turn the
-"spraying" map into a "needing weeding" map and get the job done
-cooperatively without poisoning the soil, our bodies, or the earth.
+safer alternatives are available. Some cities such as
+[Durango CO](http://www.alternet.org/environment/chemical-free-park-sounds-wonderful-idea-heres-what-one-town-discovered-when-it-tried-do),
+have adopted "chemical-free" parks and public spaces, and achieve the
+same "weed" management with civic volunteers and natural weed control
+methods. If citizens concerned about the spraying of public spaces
+with known toxins were informed of the locations and schedules of the
+spraying they would be more inclined to act toward their
+mitigation. At the same time as this could be considered inciting
+confrontation with the spraying "authorities", we can turn that aside
+and bring the sprayers into the fold and turn the "spraying" map into
+a "needing weeding" map and get the job done cooperatively without
+poisoning the soil, our bodies, or the earth.
 
 
 ### Illustrative Agricultural Land Development Map
