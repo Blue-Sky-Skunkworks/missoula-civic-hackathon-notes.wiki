@@ -8,8 +8,8 @@ forward collaboratively.
 
 Help contribute to our survey of what other [[Hackathons]] have done
 and are doing. Share some [[Datasets]] that could be useful. Check out
-the proposed and add new [[Projects]]. And see who our [[Sponsors]] are
-and help in recruiting more.
+the proposed [[Projects]] and suggest a new one. And see who our
+[[Sponsors]] are and help in recruiting some more.
 
 As this is a wiki, add any pages you'd like to see.
 
