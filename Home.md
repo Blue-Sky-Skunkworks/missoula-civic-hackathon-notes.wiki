@@ -6,6 +6,11 @@ the Upcoming 2016 Missoula Civic Hackathon.
 Contributing to the wiki is one good way for us all to move this
 forward collaboratively.
 
+Help contribute to our survey of what other [[Hackathons]] have done
+and are doing. Share some [[Datasets]] that could be useful. Check out
+the proposed and add new [[Projects]]. And see who our [[Sponsors]] are
+and help in recruiting more.
+
 As this is a wiki, add any pages you'd like to see.
 
 If you are git savvy, you can
@@ -13,13 +18,6 @@ If you are git savvy, you can
     git clone git@github.com:Blue-Sky-Skunkworks/missoula-civic-hackathon-notes.wiki.git
 
 and push markdown text commits to your heart's contents.
-
-### Index
-
-* [[Hackathons]]
-* [[Datasets]]
-* [[Projects]]
-* [[Sponsors]]
 
 ### Editing this Wiki
 
