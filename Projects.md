@@ -17,10 +17,10 @@ bring civic involvement back to the urban forest.
 
 :hourglass: :dollar: :gift: :gift_heart:
 
-The Missoula Time Bank could use an app. An alternative currency that
-gives equal value towards the often-times underrated services such as
-child, elderly, and disabled care and facilitates people working
-directly for the good of other people without all the modern
+The Missoula Time Bank could use a flashy app. An alternative currency
+that gives equal value towards the often-times underrated services
+such as child, elderly, and disabled care and facilitates people
+working directly for the good of other people without all the modern
 "conveniences" such as pointed-haired bosses, federal reserve notes,
 and TPS Reports.
 
