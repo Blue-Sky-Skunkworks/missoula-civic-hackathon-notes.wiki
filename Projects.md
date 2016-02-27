@@ -26,6 +26,7 @@ surrounding area. Could be chock full of useful information such as
   + a social element to schedule group outings
   + a dating element, tinder style, to meet up for bike rides and nature walks
   + a fitness element, to track your distances and routines
+  + bike tour camping
   + leash regulations, dog runs
   + hours
   + parking
