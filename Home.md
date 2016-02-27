@@ -1,3 +1,5 @@
+[[https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/images/missoula-civic-hackathon-logo-1-small.png]]
+
 ## Welcome to the Missoula Civic Hackathon wiki!
 
 This is a shared notebook for ideas related to Civic Hackathons and
