@@ -14,8 +14,7 @@ up!
 
 Feel free to add businesses that we should approach.
 
-* [x] Good Food Store
-  Stopped there and filled out a form for $50-$100 gift card for condements and such. - Will
+* [x] Good Food Store - Stopped there and filled out a form for $50-$100 gift card for condements and such. - Will
 * [x] Kip Courvill. Grass Fed, Grass Finished Beef - Will
 * [x] Blue Sky Stewardship, vegetables and dried fruit - Will
 * [ ] Le Petit - bread
