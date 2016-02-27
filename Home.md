@@ -13,11 +13,6 @@ the proposed [[Projects]] and suggest a new one. And see who our
 
 As this is a wiki, add any pages you'd like to see.
 
-If you are git savvy, you can
-
-    git clone git@github.com:Blue-Sky-Skunkworks/missoula-civic-hackathon-notes.wiki.git
-
-and push markdown text commits to your heart's contents.
 
 ### Editing this Wiki
 
@@ -31,5 +26,10 @@ Links to other pages are simply
 * [Emoji Cheat Sheet](http://www.emoji-cheat-sheet.com/) :evergreen_tree:
 * [More Github Wiki Help](https://help.github.com/categories/wiki/)
 
+If you are git savvy, you can
+
+    git clone git@github.com:Blue-Sky-Skunkworks/missoula-civic-hackathon-notes.wiki.git
+
+and push markdown text commits to your heart's contents.
 
 
