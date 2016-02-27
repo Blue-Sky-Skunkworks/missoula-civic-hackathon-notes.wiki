@@ -78,7 +78,9 @@ a "needing weeding" map and get the job done cooperatively without
 poisoning the soil, our bodies, or the earth.
 
 
-### Illustrative Agricultural Land Development Map :ram: :cow2: :pig2: :apple: :cherries: :pear: :honey_pot:
+### Illustrative Agricultural Land Development Map
+
+:ram: :cow2: :pig2: :apple: :cherries: :pear: :honey_pot:
 
 The development of agricultural land around Missoua has been a hot
 topic lately. Let's build an interactive map of Missoula's
@@ -87,13 +89,13 @@ land has been turned into housing developments and how much more is to
 be lost under the current plans and the various proposed plans.
 
 
-### A Lyft/Uber style application for Pedicabs and Cargo Bikes :bike:
+### A Lyft/Uber style application for Pedicabs and Cargo Bikes :bike: :package:
 
 With the recent changes in the Montana laws with regards to taxi cabs,
 new information companies such as Uber and Lyft can now move into this
 space. If the big guys can do it with cars and trucks, we can do a
 more efficient job with bikes for many trip distances. We can build an
-Uber like app for human-powered people and cargo transportation around
-town.
+Uber like app for human-powered people, food, and cargo transportation
+around town.
 
 
