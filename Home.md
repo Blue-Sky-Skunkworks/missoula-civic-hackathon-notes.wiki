@@ -15,11 +15,11 @@ If you are git savvy, you can
 and push markdown text commits to your heart's contents.
 
 
-* [[Hackathons Around the World][Hackathons]]
+* [[Hackathons Around the World][Hackathons-Around-The-World]]
 
 
 * [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
-* :computer: [Emoji Cheat Sheet](http://www.emoji-cheat-sheet.com/) :evergreen_tree;
+* :computer: [Emoji Cheat Sheet](http://www.emoji-cheat-sheet.com/) :evergreen_tree:
 * [More Github Wiki Help](https://help.github.com/categories/wiki/)
 
 
