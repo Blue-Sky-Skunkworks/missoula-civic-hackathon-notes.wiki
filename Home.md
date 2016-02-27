@@ -1,4 +1,4 @@
-[[https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/images/missoula-civic-hackathon-logo-1-small.png]]
+[[https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/images/missoula-civic-hackathon-logo-1.png]]
 
 ## Welcome to the Missoula Civic Hackathon wiki!
 
