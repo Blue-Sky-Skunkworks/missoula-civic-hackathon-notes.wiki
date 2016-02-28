@@ -105,10 +105,11 @@ us at <info@blueskystewardship.org>.
 
 ABOUT BLUE SKY STEWARDSHIP: Blue Sky Stewardship
 <http://blueskystewardship.org> is a local food non-profit focused on
-finding and demonstrating solutions to Missoula's food production,
-distribution, and waste systems. Blue Sky Stewardship is supported by
-the High Stakes Foundation, the Montana Institute for Sustainable
-Transportation, generous private donors, and a team of volunteers.
+researching and demonstrating solutions to Missoula's food production,
+processing, distribution, and waste systems. Blue Sky Stewardship is
+supported by the High Stakes Foundation, the Montana Institute for
+Sustainable Transportation, generous private donors, and a team of
+volunteers.
 
 
 
