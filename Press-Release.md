@@ -37,7 +37,14 @@ time having fun, learning much, and making friends, is truly valuable
 and often-times rarely experienced." says William Halliburton who
 attended Spokane SpoCode Civic Hackathon 2014.
 
-<< TODO add two more quotes >>
+"Although I am not a computer programmer, I love the idea of working
+with fellow Missoulians to accomplish something for this great city
+that will serve not just this locality but potentially localities all
+over. If we can solve a problem here, who's to say that it can't at
+the very least be tested in other cities." says community member Luke
+Robinson.
+
+<< TODO add one more quotes >>
 
 Why attend a Civic Hackathon Event?
 
@@ -60,9 +67,14 @@ When and where is it?
 
 The detailed Missoula Civic Hackathon Schedule can be found online at
 <http://missoulacivichackathon/>. The hours of the event are Saturday,
-March 26, 2016 from 9:00 a.m. to 6:00 p.m Sunday, March 27.  It will
-be held on the University of Montana Campus at the Phillis
-J. Washington Education Center, 32 Campus Drive, Missoula, Montana 59812.
+March 26, 2016 from 9:00 a.m. through the night to 6:00 p.m Sunday,
+March 27.  It will be held on the University of Montana Campus at the
+Phillis J. Washington Education Center, 32 Campus Drive, Missoula,
+Montana 59812.
+
+What Are Other Civic Hackathons Accomplishing?
+
+<< add in some descriptions of current and past hackathon projects >>
 
 How can I sign up?
 
@@ -83,8 +95,9 @@ at the event is locally grown, grass-fed and grass-finished.
 About our local sponsors:
 
 Thanks to our local sponsors the Washington Companies, Phillis
-J. Washington Foundation, << NORA >> , Blue Sky Stewardship,
-<< CODE SCHOOL>>, and the University of Montana.
+J. Washington Foundation, Moonlight Kitchens, Nora McDougall-Collins
+Cartering , Blue Sky Stewardship, Montana Code School, and the
+University of Montana.
 
 Sponsorship opportunities still available, please contact
 us at <info@blueskystewardship.org>.
@@ -93,7 +106,7 @@ ABOUT BLUE SKY STEWARDSHIP: Blue Sky Stewardship
 <http://blueskystewardship.org> is a local food non-profit focused on
 finding and demonstrating solutions to Missoula's food production,
 distribution, and waste systems. Blue Sky Stewardship is supported by
-the High Stake Foundation, the Montana Institute for Sustainable
+the High Stakes Foundation, the Montana Institute for Sustainable
 Transportation, generous private donors, and a team of volunteers.
 
 
