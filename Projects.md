@@ -1,6 +1,6 @@
 [[https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/images/missoula-civic-hackathon-logo-1-small.png]]
 
-## Proposed Projects for The Missoula Civic Hackathon
+## Potential Projects for The Missoula Civic Hackathon
 
 ### Managing the Urban Forest
 
@@ -50,7 +50,7 @@ surrounding area. Could be chock full of useful information such as
      "Oh, don't worry, they use it in our food supply."
 
   "Our" being the United Sates and Mexico, as carbarly use has been
-  banned in Europe and abroad for quite some while. Carcinogenic and
+  banned in Europe and abroad for quite some time. Carcinogenic and
   toxic to pollinators, [especially bees](http://extoxnet.orst.edu/pips/carbaryl.htm).
 
   If anything, the science says its persistent for at least a week in
