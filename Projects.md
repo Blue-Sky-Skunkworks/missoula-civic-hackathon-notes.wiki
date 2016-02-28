@@ -24,7 +24,7 @@ and TPS Reports.
 
 ### Interactive Trail Map
 
-:bike: :mountain_bicyclist: :runner: :couple_with_heart: :family: :
+:bike: :mountain_bicyclist: :runner: :couple_with_heart: :family:
 
 An interactive map of all the bike and hiking trails in the
 surrounding area. Could be chock full of useful information such as
@@ -45,7 +45,7 @@ surrounding area. Could be chock full of useful information such as
   known by the EPA as
   ["likely to be carcinogenic to humans"](http://npic.orst.edu/factsheets/carbgen.pdf). I
   questioned the forest service employee about it and she assured me
-  of it's safety
+  of it's safety.
 
      "Oh, don't worry, they use it in our food supply."
 
