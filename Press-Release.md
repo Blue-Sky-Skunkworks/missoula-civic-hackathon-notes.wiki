@@ -56,12 +56,13 @@ Why attend a Civic Hackathon Event?
 
 How is it done?
 
-Beginning with an open-spaces conference on Saturday morning,
-attendees bring their best ideas and inspire others to join their
-team. Over Saturday and Sunday teams focus on developing solutions,
-validating their ideas, and building a working prototype. On Sunday
-evening teams demo their prototypes and receive valuable feedback from
-a panel of experts.
+Beginning with an
+[open space technology](https://en.wikipedia.org/wiki/Open_Space_Technology)
+unconference on Saturday morning, attendees bring their best ideas and
+inspire others to join their team. Over Saturday and Sunday teams
+focus on developing solutions, validating their ideas, and building a
+working prototype. On Sunday evening teams demo their prototypes and
+receive valuable feedback from a panel of experts.
 
 When and where is it?
 
