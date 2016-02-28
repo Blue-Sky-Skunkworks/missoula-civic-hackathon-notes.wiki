@@ -109,3 +109,20 @@ Uber like app for human-powered people, food, and cargo transportation
 around town.
 
 
+### Home Energy Usage Calculator
+
+:house: :office: :school: :church: :fire: :shower: :toilet: :bath: :pizza: :apple: :beer: :wine_glass:
+
+A web app that lets you enter your housing information, energy bills,
+etc. and it calculates the amount of energy the house is using, and
+therefore also the pollution to the environment required to support
+the homeowners lifestyle, the extent of which they are probably
+unaware. Numerous solutions to reduce usage can be suggested such as
+tree planting for winter wind protection and summer shade, with
+estimation of the energy saved for each suggestion. With geolocation,
+we provide a comparison with the surrounding neighboors on a
+leader-board and turn 'Keeping up with the Jones' from a destructive
+impuse into a beneficial one.
+
+
+
