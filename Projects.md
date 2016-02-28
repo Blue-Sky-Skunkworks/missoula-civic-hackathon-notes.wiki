@@ -1,6 +1,6 @@
 [[https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/images/missoula-civic-hackathon-logo-1-small.png]]
 
-## Projects for Hackathons
+## Proposed Projects for The Missoula Civic Hackathon
 
 ### Managing the Urban Forest
 
