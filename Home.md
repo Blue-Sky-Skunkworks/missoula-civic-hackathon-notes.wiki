@@ -20,4 +20,4 @@ you'd like to see.
 
 Happy Hacking!
 
---- The Missoula Civic Hackathon Team
+--- [The Missoula Civic Hackathon Team](mailto:info@blueskystewardship.org)
