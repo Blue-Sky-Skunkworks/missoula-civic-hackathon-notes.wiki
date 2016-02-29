@@ -1,5 +1,20 @@
 ## Sponsorship for the 2016 Missoula Civic Hackathon
 
+### Sponsorship Opportunities
+
+There is always room for more sponsors for this event. If you have a
+business that would like to be part of helping this event please send
+an email to
+
+[William Halliburton](mailto:will@blueskystewardship.org)
+
+with your proposition.
+
+We are still in need of sponsors for prizes. If you have a techinical
+service to bring to the table, you can offer a prize for the best use
+of that service. Get a cool app using your service in the public eye
+and help out the hackathon.
+
 ### Food :meat_on_bone: :stew: :bread: :coffee: :tea: :apple:
 
 Blue Sky Stewardship, under MIST, is a 501(c)3 certified organization
