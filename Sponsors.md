@@ -27,8 +27,10 @@ up!
 Feel free to add businesses that we should approach.
 
 * [x] Good Food Store - Stopped there and filled out a form for $50-$100 gift card for condiments and such. - Will
+[[https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/images/sponsors/GFS.png]]
 * [x] Kip Courvill. Grass Fed, Grass Finished Beef - Will
 * [x] Blue Sky Stewardship, vegetables and dried fruit - Will
+[[https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/images/sponsors/BSS.png]]
 * [ ] Le Petit - bread
 * [ ] Break Expresso - this is a Hackathon! We're gonna need some caffeine.
 * [ ] Butterfly Herbs - not everyone drinks coffee.
