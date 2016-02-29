@@ -18,4 +18,6 @@ and budgets.
 As this is a wiki, learn about [[Editing This Wiki]] and add any pages
 you'd like to see.
 
+Happy Hacking!
 
+--- The Missoula Civic Hackathon Team
