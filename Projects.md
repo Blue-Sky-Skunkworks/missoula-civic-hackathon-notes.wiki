@@ -36,6 +36,7 @@ surrounding area. Could be chock full of useful information such as
   + leash regulations, dog runs
   + hours
   + parking
+  + alerts / warnings / locations for recent animal (bear) sightings
   + warnings for recent pesticide spraying
 
   As an aside, I have a story here. A few years ago I went up to the
@@ -125,4 +126,14 @@ leader-board and turn 'Keeping up with the Jones' from a destructive
 impuse into a beneficial one.
 
 
+### School - Parent Notification / Communications
 
+:house: :office: :school: :family:
+
+We get emails, phone calls, and text messages from MPS, but it could
+be more useful to have a (mobile) web service and/or app that could
+provide 2-way notification if/when appropriate.  If this caught on
+well for elementary schools, perhaps it could also be extended to
+Missoula pre-schools and/or other after-school programs, so unify /
+simplify how parents notify teachers of illness or other absences,
+etc.
