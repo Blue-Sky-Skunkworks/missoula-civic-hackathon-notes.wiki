@@ -27,7 +27,6 @@ up!
 Feel free to add businesses that we should approach.
 
 * [x] Good Food Store - Stopped there and filled out a form for $50-$100 gift card for condiments and such. - Will
-
 [[https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/images/sponsors/GFS.gif]]
 * [x] Kip Courvill. Grass Fed, Grass Finished Beef - Will
 * [x] Blue Sky Stewardship, vegetables and dried fruit - Will
