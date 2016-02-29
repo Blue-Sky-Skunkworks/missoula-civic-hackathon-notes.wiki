@@ -4,11 +4,8 @@
 
 There is always room for more sponsors for this event. If you have a
 business that would like to be part of helping this event please send
-an email to
-
-[William Halliburton](mailto:will@blueskystewardship.org)
-
-with your proposition.
+an email to [William Halliburton](mailto:will@blueskystewardship.org)
+with your ideas.
 
 We are still in need of sponsors for prizes. If you have a techinical
 service to bring to the table, you can offer a prize for the best use
