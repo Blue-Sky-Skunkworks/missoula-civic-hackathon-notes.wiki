@@ -40,21 +40,17 @@ http://www.codeforamerica.org/blog/2016/02/04/this-month-in-civictech-january-ha
 
 http://www.knightfoundation.org/grants/201652099/
 
-Awarded $250,000
+Awarded $250,000 for https://www.mrelief.com/
 
-for
 
-https://www.mrelief.com/
-
-### ChiHackNight
-
-#### OpenGrid
+### ChiHackNight OpenGrid
 
 http://chihacknight.org/events/2016/01/19/introducing-open-grid.html
 
 http://datasmart.ash.harvard.edu/news/article/chicagos-windygrid-taking-situational-awareness-to-a-new-level-259
 
 http://www.wired.com/2016/01/conquer-chicagos-mountain-of-data-with-this-powerful-tool/
+
 
 ### E.A.T. School Lunch UX Challenge
 
