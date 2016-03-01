@@ -36,6 +36,17 @@ http://theupstart.co/18486/secret-street-map-data-risky-cycling-routes-best-denv
 http://www.codeforamerica.org/blog/2016/02/04/this-month-in-civictech-january-hacking/
 
 
+### Knight Foundation's Open Data Challenge
+
+http://www.knightfoundation.org/grants/201652099/
+
+Awarded $250,000
+
+for
+
+https://www.mrelief.com/
+
+
 ### E.A.T. School Lunch UX Challenge
 
 Dec 1, 2015 - Mar 1, 2016
