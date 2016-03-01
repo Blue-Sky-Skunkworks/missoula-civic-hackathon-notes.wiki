@@ -9,11 +9,12 @@ Contributing to the wiki is one good way for us all to move this
 forward collaboratively.
 
 Join the [[Mailing List]]. Help contribute to our survey of what other
-[[Hackathons]] have done and are doing. Share some [[Datasets]] that
-could be useful. Check out the proposed [[Projects]] and suggest a new
-one. See who our [[Sponsors]] are and help recruit some more. Or check
-out our [[Planning]] page with notes for the event such as meal plans
-and budgets.
+[[Hackathons]] have done and are doing, and read some interesting
+[[Articles]]. Share some [[Datasets]] that could be useful. Check out
+the proposed [[Projects]] and suggest a new one. See who our
+[[Sponsors]] are and help recruit some more. Or check out our
+[[Planning]] page with notes for the event such as meal plans and
+budgets.
 
 As this is a wiki, learn about [[Editing This Wiki]] and add any pages
 you'd like to see.
