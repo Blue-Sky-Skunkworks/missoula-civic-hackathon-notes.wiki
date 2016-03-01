@@ -46,6 +46,15 @@ for
 
 https://www.mrelief.com/
 
+### ChiHackNight
+
+#### OpenGrid
+
+http://chihacknight.org/events/2016/01/19/introducing-open-grid.html
+
+http://datasmart.ash.harvard.edu/news/article/chicagos-windygrid-taking-situational-awareness-to-a-new-level-259
+
+http://www.wired.com/2016/01/conquer-chicagos-mountain-of-data-with-this-powerful-tool/
 
 ### E.A.T. School Lunch UX Challenge
 
@@ -60,5 +69,23 @@ $50,000 for
 http://lunchux.devpost.com/
 
 http://lunchux.devpost.com/details/requirements
+
+
+### Analyzing the NYC Bike Share System
+
+http://toddwschneider.com/posts/a-tale-of-twenty-two-million-citi-bikes-analyzing-the-nyc-bike-share-system/
+
+An interesting part about Quantifying the Impact of the Weather on Citi Bike Activity
+
+
+### Code For Pakistan
+
+http://codeforpakistan.org/
+
+    Our goal is to bring together civic-minded software developers to
+    use technology to innovate in public services, by creating open
+    source solutions to address the needs of citizens. This is an
+    opportunity for citizens and the private sector to give back to
+    Pakistan by engendering civic innovation.
 
 
