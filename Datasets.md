@@ -17,3 +17,9 @@ http://datamade.us/
     technology using open data to empower journalists, researchers,
     governments and advocacy organizations.
 
+#### Plenario
+
+http://plenar.io/
+
+    Plenario is a centralized hub for open datasets from around the
+    world, ready to search and download.
