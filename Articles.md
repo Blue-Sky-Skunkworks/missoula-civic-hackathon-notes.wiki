@@ -5,7 +5,7 @@
 + [Govtech: the $400 Billion market hiding in plain sight](http://govtechfund.com/2016/01/govtech-the-400-billion-market-hiding-in-plain-sight/)
 + [Experimental Modes of Civic Engagement in Civic Tech Book](http://www.smartchicagocollaborative.org/work/special-initiatives/deep-dive/experimental-modes-of-civic-engagement-in-civic-tech/)
 + [So You Think You Want to Run a Hackathon? Think Again.](https://medium.com/@elle_mccann/so-you-think-you-want-to-run-a-hackathon-think-again-f96cd7df246a#.ybipadkkm)
-
++ [#CivicTech Primer: What is “civic tech”?](https://medium.com/civic-makers/civictech-primer-what-is-civic-tech-7ea788e766d3#.rz7mdfdpb)
 
 ### 5 Modes of Civic Engagement in Civic Tech
 

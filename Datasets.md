@@ -30,3 +30,17 @@ http://plenar.io/
 http://www.buildwith.org/
 
     a resource hub for direct partnership in governance and technol
+
+
+#### nwdata
+
+http://nwdata.org/
+
+    A directory of open civic data resources for the Pacific Northwest
+
+#### NodeSchool
+
+http://nodeschool.io/
+
+    Open source workshops that teach web software skills. Do them on your own or at a workshop nearby.
+

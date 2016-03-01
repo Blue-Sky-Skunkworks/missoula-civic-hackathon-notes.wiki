@@ -91,3 +91,11 @@ http://openseattle.org/
 
 http://openseattle.org/projects/
 
+### What Do I Do With
+
+http://www.wdidw.com/
+
+
+### BernAdvisory
+
+http://bernadvisory.org/
