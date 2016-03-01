@@ -1,4 +1,4 @@
-## Hackathons Around the World; past, present, and future.
+## Civic Hacking Around the World; past, present, and future.
 
 http://devpost.com/hackathons
 
@@ -84,4 +84,10 @@ http://codeforpakistan.org/
     opportunity for citizens and the private sector to give back to
     Pakistan by engendering civic innovation.
 
+
+### Open Seattle
+
+http://openseattle.org/
+
+http://openseattle.org/projects/
 
