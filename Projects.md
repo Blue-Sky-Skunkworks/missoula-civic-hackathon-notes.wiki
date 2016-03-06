@@ -42,8 +42,9 @@ surrounding area. Could be chock full of useful information such as
   As an aside, I have a story here. A few years ago I went up to the
   Rattlesnake trail-head to hike and the US Forest Service service, in
   their own way of "saving" the forest, had closed off the parking lot
-  to spray the trees along the walking and bike trails with carbaryl,
-  known by the EPA as
+  to spray the trees along the walking and bike trails with
+  [carbaryl](https://en.wikipedia.org/wiki/Carbaryl), known by the EPA
+  as
   ["likely to be carcinogenic to humans"](http://npic.orst.edu/factsheets/carbgen.pdf). I
   questioned the forest service employee about it and she assured me
   of it's safety.
@@ -137,3 +138,11 @@ well for elementary schools, perhaps it could also be extended to
 Missoula pre-schools and/or other after-school programs, so unify /
 simplify how parents notify teachers of illness or other absences,
 etc.
+
+
+### sketches
+
++ choosing a bike and you save how much money?
++ climate change models for Missoula - precip, insolation, frosts, tree cover
++ land degradation, over-grazing, erosion, pollution
+
