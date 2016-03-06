@@ -47,7 +47,7 @@ surrounding area. Could be chock full of useful information such as
   as
   ["likely to be carcinogenic to humans"](http://npic.orst.edu/factsheets/carbgen.pdf). I
   questioned the forest service employee about it and she assured me
-  of it's safety.
+  of its safety.
 
      "Oh, don't worry, they use it in our food supply."
 
