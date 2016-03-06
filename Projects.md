@@ -140,9 +140,21 @@ simplify how parents notify teachers of illness or other absences,
 etc.
 
 
+### Fishing Map
+
+:fish: :fishing_pole_and_fish: :sunrise_over_mountains: :ocean:
+
+Montana FWP is asking anglers and those interested in fish
+information, for their help in developing a new
+[fisheries information site](http://fwp.mt.gov/fishing/mFish/).
+
+I wonder if we can get the database, or if we'll have to scrape the
+web portal?
+
 ### sketches
 
 + choosing a bike and you save how much money?
 + climate change models for Missoula - precip, insolation, frosts, tree cover
 + land degradation, over-grazing, erosion, pollution
-
++ tansportation system modeling
++ energy system modeling
