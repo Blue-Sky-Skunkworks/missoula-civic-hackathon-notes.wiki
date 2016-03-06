@@ -47,7 +47,7 @@ surrounding area. Could be chock full of useful information such as
   as
   ["likely to be carcinogenic to humans"](http://npic.orst.edu/factsheets/carbgen.pdf). I
   questioned the forest service employee about it and she assured me
-  of its safety.
+  of it's safety.
 
      "Oh, don't worry, they use it in our food supply."
 
@@ -121,10 +121,10 @@ therefore also the pollution to the environment required to support
 the homeowners lifestyle, the extent of which they are probably
 unaware. Numerous solutions to reduce usage can be suggested such as
 tree planting for winter wind protection and summer shade, with
-estimation of the energy saved for each suggestion. With geolocation,
-we provide a comparison with the surrounding neighboors on a
-leader-board and turn 'Keeping up with the Jones' from a destructive
-impuse into a beneficial one.
+estimation of the energy saved, and thus $ saved, for each
+suggestion. With geolocation, we provide a comparison with the
+surrounding neighboors on a leader-board and turn 'Keeping up with the
+Jones' from a destructive impuse into a beneficial one.
 
 
 ### School - Parent Notification / Communications
