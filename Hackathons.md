@@ -99,7 +99,7 @@ http://www.wdidw.com/
 
 http://bernadvisory.org/
 
-### Articles on [MATR](http://www.matr.net/)
+### Articles on <a href='http://www.matr.net/' target="_blank">MATR</a>
 
 #### L.A.'s Library of Open Data Sparks Better Government
 http://www.governing.com/topics/transportation-infrastructure/gov-los-angeles-streetwize-geohub.html
