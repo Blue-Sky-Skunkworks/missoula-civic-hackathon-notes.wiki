@@ -39,7 +39,7 @@ Feel free to add businesses that we should approach.
 
 ### Capital :heavy_dollar_sign:
 
-* [x] [Dennis & Phillis Washington Foundation](http://www.dpwfoundation.org/), $500
+* [x] [Washington Companies](http://www.washcorp.com/), $500
 [[https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/images/sponsors/WC.png]]
 [[https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/images/sponsors/DPW.png]]
 
