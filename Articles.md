@@ -30,3 +30,66 @@ http://www.smartchicagocollaborative.org/5-modes-of-civic-engagement-in-civic-te
   + White-label Your Approach
   + Be a Participant
 
+### Articles on <a href='http://www.matr.net/' target="_blank">MATR</a>
+
+#### L.A.'s Library of Open Data Sparks Better Government
+http://www.governing.com/topics/transportation-infrastructure/gov-los-angeles-streetwize-geohub.html
+
+#### 5 Steps to Speeding Up Smart Government (by Slowing Down)
+http://www.govtech.com/opinion/5-Steps-to-Speeding-Up-Smart-Government-by-Slowing-Down.html
+
+#### 7 Ways Local Governments Are Getting Creative with Data Mapping
+http://www.govtech.com/data/7-Ways-Local-Governments-Are-Getting-Creative-with-Data-Mapping.html
+
+#### Knight Announces Finalists for Cities Challenge
+https://nextcity.org/daily/entry/2016-knight-cities-challenge-finalists-announced
+
+#### New Software Makes Transit Planning More Like Video Gaming
+http://www.governing.com/topics/transportation-infrastructure/gov-remix-esri-transit-planning-software.html
+
+#### A New Standard for What Works in City Government
+http://www.governing.com/blogs/bfc/col-bloomberg-philanthropies-what-works-cities-roadmap-standard.html
+
+#### Engaging Citizens: A Review of Eight Approaches to Civic Engagement
+http://uxpamagazine.org/engaging-citizens/?utm_campaign=shareaholic&utm_medium=twitter&utm_source=socialnetwork
+
+#### Governments Should Approach Internet of Things in Light-Handed, Strategic Way
+http://www.govtech.com/internet/Governments-Should-Approach-Internet-of-Things-in-Light-Handed-Strategic-Way.html
+
+#### What Citizens Can Teach Civil Servants About Open Government
+http://www.governing.com/columns/smart-mgmt/col-sao-paulo-brazil-citizens-training-public-employees-open-government.html
+
+#### Making Government Transparency More Transparent
+http://www.governing.com/columns/tech-talk/gov-transparent-public-records-requests.html
+
+#### Using Data and Evidence to Move the Needle on Social Problems
+http://www.governing.com/gov-institute/voices/col-data-evidence-complex-social-problems.html
+
+#### What Good Data and Good People Can Accomplish
+http://www.governing.com/blogs/bfc/col-houston-mayor-annise-parker-data-driven-management-employees.html
+
+#### 7 Ideas for Using Government Data More Effectively
+http://www.governing.com/columns/smart-mgmt/gov-data-tips.html
+
+#### The Leadership of a Truly Connected City
+http://www.governing.com/blogs/bfc/gov-nashville-connected-city-former-mayor-karl-dean.html
+
+#### NYC Uses Big Data and Analytics to Spur Small Business Growth
+http://www.govtech.com/videos/NYC-Uses-Big-Data-and-Analytics-to-Spur-Small-Business-Growth.html
+
+#### Missoula County rolls out new website
+http://www.kpax.com/story/30513281/missoula-county-rolls-out-new-website
+
+#### Montana creates new system for confidential data
+http://ravallirepublic.com/missoula/news/state-and-regional/article_76e476ce-9c57-5fbb-8f8f-ccc306c2de20.html
+
+#### Chicago Uses Advanced Analytics to Enhance City Operations
+http://www.govtech.com/data/Chicago-Uses-Advanced-Analytics-to-Enhance-City-Operations.html
+
+#### Drowning in Data, Cities Need Help
+http://www.governing.com/columns/urban-notebook/gov-corridorscope-urban-planning-data.html
+
+#### Google Government Innovation Lab Reveals First Prototypes
+http://www.govtech.com/data/Google-Government-Innovation-Lab-Reveals-First-Prototypes.html
+
+
