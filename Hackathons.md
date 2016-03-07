@@ -95,7 +95,21 @@ http://openseattle.org/projects/
 
 http://www.wdidw.com/
 
-
 ### BernAdvisory
 
 http://bernadvisory.org/
+
+### Articles lifted from MATR
+
+#### L.A.'s Library of Open Data Sparks Better Government
+http://www.governing.com/topics/transportation-infrastructure/gov-los-angeles-streetwize-geohub.html
+
+#### 5 Steps to Speeding Up Smart Government (by Slowing Down)
+http://www.govtech.com/opinion/5-Steps-to-Speeding-Up-Smart-Government-by-Slowing-Down.html
+
+#### 7 Ways Local Governments Are Getting Creative with Data Mapping
+http://www.govtech.com/data/7-Ways-Local-Governments-Are-Getting-Creative-with-Data-Mapping.html
+
+#### Knight Announces Finalists for Cities Challenge
+https://nextcity.org/daily/entry/2016-knight-cities-challenge-finalists-announced
+
