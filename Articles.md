@@ -93,5 +93,7 @@ http://www.governing.com/columns/urban-notebook/gov-corridorscope-urban-planning
 http://www.govtech.com/data/Google-Government-Innovation-Lab-Reveals-First-Prototypes.html
 
 #### Developing a New Generation of Global Problem Solvers
-http://paidpost.nytimes.com/cisco/developing-a-new-generation-of-global-problem-solvers.html?sr_source=lift_facebook&_r=2
+http://paidpost.nytimes.com/cisco/developing-a-new-generation-of-global-problem-solvers.html
 
+#### White House Helps Cities, Residents Improve Quality of Life by Opening Data, Offering Digital Services
+http://www.govtech.com/data/White-House-Helps-Cities-Residents-Improve-Quality-of-Life-by-Opening-Data-Offering-Digital-Services.html
