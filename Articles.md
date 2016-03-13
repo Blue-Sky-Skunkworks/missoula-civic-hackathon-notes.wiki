@@ -1,5 +1,7 @@
 ## Articles about Civic Hacking
 
+
+
 + [Civic Tech Done Right – Community Driven, Community Responsive, Community Friendly](http://datamade.us/blog/civic-tech-done-right-community-driven-community-responsive-community-friendly)
 + [What is Civic Tech?](http://www.opentwincities.org/2016/01/07/what-is-civic-tech/)
 + [Govtech: the $400 Billion market hiding in plain sight](http://govtechfund.com/2016/01/govtech-the-400-billion-market-hiding-in-plain-sight/)
@@ -97,3 +99,6 @@ http://paidpost.nytimes.com/cisco/developing-a-new-generation-of-global-problem-
 
 #### White House Helps Cities, Residents Improve Quality of Life by Opening Data, Offering Digital Services
 http://www.govtech.com/data/White-House-Helps-Cities-Residents-Improve-Quality-of-Life-by-Opening-Data-Offering-Digital-Services.html
+
+##### Fact Sheet: The White House Launches The Opportunity Project,” Utilizing Open Data to Build Stronger Ladders of Opportunity for All
+https://www.whitehouse.gov/the-press-office/2016/03/07/fact-sheet-white-house-launches-opportunity-project-utilizing-open-data

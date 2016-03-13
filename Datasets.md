@@ -1,5 +1,25 @@
 ## Open Datasets for potential use at a Hackathon
 
+### The Opportunity Project
+
+http://opportunity.census.gov/
+
+"Let's build something amazing together."
+
+User Scenarios
+
+Use these scenarios to help respond to user needs and improve access to opportunity.
+
++ Lynn — Section 8 voucher holder/low-income renter searching for housing
++ Tanya — Section 8 voucher holder/low-income renter searching for housing
++ James — Neighborhood leader needing data for effective advocacy and planning
++ Gerald — Formerly Incarcerated Person reentering society
++ Loretta — Family experiencing homelessness transitioning out of shelter
++ Supervisor Miles — Rural county official seeking to attract new business/industries
++ Samira — Survivor of domestic violence, relocating to a new area
++ Barb — Neighborhood leader needing data for effective advocacy and planning
++ Jo — LGBT Youth experiencing homelessness
+
 ### Mapping
 
 * I have the GPS coords of all the tree species on campus. - Will Halliburton

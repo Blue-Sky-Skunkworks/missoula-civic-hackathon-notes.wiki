@@ -151,6 +151,36 @@ information, for their help in developing a new
 I wonder if we can get the database, or if we'll have to scrape the
 web portal?
 
+### Local Financing
+
+I think that *local financing *is a key focus area. Without understanding
+and reorganizing the capital flows through this town, the other listed
+issues cannot be properly catalyzed.
+
+   - Capital Sources
+      - economic development firms
+      - private equity
+      - banks
+      - credit unions
+      - investment firms, etc.
+   - Capital Tools
+      - loans (both debt- and revenue-based)
+      - equity
+      - grants, etc.
+   - Ownership Models
+      - corporations (common/preferred stock entities)
+      - co-ops
+      - employee-owned
+      - blended models, etc.
+   - Stakeholders
+      - unaccredited investors
+      - accredited investors
+      - business owners
+      - advisers
+      - employees
+      - board members, etc.
+      - buyers
+
 ### sketches
 
 + choosing a bike and you save how much money?
@@ -158,3 +188,5 @@ web portal?
 + land degradation, over-grazing, erosion, pollution
 + tansportation system modeling
 + energy system modeling
+
+
