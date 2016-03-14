@@ -99,6 +99,17 @@ land has been turned into housing developments and how much more is to
 be lost under the current plans and the various proposed plans.
 
 
+### Permaculture Design Teacher
+
+:smile: :sunny: :earth_africa: :earth_americas: :earth_asia: :house_with_garden: :sheep: :ram: :horse: :cow2: :pig2: :goat: :rabbit2: :apple: :pear: :eggplant: :melon: :grapes: :cherries: :chestnut: :mushroom: :herb: :honey_pot:
+
+The program to solve all the major problems of "modern"
+mankind. Lofty, but we are already building the
+[World's Biggest Robot](https://www.schneier.com/blog/archives/2016/02/the_internet_of_1.html). Now
+is the time to plant the seeds that turn the world into a robot that
+understand the basic lessons we are bebinning to learn from
+nature. Air meets Fire meets Earth meets Water. As above, so below.
+
 ### A Lyft/Uber style application for Pedicabs and Cargo Bikes
 
 :bike: :package: :pizza: :apple:
