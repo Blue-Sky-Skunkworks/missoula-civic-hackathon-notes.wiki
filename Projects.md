@@ -192,6 +192,18 @@ issues cannot be properly catalyzed.
       - board members, etc.
       - buyers
 
+### Closing the Loop on Construction Waste
+
+    Not sure what the project is here, but I know that the City of
+    Missoula has an online database that includes all the building,
+    engineering, and planning permits that the city has issued in the past
+    3 years, possibly longer, which I'm sure is a goldmine for the right
+    idea.
+
+    Buildingeye description: http://www.ci.missoula.mt.us/1972/Buildingeye
+
+    Buildingeye portal: https://missoula.buildingeye.com/building
+
 ### sketches
 
 + choosing a bike and you save how much money?
