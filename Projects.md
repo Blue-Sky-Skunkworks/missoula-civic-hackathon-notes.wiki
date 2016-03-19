@@ -140,6 +140,8 @@ Jones' from a destructive impulse into a beneficial one.
 
 ### Anaerobic Digester sizing calculator
 
+:dragon: :fire: :balloon: :office: :school: :church: :shower: :toilet: :bath:
+
 Millions of anaerobic digesters as in use around the world, for home
 heating and cooking, and startups are now
 [catching on](http://www.homebiogas.com), and this technology is
