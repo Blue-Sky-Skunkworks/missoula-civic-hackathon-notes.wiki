@@ -92,7 +92,7 @@ poisoning the soil, our bodies, or the earth.
 
 :sheep: :ram: :horse: :cow2: :pig2: :goat: :rabbit2: :apple: :pear: :eggplant: :melon: :grapes: :cherries: :chestnut: :mushroom: :herb: :honey_pot:
 
-The development of agricultural land around Missoua has been a hot
+The development of agricultural land around Missoula has been a hot
 topic lately. Let's build an interactive map of Missoula's
 agricultural past, present, and possible futures. How much fertile
 land has been turned into housing developments and how much more is to
@@ -107,7 +107,7 @@ The program to solve all the major problems of "modern"
 mankind. Lofty, but we are already building the
 [World's Biggest Robot](https://www.schneier.com/blog/archives/2016/02/the_internet_of_1.html). Now
 is the time to plant the seeds that turn the world into a robot that
-understand the basic lessons we are bebinning to learn from
+understand the basic lessons we are beginning to learn from
 nature. Air meets Fire meets Earth meets Water. As above, so below.
 
 ### A Lyft/Uber style application for Pedicabs and Cargo Bikes
@@ -134,8 +134,31 @@ unaware. Numerous solutions to reduce usage can be suggested such as
 tree planting for winter wind protection and summer shade, with
 estimation of the energy saved, and thus $ saved, for each
 suggestion. With geolocation, we provide a comparison with the
-surrounding neighboors on a leader-board and turn 'Keeping up with the
-Jones' from a destructive impuse into a beneficial one.
+surrounding neighbors on a leader-board and turn 'Keeping up with the
+Jones' from a destructive impulse into a beneficial one.
+
+
+### Anaerobic Digester sizing calculator
+
+Millions of anaerobic digesters as in use around the world, for home
+heating and cooking, and startups are now
+[catching on](http://www.homebiogas.com), and this technology is
+sorely needed to be introduced into the United States with our massive
+untapped waste streams of organic non-ligneous materials, and the
+rising cost and ecological damage done to the earth for extracting
+natural gas from the mantle.
+
+Having an application that calculates the size and feeding requirements
+for a backyard dragon (anaerobic digester) for a normal household
+could help educate the populace on the truly staggering cost savings
+that they could potentially en cure with the building of a backyard
+anaerobic digester for their own homes.
+
+The technical expertise of Robert Hamburg (Biogas Bob) of
+[Omega Alpha Recycling Systems](http://www.omega-alpharecycling.com)
+will be interacting remotely to provide input for any team that takes
+on this projects.
+
 
 
 ### School - Parent Notification / Communications
