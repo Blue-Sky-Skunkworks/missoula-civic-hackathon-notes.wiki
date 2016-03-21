@@ -11,6 +11,7 @@ the citizens of these towns are truly unaware of the future of their
 beloved trees. I would like to build an open-source application to
 bring civic involvement back to the urban forest.
 
+
 ### Time Bank
 
 :hourglass: :dollar: :gift: :gift_heart:
@@ -21,6 +22,7 @@ such as child, elderly, and disabled care and facilitates people
 working directly for the good of other people without all the modern
 "conveniences" such as pointed-haired bosses, federal reserve notes,
 and TPS Reports.
+
 
 ### Interactive Trail Map
 
@@ -62,9 +64,9 @@ surrounding area. Could be chock full of useful information such as
   forest service was there the day before spraying and not a trace the
   trees that I and the many other people that day walked next to had a
   small film of a known poison slowly diffusing into the environment
-  before it begins to break down. And by "break down", aren't we really
-  just talking about the poison doing it's job - killing life as it
-  expends its own last energy on its own destruction.
+  before it begins to break down. And by "break down", aren't we
+  really just talking about the poison doing it's job - killing life
+  as it expends its own last energy on its own destruction.
 
 
 ### Pesticide Spraying Map
@@ -107,8 +109,9 @@ The program to solve all the major problems of "modern"
 mankind. Lofty, but we are already building the
 [World's Biggest Robot](https://www.schneier.com/blog/archives/2016/02/the_internet_of_1.html). Now
 is the time to plant the seeds that turn the world into a robot that
-understand the basic lessons we are beginning to learn from
-nature. Air meets Fire meets Earth meets Water. As above, so below.
+understand the simple basic lessons we are beginning to learn from
+nature.
+
 
 ### A Lyft/Uber style application for Pedicabs and Cargo Bikes
 
@@ -138,29 +141,13 @@ surrounding neighbors on a leader-board and turn 'Keeping up with the
 Jones' from a destructive impulse into a beneficial one.
 
 
-### Anaerobic Digester sizing calculator
+### Dragon Husbandry
 
 :dragon: :fire: :balloon: :office: :school: :church: :shower: :toilet: :bath:
 
-Millions of anaerobic digesters as in use around the world, for home
-heating and cooking, and startups are now
-[catching on](http://www.homebiogas.com), and this technology is
-sorely needed to be introduced into the United States with our massive
-untapped waste streams of organic non-ligneous materials, and the
-rising cost and ecological damage done to the earth for extracting
-natural gas from the mantle.
+[[http://missoulacivichackathon.org/images/sponsors/OARS.png]]
 
-Having an application that calculates the size and feeding requirements
-for a backyard dragon (anaerobic digester) for a normal household
-could help educate the populace on the truly staggering cost savings
-that they could potentially en cure with the building of a backyard
-anaerobic digester for their own homes.
-
-The technical expertise of Robert Hamburg (Biogas Bob) of
-[Omega Alpha Recycling Systems](http://www.omega-alpharecycling.com)
-will be interacting remotely to provide input for any team that takes
-on this projects.
-
+[[Dragons]]
 
 
 ### School - Parent Notification / Communications
@@ -186,6 +173,7 @@ information, for their help in developing a new
 
 I wonder if we can get the database, or if we'll have to scrape the
 web portal?
+
 
 ### Local Financing
 
@@ -217,6 +205,7 @@ issues cannot be properly catalyzed.
       - board members, etc.
       - buyers
 
+
 ### Closing the Loop on Construction Waste
 
     Not sure what the project is here, but I know that the City of
@@ -228,6 +217,7 @@ issues cannot be properly catalyzed.
     Buildingeye description: http://www.ci.missoula.mt.us/1972/Buildingeye
 
     Buildingeye portal: https://missoula.buildingeye.com/building
+
 
 ### sketches
 
