@@ -1,4 +1,4 @@
-[[https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Ada_Lovelace_portrait.jpg/220px-Ada_Lovelace_portrait.jpg]]
+[[https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Ada_Lovelace_portrait.jpg/713px-Ada_Lovelace_portrait.jpg]]
 
 ## [Ada Lovelace](https://en.wikipedia.org/wiki/Ada_Lovelace)
 
