@@ -25,11 +25,11 @@ And by sponsored, I mean that myself, Stephon Smith, and most
 importantly Jeremy Drake, the Education Program Manager over at Home
 ReSource and the leader on the Zero Waste Council
 
-    http://www.missoulaclimate.org/zero-waste.html
+  http://www.missoulaclimate.org/zero-waste.html
 
-    http://www.homeresource.org
-    https://www.facebook.com/Home-ReSource-270922574714/
-    https://instagram.com/homeresource/
+  http://www.homeresource.org
+  https://www.facebook.com/Home-ReSource-270922574714/
+  https://instagram.com/homeresource/
 
 will be there at the event and we are members of this council and
 Jeremy will be spearheading a talk at the Saturday morning
@@ -49,9 +49,9 @@ else to move foreword before the event, is
     3 years, possibly longer, which I'm sure is a goldmine for the right
     idea.
 
-    Buildingeye description: http://www.ci.missoula.mt.us/1972/Buildingeye
+Buildingeye description: http://www.ci.missoula.mt.us/1972/Buildingeye
 
-    Buildingeye portal: https://missoula.buildingeye.com/building
+Buildingeye portal: https://missoula.buildingeye.com/building
 
 
 So, if this topic interests you personally, I invite you to join us,
