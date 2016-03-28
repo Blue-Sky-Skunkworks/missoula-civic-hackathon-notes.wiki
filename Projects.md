@@ -227,6 +227,17 @@ hackathon.
 Many ideas were hashed out and one team formed: [[Got Wood]]
 
 
+### Aerial Tree Mapping
+
+:evergreen_tree: :deciduous_tree:
+
+How do we easily map all the trees in town using the newer and now
+very accessibly technologies such as digital cameras and smart phones
+and such.
+
+[[Aerial Tree Mapping]]
+
+
 ### sketches
 
 + choosing a bike and you save how much money?
