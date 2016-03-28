@@ -235,7 +235,7 @@ How do we easily map all the trees in town using the newer and now
 very accessibly technologies such as digital cameras and smart phones
 and such.
 
-[[Aerial Tree Mapping]]
+[[Mapping]]
 
 
 ### sketches
