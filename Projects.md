@@ -208,15 +208,23 @@ issues cannot be properly catalyzed.
 
 ### Closing the Loop on Construction Waste
 
-    Not sure what the project is here, but I know that the City of
-    Missoula has an online database that includes all the building,
-    engineering, and planning permits that the city has issued in the past
-    3 years, possibly longer, which I'm sure is a goldmine for the right
-    idea.
+Not sure what the project is here, but I know that the City of
+Missoula has an online database that includes all the building,
+engineering, and planning permits that the city has issued in the past
+3 years, possibly longer, which I'm sure is a goldmine for the right
+idea.
 
-    Buildingeye description: http://www.ci.missoula.mt.us/1972/Buildingeye
+Buildingeye description: http://www.ci.missoula.mt.us/1972/Buildingeye
 
-    Buildingeye portal: https://missoula.buildingeye.com/building
+Buildingeye portal: https://missoula.buildingeye.com/building
+
+Jeremy Drake of Home resource came to the Spring Hackathon and was the
+keynote.
+
+See [[Zero Waste]] for the introductory email that went out before the
+hackathon.
+
+Many ideas were hashed out and one team formed: [[Got Wood]]
 
 
 ### sketches
