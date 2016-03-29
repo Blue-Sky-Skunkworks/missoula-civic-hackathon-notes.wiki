@@ -15,3 +15,9 @@ http://fieldpapers.org/
 * Capture your notes
 ** Upload pages you've photographed.
 
+### Public Lab
+
+https://vimeo.com/134244444
+
+Kite and balloon camera work. Diffing infared and visible to indicate
+plant coverage.
