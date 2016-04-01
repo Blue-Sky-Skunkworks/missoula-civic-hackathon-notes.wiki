@@ -3,5 +3,6 @@
 * [[Ada Lovelace]]
 * [[Blaise Pascal]]
 * [[Charles Babbage]]
+* [[John Horton Conway]]
 * [[Herbert Alexander Simon]]
 * [[Rick Falkvinge]]
