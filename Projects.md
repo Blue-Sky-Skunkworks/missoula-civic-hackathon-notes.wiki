@@ -240,7 +240,7 @@ and such.
 
 ### Apple Tree Map
 
-:apple
+:apple:
 
 [[Apple Tree Map]]
 
