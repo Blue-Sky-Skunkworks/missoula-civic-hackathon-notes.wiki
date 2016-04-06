@@ -76,3 +76,27 @@ http://nodeschool.io/
     Open source workshops that teach web software skills. Do them on
     your own or at a workshop nearby.
 
+### https://akroncivichackathon.wordpress.com/
+
+http://catalog.data.gov/dataset is provided by United States General Services Administration
+
+http://opendata.arcgis.com/ is provided by ESRI
+
+https://data.nasa.gov/ is provided by NASA
+
+http://us-city.census.okfn.org/ is provided by Open Data Census Project
+
+https://www.opencongress.org/about/code is provided by Open Congress
+
+http://www.saferproducts.gov/SPDB.zip is provided by Consumer Products and Safety Commission
+
+http://www.gbif.org/country/US/summary is provided by USGS
+
+https://www.census.gov/popest/data/index.html is provided by United States Census Bureau
+
+https://data.atf.gov is provided by Bureau of Alcohol, Tobacco, Firearms and Explosives and USDOJ
+
+http://www.secchidipin.org/data/ is provided by North American Lake Management Society
+
+
+
