@@ -1,5 +1,17 @@
 ## Open Datasets for potential use at a Hackathon
 
+### Socrata
+
+https://dev.socrata.com/
+
+The Socrata Open Data API allows you to programatically access a
+wealth of open data resources from governments, non-profits, and NGOs
+around the world.
+
+https://data.ct.gov/resource/y6p2-px98.json?category=Fruit&item=Peaches
+
+http://www.opendatanetwork.com/
+
 ### USDA National Nutrient Database
 
 https://ndb.nal.usda.gov/ndb/search/list
