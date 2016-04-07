@@ -246,6 +246,23 @@ and such.
 [[Apple Tree Map]]
 
 
+### Recyclables Pricing Index
+
+:newspaper:
+
+
+I have a pressing issue with finding and analyzing data on recyclables
+pricing indexes from both smaller/ local operations and then from the big
+MRF facilities. It seems to be very secretive or expensive information.
+
+*Nathan Hansen*
+*Captain & Founder of*
+<http://www.reindustries.org/>
+
+[[Recycling]]
+
+
+
 ### sketches
 
 + choosing a bike and you save how much money?
