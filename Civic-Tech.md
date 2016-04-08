@@ -1,19 +1,16 @@
 ## Civic Tech
 
+### Knight Foundation Study
+
 http://knightfoundation.org/features/civictech/
 http://www.slideshare.net/knightfoundation/knight-civictech
 
-### Government Data
-
-### Collaborative Consumption
-
-### Crowd Funding
-
-### Social Networks
-
-### Community Organizing
-
-### Knight Foundation Study
+* types of civic tech
+  * Government Data
+  * Collaborative Consumption
+  * Crowd Funding
+  * Social Networks
+  * Community Organizing
 
 http://www.knightfoundation.org/civictechdirectory
 
