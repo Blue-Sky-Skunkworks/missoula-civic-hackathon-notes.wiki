@@ -16,33 +16,37 @@ Here are a few listed:
 
 #### Oregon
 
-* Ashland, OR: Neighborhood Harvest is an organization dedicated to
-  harvesting fruit and nuts that would otherwise go to waste from
-  people's yards in and around Ashland.  (541) 488-8777,
-  info@neighborhoodharvest.org
+* Ashland, OR:
+  [Neighborhood Harvest](https://neighborhoodharvestashland.wordpress.com/)
+  is an organization dedicated to harvesting fruit and nuts that would
+  otherwise go to waste from people's yards in and around Ashland.
+  (541) 488-8777, info@neighborhoodharvest.org
 
-* Portland, OR: Portland Fruit Tree Project is a grass-roots
-  non-profit organization that registers fruit and nut trees, brings
-  people together to harvest and distribute thousands of pounds of
-  fresh fruit each year, and teaches tree care and food preservation
-  in hands-on workshops.
+* Portland, OR:
+  [Portland Fruit Tree Project](http://portlandfruit.org/) is a
+  grass-roots non-profit organization that registers fruit and nut
+  trees, brings people together to harvest and distribute thousands of
+  pounds of fresh fruit each year, and teaches tree care and food
+  preservation in hands-on workshops.
 
-* Salem, OR: Salem Harvest is a non-profit organization that connects
-  farmers and backyard growers with volunteer pickers to harvest
-  fruits and vegetables that would otherwise go to waste, sharing the
-  bounty between food pantries and participating volunteers. For more
-  information, visit the web site or contact abay@salemharvest.org.
+* Salem, OR: [Salem Harvest](http://www.salemharvest.org/index.php) is
+  a non-profit organization that connects farmers and backyard growers
+  with volunteer pickers to harvest fruits and vegetables that would
+  otherwise go to waste, sharing the bounty between food pantries and
+  participating volunteers. For more information, visit the web site
+  or contact abay@salemharvest.org.
 
 #### Washington
 
-* Seattle: City Fruit (cityfruit.org). Helping tree owners grow
+* Seattle: [City Fruit](cityfruit.org). Helping tree owners grow
   healthy fruit, provide assistance in harvesting and preserving
   fruit, promote sharing, and work to protect urban fruit trees.
 
-* Spokane: The Spokane Edible Tree Project, started in 2013, educates
-  the community on tree care and collects and donates fresh fruit for
-  those in need.  volunteer@spokaneedibletreeproject.org or (509)
-  998-668.
+* Spokane:
+  [The Spokane Edible Tree Project](http://spokaneedibletreeproject.org)
+  , started in 2013, educates the community on tree care and collects
+  and donates fresh fruit for those in need.
+  volunteer@spokaneedibletreeproject.org or (509) 998-668.
 
 ### News
 *****
