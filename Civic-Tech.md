@@ -20,4 +20,5 @@ http://www.knightfoundation.org/civictechdirectory
 This study is a wealth of information on civic tech businesses, circa
 2013, and their funding sources.
 
-[[/docs/Civic_Tech_Directory_-_v1.1_-_FINAL.xlsx]]
+* [Organizations](https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/docs/Civic_Tech_Directory_-_v1.csv)
+* [Funding Sources](https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/docs/Civic_Tech_Directory_-_v1_funding.csv)
