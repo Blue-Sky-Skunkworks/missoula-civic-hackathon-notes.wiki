@@ -17,5 +17,5 @@ http://www.slideshare.net/knightfoundation/knight-civictech
 
 * [Original Spreadsheet](http://www.knightfoundation.org/civictechdirectory)
 * <a href="https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/docs/Civic_Tech_Directory_-_v1.csv" target="_blank">Organizations</a>
-* <a hreg="https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/docs/Civic_Tech_Directory_-_v1_funding.csv" target="_blank">Funding Sources</a>
+* <a href="https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/docs/Civic_Tech_Directory_-_v1_funding.csv" target="_blank">Funding Sources</a>
 
