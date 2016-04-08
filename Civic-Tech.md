@@ -22,3 +22,5 @@ This study is a wealth of information on civic tech businesses, circa
 
 * [Organizations](https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/docs/Civic_Tech_Directory_-_v1.csv)
 * [Funding Sources](https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/docs/Civic_Tech_Directory_-_v1_funding.csv)
+
+[[https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/docs/Civic_Tech_Directory_-_v1.csv]]
