@@ -1,4 +1,4 @@
-[[https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/images/profiles/will.jpg]]
+[[/images/profiles/will.jpg]]
 
 
 ## [William Halliburton](http://williamhalliburton.com)

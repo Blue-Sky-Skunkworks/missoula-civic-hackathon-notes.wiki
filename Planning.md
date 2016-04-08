@@ -11,4 +11,4 @@ We plan to rent out Moonlight Kitchens for the prep
 
 http://moonlightkitchens.com/wp-content/uploads/Moonlight-Kitchens-Fee-Schedule.pdf
 
-[[https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/images/sponsors/MK.png]]
+[[/images/sponsors/MK.png]]

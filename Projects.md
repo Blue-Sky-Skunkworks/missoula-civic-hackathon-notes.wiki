@@ -1,4 +1,4 @@
-[[https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/images/missoula-civic-hackathon-logo-1-small.png]]
+[[/images/missoula-civic-hackathon-logo-1-small.png]]
 
 ## Potential Projects for The Missoula Civic Hackathon
 
@@ -146,7 +146,7 @@ Jones' from a destructive impulse into a beneficial one.
 
 :dragon: :fire: :balloon: :office: :school: :church: :shower: :toilet: :bath:
 
-[[http://missoulacivichackathon.org/images/sponsors/OARS.png]]
+[[/images/sponsors/OARS.png]]
 
 [[Dragons]]
 

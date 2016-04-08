@@ -28,10 +28,10 @@ up!
 Feel free to add businesses that we should approach.
 
 * [x] [Good Food Store](http://www.goodfoodstore.com/) - Stopped there and filled out a form for $50-$100 gift card for condiments and such. - Will
-[[https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/images/sponsors/GFS.gif]]
+[[/images/sponsors/GFS.gif]]
 * [x] Kip Courvill. Grass Fed, Grass Finished Beef - Will
 * [x] Blue Sky Stewardship, vegetables and dried fruit - Will
-[[https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/images/sponsors/BSS.png]]
+[[/images/sponsors/BSS.png]]
 * [ ] Le Petit - bread
 * [ ] Break Expresso - this is a Hackathon! We're gonna need some caffeine.
 * [ ] Butterfly Herbs - not everyone drinks coffee.
@@ -40,8 +40,8 @@ Feel free to add businesses that we should approach.
 ### Capital :heavy_dollar_sign:
 
 * [x] [Washington Companies](http://www.washcorp.com/), $500
-[[https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/images/sponsors/WC.png]]
-[[https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/images/sponsors/DPW.png]]
+[[/images/sponsors/WC.png]]
+[[/images/sponsors/DPW.png]]
 
 ### Services :computer:
 
