@@ -5,8 +5,7 @@
 This study is a wealth of information on civic tech businesses, circa
 2013, and their funding sources.
 
-http://knightfoundation.org/features/civictech/
-http://www.slideshare.net/knightfoundation/knight-civictech
+<a href="http://knightfoundation.org/features/civictech/" target="_blank">Knight Foundation Study</a>
 
 * types of civic tech
   * Government Data
