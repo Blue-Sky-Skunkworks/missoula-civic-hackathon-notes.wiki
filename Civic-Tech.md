@@ -20,4 +20,4 @@ http://www.knightfoundation.org/civictechdirectory
 This study is a wealth of information on civic tech businesses, circa
 2013, and their funding sources.
 
-
+[[/docs/Civic_Tech_Directory_-_v1.1_-_FINAL.xlsx]]
