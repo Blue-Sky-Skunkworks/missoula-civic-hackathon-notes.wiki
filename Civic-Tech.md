@@ -2,6 +2,9 @@
 
 ### Knight Foundation Study
 
+This study is a wealth of information on civic tech businesses, circa
+2013, and their funding sources.
+
 http://knightfoundation.org/features/civictech/
 http://www.slideshare.net/knightfoundation/knight-civictech
 
@@ -12,11 +15,7 @@ http://www.slideshare.net/knightfoundation/knight-civictech
   * Social Networks
   * Community Organizing
 
-http://www.knightfoundation.org/civictechdirectory
-
-This study is a wealth of information on civic tech businesses, circa
-2013, and their funding sources.
-
+* [Original Spreadsheet](http://www.knightfoundation.org/civictechdirectory)
 * <a href="https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/docs/Civic_Tech_Directory_-_v1.csv" target="_blank">Organizations</a>
-* [Funding Sources](https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/docs/Civic_Tech_Directory_-_v1_funding.csv)
+* <a hreg="https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/docs/Civic_Tech_Directory_-_v1_funding.csv" target="_blank">Funding Sources</a>
 
