@@ -1,4 +1,6 @@
-[[http://missoulacivichackathon.org/images/sponsors/OARS.png]]
+[[/images/sponsors/OARS.png]]
+
+:dragon: :fire: :balloon: :office: :school: :church: :shower: :toilet: :bath:
 
 ## Dragon Husbandry
 
