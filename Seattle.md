@@ -2,16 +2,15 @@
 
 ### Open Data Policy
 
-http://openseattle.org/2016/02/28/murray-signs-open-data-policy
-https://data.seattle.gov/
-http://www.seattle.gov/Documents/Departments/SeattleGovPortals/CityServices/OpenDataPolicyV1.pdf
+* http://openseattle.org/2016/02/28/murray-signs-open-data-policy
+* https://data.seattle.gov/
+* http://www.seattle.gov/Documents/Departments/SeattleGovPortals/CityServices/OpenDataPolicyV1.pdf
 
 
 ### Projects
 
-http://openseattle.org/2016/03/14/parks-recreation-data-apps
-
-https://github.com/mathiasburton/localbrainstorm
+* http://openseattle.org/2016/03/14/parks-recreation-data-apps
+* https://github.com/mathiasburton/localbrainstorm
 
 A public idea management system
 
@@ -27,4 +26,4 @@ GitHub.
 
 ### City Open Data Census
 
-http://us-city.census.okfn.org/place/seattle
+* http://us-city.census.okfn.org/place/seattle
