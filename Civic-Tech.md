@@ -19,3 +19,5 @@ http://www.knightfoundation.org/civictechdirectory
 
 This study is a wealth of information on civic tech businesses, circa
 2013, and their funding sources.
+
+
