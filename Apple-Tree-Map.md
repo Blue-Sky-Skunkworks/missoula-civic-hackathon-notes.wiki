@@ -60,14 +60,13 @@ Here are a few listed:
 __Things to do__
 
 1. Contacts
- ~~Email Garrett Kelly to get hand drawn apple map~~
- garrett.kelly@umconnect.umt.edu
 
- ~~Email great bear grad student~~
- info@greatbear.org
-
- ~~Contact Falling Fruit out of Colorado~~
- info@fallingfruit.org
+** ~~Email Garrett Kelly to get hand drawn apple map~~
+**** garrett.kelly@umconnect.umt.edu
+** ~~Email great bear grad student~~
+**** info@greatbear.org
+** ~~Contact Falling Fruit out of Colorado~~
+**** info@fallingfruit.org
 
 2. Talk to the Great Bear Foundation about what they want their app to look like
 3. Get whatever data the great bear foundation has
