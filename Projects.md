@@ -113,7 +113,7 @@ nature.
 
 ### A Lyft/Uber style application for Pedicabs and Cargo Bikes
 
-:bike: :package: :pizza: :apple:
+:bike: :gift: :pizza: :apple:
 
 With the recent changes in the Montana laws with regards to taxi cabs,
 new information companies such as Uber and Lyft can now move into this

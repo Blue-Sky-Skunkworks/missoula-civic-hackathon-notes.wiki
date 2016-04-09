@@ -19,6 +19,8 @@ budgets.
 As this is a wiki, learn about [[Editing This Wiki]] and add any pages
 you'd like to see.
 
+:smile: :computer:
+
 Happy Hacking!
 
 --- [The Missoula Civic Hackathon Team](mailto:info@blueskystewardship.org)
