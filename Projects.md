@@ -1,5 +1,3 @@
-[[/images/missoula-civic-hackathon-logo-1-small.png]]
-
 ## Potential Projects for The Missoula Civic Hackathon
 
 ### Managing the Urban Forest
