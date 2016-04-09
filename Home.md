@@ -1,12 +1,12 @@
-[[/images/missoula-civic-hackathon-logo-1-small.png]]
-
 ## Welcome to the Missoula Civic Hackathon wiki!
 
 This is a shared notebook for ideas related to Civic Hackathons and
-the Upcoming 2016 Missoula Civic Hackathon.
+the upcoming 2016 Summer Missoula Civic Hackathon.
 
 Contributing to the wiki is one good way for us all to move this
 forward collaboratively.
+
+<div style="height:10px;"></div>
 
 <span class="icon" onclick="page('/wiki/Mailing-List');">:incoming_envelope:</span> Join the [[Mailing List]].
 
