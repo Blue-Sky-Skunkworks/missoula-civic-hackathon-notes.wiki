@@ -8,19 +8,29 @@ the Upcoming 2016 Missoula Civic Hackathon.
 Contributing to the wiki is one good way for us all to move this
 forward collaboratively.
 
-Join the [[Mailing List]]. Help contribute to our survey of what other
-[[Hackathons]] have done and are doing, and read some interesting
-[[Articles]]. Share some [[Datasets]] that could be useful. Check out
-the proposed [[Projects]] and suggest a new one. See who our
-[[Sponsors]] are and help recruit some more. Or check out our
-[[Planning]] page with notes for the event such as meal plans and
-budgets.
+<span class="icon" onclick="page('/wiki/Mailing-List');">:incoming_envelope:</span> Join the [[Mailing List]].
 
-As this is a wiki, learn about [[Editing This Wiki]] and add any pages
-you'd like to see.
+<span class="icon" onclick="page('/wiki/Editing-This-Wiki');">:pencil2:</span> As this is
+a wiki, learn about [[Editing This Wiki]] and add any pages you'd like
+to see.
 
-:smile: :computer:
+<span class="icon" onclick="page('/wiki/Projects');">:apple:</span> Check out the proposed [[Projects]] and suggest a new one.
 
+<span class="icon" onclick="page('/wiki/Articles);">:newspaper:</span> Read some interesting [[Articles]].
+
+<span class="icon" onclick="page('/wiki/Hackathons');">:earth_asia:</span> Help
+contribute to our survey of what other [[Hackathons]] have done and
+are doing.
+
+<span class="icon" onclick="page('/wiki/Datasets');">:chart_with_upwards_trend:</span> Share some [[Datasets]] that could be useful.
+
+<div style="height:30px;"></div>
+<center>
 Happy Hacking!
-
---- [The Missoula Civic Hackathon Team](mailto:info@blueskystewardship.org)
+<div style="height:20px;"></div>
+:smile: :computer:
+</center>
+<div style="height:30px;"></div>
+<div style="padding:10px 30px 30px 0px;" align="right">
+&mdash; [[The Missoula Civic Hackathon Team]]
+</div>

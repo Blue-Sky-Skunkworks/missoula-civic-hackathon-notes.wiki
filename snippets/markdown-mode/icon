@@ -1,0 +1,4 @@
+#name : icon
+#key: icon
+# --
+<span class="icon" onclick="'${1:onclick}');">:${2:icon name}:</span>
