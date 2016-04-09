@@ -1,5 +1,3 @@
-[[/images/missoula-civic-hackathon-logo-1.png]]
-
 ## Welcome to the Missoula Civic Hackathon wiki!
 
 This is a shared notebook for ideas related to Civic Hackathons and
