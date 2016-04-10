@@ -176,6 +176,8 @@ web portal?
 
 ### Local Financing
 
+:moneybag: :currency_exchange: :bank: :atm: :slot_machine: :credit_card: :money_with_wings: :dollar: :pound: :euro: :yen:
+
 I think that *local financing *is a key focus area. Without understanding
 and reorganizing the capital flows through this town, the other listed
 issues cannot be properly catalyzed.
@@ -207,6 +209,8 @@ issues cannot be properly catalyzed.
 
 ### Closing the Loop on Construction Waste
 
+:construction: :house: :house_with_garden: :school: :office:
+
 Not sure what the project is here, but I know that the City of
 Missoula has an online database that includes all the building,
 engineering, and planning permits that the city has issued in the past
@@ -228,7 +232,7 @@ Many ideas were hashed out and one team formed: [[Got Wood]]
 
 ### Aerial Tree Mapping
 
-:evergreen_tree: :deciduous_tree:
+:evergreen_tree: :deciduous_tree: :balloon:
 
 How do we easily map all the trees in town using the newer and now
 very accessibly technologies such as digital cameras and smart phones
@@ -246,7 +250,7 @@ and such.
 
 ### Recyclables Pricing Index
 
-:newspaper:
+:newspaper: :dollar: :chart_with_upward_trend:
 
 
 I have a pressing issue with finding and analyzing data on recyclables
