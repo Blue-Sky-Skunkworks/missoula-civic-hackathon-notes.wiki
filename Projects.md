@@ -264,6 +264,13 @@ MRF facilities. It seems to be very secretive or expensive information.
 [[Recycling]]
 
 
+### Missoula Civic Hackathon Wiki
+
+This wiki is slated to be one of the best resources for civic hacking. Help it grow!
+
++ [[People]]
++ [[Cities]]
+
 
 ### sketches
 
