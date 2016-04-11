@@ -1,4 +1,4 @@
-## Press release for the 2015 Missoula Civic Hackathon
+## Press release for the first Missoula Civic Hackathon
 
 FOR IMMEDIATE RELEASE (not really!, still a draft)
 
