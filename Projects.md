@@ -279,5 +279,5 @@ This wiki is slated to be one of the best resources for civic hacking. Help it g
 + land degradation, over-grazing, erosion, pollution
 + tansportation system modeling
 + energy system modeling
-
++ leaning exchange ala Illich
 
