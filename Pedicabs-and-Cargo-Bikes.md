@@ -14,3 +14,18 @@ around town.
 
 http://tribune.com.pk/story/973988/pakistani-entrepreneurs-launch-uber-for-rickshaws/
 http://tribune.com.pk/story/970868/in-driving-seat-pink-rickshaws-take-to-the-city-roads/
+
+### Bike-Share-Data-Best-Practices
+
+https://github.com/BetaNYC/Bike-Share-Data-Best-Practices/wiki
+
+https://github.com/BetaNYC/Bike-Share-Data-Best-Practices
+
+This repo is designed to gather bike share data best practices AND
+socialize a list of open and free tools to hack on bike share
+data. This grows from Council Member Brad Lander introducing Int. No
+1117-2013 on 24 July 2013. This is a local law to amend the
+administrative code of the City of New York, in relation to requiring
+the complication of…
+
+
