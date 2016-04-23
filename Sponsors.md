@@ -46,4 +46,29 @@ Feel free to add businesses that we should approach.
 ### Services :computer:
 
 * [ ] [Submittable](http://www.submittable.com/)
-* [ ] [Code for America](http://www.codeforamerica.org/)
+
+
+#### Code for America
+
+We are an unoffical brigade of [Code for America](http://www.codeforamerica.org/)
+
+  https://www.codeforamerica.org/brigade/Missoula-Civic-Hackathon/
+
+
+#### Twilio
+
+[Twilio](http://twilio.com) gave us $500 in credit and %25 off future purchases.
+
+
+#### OpenDataSoft
+
+[OpenDataSoft](http://opendatasoft.com) gave us a free open data portal at
+
+  https://missoulacivichackathon.opendatasoft.com
+
+
+#### ESRI
+
+[ESRI](http://esri.org) has given us 1000 credits for their online ArcGIS systems.
+
+
