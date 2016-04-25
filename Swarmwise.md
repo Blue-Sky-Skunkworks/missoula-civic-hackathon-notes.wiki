@@ -34,89 +34,150 @@ for you for free, and you don’t let them.”
 ### PART I: BUILDING THE SWARM
 
 1. Understanding The Swarm
+
    The Swarm Is Open
+
    …And Transparent
+
    So You Have A Provocative Idea
 
 2. Launching Your Swarm
+
    Surviving The Initial Impact
+
    The Swarm’s First Task
+
    Dealing With Attention Junkies
 
 3. Getting Your Swarm Organized: Herding Cats
+
    The Three Magic Group Sizes
+
    Self-organization
+
    Org Charts And Organic Growth
+
    Meetings As Heartbeats
+
    Meetings Gone Overboard
+
    A Culture Of Leadership And Trust
 
 4. Control The Vision, But Never The Message
+
    You Do The Vision, The Swarm Does The Talking
 
 5. Help The Swarm Remix The Message
+
    Take To The Streets
+
    Scale Out, Out, Out
 
 ### PART II: LEADING THE SWARM
 
 5. Keep Everybody’s Eyes On
+
    Target, And Paint It Red Daily
+
    Project Management And Self-organization
+
    Draw The Timeline For All To See
+
    Setting Visible, Activating, And Inclusive Goals
+
    Different Leadership Styles
 
 6. Screw Democracy, We’re On A Mission From God
+
    Meritocracy And The Law Of Two Feet
+
    Empowering Like Crazy For Fun And Profit
+
    Mistakes Allowed Here
+
    The Magic Of The Consensus Circle
+
    Organizational Astronauts
+
    Dividing Scarce Resources
+
    Rewarding People
+
    Tampering With The Goal Of The Swarm
+
    Meetings Revisited
+
    Dealing With Mavericks
 
 7. Surviving Growth Unlike
+
    Anything The MBAs Have Seen
+
    Broadcasting And Maintaining Values
+
    Decentralized Leadership, Empty Boxes
+
    Grow With Having Fun
+
    Grinding, Grinding, Grinding
+
    Maintain One Value Set, One Value Base
+
    Seriously, One Power Base
 
 ### PART III: DELIVERING WITH THE SWARM
 
+
 8. Using Social Dynamics To Their Full Potential
+
    Social Links
+
    Growing On The Edges
+
    Heartbeat Messages
+
    Understanding The Activation Ladder
+
    Mobilizing Activists
+
    Calls To Arms: Perception Is Reality
+
    More Ways To Trick Perception
+
    Respecting Anonymity
+
    Rewarding The Long Tail
+
    Using Attention To Build A Community
 
 9. Managing Oldmedia
+
    Owning Your Issue In Oldmedia
+
    Media Breakthroughs
+
    The Gandhi Scale Is Accurate
+
    Who Writes The Press Release
+
    Avatar Faces Of The Swarm
+
    Getting Face Time: Be Where Cameras Are
+
    Scoring Those Op-eds
+
    Set Up A Press Center
 
 10. Beyond Success
+
     The Day After Success
+
     Going International
+
     Don’t Shoot For The Moon
+
     Final Words
+
 
 ### APPENDICES ETC.
 
@@ -240,14 +301,17 @@ volunteers, where people don’t work for the money either (as they
 aren’t getting any). Leadership and positive reinforcement are key.
 
 Perhaps most significantly, focus in the swarm is always on what
-everybody *can* do, and never what people *cannot* or *must* do.  This
-sets it completely apart from a traditional corporation or democratic
-institution, which focuses sharply on what people *must* do and what
-bounds and limits they are *confined to*. This difference is part of
-why a swarm can be so effective: everybody can find something he or
-she likes to do, all the time, off a suggested palette that furthers
-the swarm’s goals — and there is nobody there to tell people how
-things must or may not be done.
+everybody *can* do, and never what people *cannot* or *must* do.
+
+    Focus in the swarm is always on what everyone can do.
+
+This sets it completely apart from a traditional corporation or
+democratic institution, which focuses sharply on what people *must* do
+and what bounds and limits they are *confined to*. This difference is
+part of why a swarm can be so effective: everybody can find something
+he or she likes to do, all the time, off a suggested palette that
+furthers the swarm’s goals — and there is nobody there to tell people
+how things must or may not be done.
 
 Rather, people inspire one another. There are no report lines among
 activists. As everybody communicates with everybody else all the time,
@@ -263,6 +327,9 @@ informal but tremendously strong leadership structure where people
 seek out roles that maximize their impact in furthering the swarm’s
 goals — all happening organically without any central planning and
 organizational charts.
+
+    A swarm is led from the front lines. People who take initiative
+    usually get them.
 
 At the bottom line, what sets a swarm apart from traditional
 organizations is its blinding speed of operation, its next-to-nothing
@@ -333,6 +400,10 @@ couldn’t be enforced anyway. But it does mean that work isn’t applied
 to keep some people away from information that is available to other
 people — so when discussions are held online, they remain recorded and
 they remain readable.
+
+    “BEWARE OF HE WHO WOULD DENY YOU ACCESS TO INFORMATION, FOR IN HIS HEART, HE DREAMS HIMSELF YOUR MASTER.”
+
+    — COMMISSIONER PRAVIN LAL
 
 In the few cases where secrets are kept, they are to protect the
 privacy of people in the swarm, and anybody can easily find exactly
@@ -560,6 +631,8 @@ are all the advertising I ever did. The next two days, the site got
 three million hits. (Sweden has nine million people.) The media
 caught on quickly, too. Worldwide. On the third day, my photo
 was in a Pakistani paper.
+
+    Your idea needs to be tangible, credible, inclusive, and epic.
 
 My point here is, if you’re thinking hard about how to gather a swarm
 for your idea: don’t worry about advertising.
@@ -853,6 +926,9 @@ the next meeting.
 The organization consists only of relationships between people. For
 every new relationship that is created, the organization grows.
 
+    The organization consists only of relationships between people.
+
+
 ### DEALING WITH ATTENTION JUNKIES
 
 As the swarm has its initial successes, a very small number of people
@@ -1085,6 +1161,9 @@ subswarms everywhere that can attract and retain new people, and not
 just one centrally located chat channel. These subswarms, too, will
 have that social maximum size of 150.
 
+    When the swarm hits 150 people, you must start breaking it up into
+    smaller groups.
+
 Finally, the third magic group size is thirty. This is a group which
 falls between our tight working group and those we know by name, but
 not much more: we are capable of knowing more than just their names in
@@ -1239,6 +1318,8 @@ volunteer to become new geography leaders at lower levels in the
 scaffolding. Then, those leaders will grow the organization in turn,
 and so on.
 
+    A swarm optimizes for speed, trust, and scalability.
+
 The first time you notice that somebody you’ve never heard of has been
 appointed to formal responsibility, it feels like magic, and it shows
 that the scaling-out is working.
@@ -1304,6 +1385,9 @@ infrastructure. (These are roughly in order from most extroverted to
 most introverted.) All of these could — and maybe should — have their
 deputy in turn.
 
+    The typical support functions needed are PR/media, activism,
+    swarmcare, and web.
+
 The person responsible for *PR/media* would be responsible for
 interactions with oldmedia (newspapers, television, radio, etc.) at
 his or her particular geography. That includes sending press releases,
@@ -1361,6 +1445,8 @@ appoint people to roles because you think empty boxes look bad: an
 occupied box will block somebody else from filling that role, and so
 may be preventing the overall growth of the swarm if the person
 originally appointed to the box wasn’t really interested.
+
+    Don't be afraid of empty boxes in the org chart.
 
 So do not be afraid of empty boxes in the organizational chart.  They
 provide opportunity for somebody to step up to the plate informally,
@@ -1472,6 +1558,9 @@ day, you should probably refrain from all interactions with the swarm
 until that passes; if you don’t, those moods will become core
 organizational values.
 
+    If you're not taking care of yourself, you're not taking care of
+    your swarm.
+
 On the flip side of that coin, understanding, patience, collegiality,
 and passion are values that you want to show. Be aware of your own
 mood, and know that the swarm copies you — whether you are behaving in
@@ -1511,6 +1600,9 @@ actions. But a swarm doesn’t work like that. Also, the person who
 would have given that permission would probably be in a worse
 situation to determine if this action would work in the context the
 original activists had in mind.
+
+    Asking permission is asking somebody else to take accountability
+    for your actions.
 
 Of course, many balk at this. Letting activists run loose like this?
 Trusting them with your name and resources to this extent? I heard
@@ -1805,6 +1897,9 @@ rule of the net springs to life: “If you see something you don’t like,
 contribute with something you do like.”
 
 This rule is absolutely paramount, and it is you who must enforce it.
+
+    Enforce the principle of “If you see something you don't like,
+    contribute with something you do like.”
 
 One of the worst things that can happen to the swarm is the emergence
 of a backseat driver culture, where those who take initiatives and
@@ -2342,6 +2437,9 @@ almost hear Stalin’s maniacal laughter in the background as Eastern
 Europe was being enslaved when somebody manages to get authority
 without the accompanying accountability.
 
+    Accountability and authority must always go hand in hand as they
+    are delegated.
+
 The takeaway here is that authority and accountability must always
 follow each other in the concept of responsibility. Your swarm’s
 leaders will not have much of either, though, to be honest. They may
@@ -2426,6 +2524,9 @@ there ever “You should be doing X.” There is just “We all need X to
 happen.” You don’t need to point at somebody, or even imply who should
 do it. Somebody will.
 
+    A subtle but important part of leading a swarm is to always talk
+    in “we” form.
+
 Let’s take these three values one at a time.
 
 *We can do this*: Part of what energizes a swarm is the realization
@@ -2447,6 +2548,9 @@ already been to the moon. Everybody knows that. So shoot for Mars
 instead! That project would energize people, *electrify* people. In
 contrast, you’ll never get a swarm energized around the idea of making
 the most professional tax audit.)
+
+    Keep saying “This is hard work”, “This will change the world”, “We
+    can do this.”
 
 *We are going to change the world for the better*: Keep repeating your
 vision of how fantastic the world will look after the swarm has
@@ -2568,6 +2672,8 @@ schedule and the plan every day to account for changes in a fluid
 reality. You can’t change the events of the past, but you can replan
 for the future to accommodate for what has already happened.
 
+    Make all the targets visible and show the progress toward them.
+
 Every day, you need to make sure that everybody in the swarm can check
 how far the swarm as a whole has progressed toward the nearest subgoal
 and toward the end goal. Paint the targets bright red on a daily basis
@@ -2614,6 +2720,9 @@ of low quality because you somehow goof off and think you’re playing
 games while producing it; rather, it’s about finding ways to engage
 the reward mechanisms of the brain for doing brilliant work in the
 same ways that successful video games do.)
+
+    Anything you measure in public will get improved. Make sure it's
+    the right thing.
 
 Three things emerge as important here. First, the conclusion that
 things that aren’t measured don’t get handled well, or indeed at all.
@@ -2785,6 +2894,9 @@ stage. If you make people comfortable with acting, and lower the bar
 as far as you can for people to take action within their comfort zone,
 then things will happen just as you instruct.
 
+    Vary your leadership style with people's experience of the topic
+    at hand.
+
 Same thing with handing out flyers, as we discussed in the last
 chapter. You need to make sure that every flyer handout is preceded by
 a very direct and inclusive instruction detailing every part of
@@ -2851,6 +2963,9 @@ You need to be aware of these group phases in group psychology, and,
 in particular, you need to know that a small amount of conflict is
 actually a step of progress. A group that remains polite to each other
 has not learned to work well together.
+
+    People that are polite to each other have not yet learned how to
+    work as a team.
 
 We’ll take a closer look at group psychology and the inevitable
 conflict resolution in the next chapter, as we discuss how to make
