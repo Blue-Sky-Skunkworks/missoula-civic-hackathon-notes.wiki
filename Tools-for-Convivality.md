@@ -118,23 +118,22 @@ tried to define conceptually alternative modes that would fit a
 postindustrial age. During tine late sixties this research centered on
 educational devices. By 1970 we had found that:
 
-1\. Universal education through compulsory schooling is not possible.
+1. Universal education through compulsory schooling is not possible.
 
-**xxii INTRODUCTION**
 
-****
->
-> 2\.****Alternative devices for the production and marketing of mass
-> education are technically more feasible and ethically less tolerable than
-> compulsory graded schools. Such new educational arrangements are now on the
-> verge of replacing traditional school systems in rich and in poor countries.
-> They are potentially more effective in the conditioning of job-holders and
-> consumers in an industrial economy. They are therefore more attractive****for the management of present societies, more seductive for the people,
-> and insidiously destructive of fundamental values.
->
-> 3\. A society committed to high levels of shared learning and critical
-> personal intercourse must set pedagogical limits on industrial
-> growth.
+2. ****Alternative devices for the production and marketing of mass
+education are technically more feasible and ethically less tolerable
+than compulsory graded schools. Such new educational arrangements are
+now on the verge of replacing traditional school systems in rich and
+in poor countries.  They are potentially more effective in the
+conditioning of job-holders and consumers in an industrial
+economy. They are therefore more attractive****for the management of
+present societies, more seductive for the people, and insidiously
+destructive of fundamental values.
+
+3. A society committed to high levels of shared learning and critical
+personal intercourse must set pedagogical limits on industrial
+growth.
 
 I have published the results of this research in a previous volume of
 _World Perspectives, _entitled _Deschooling Society. _I clarified some
@@ -156,21 +155,14 @@ is well formulated only if these limits apply both to goods and to services
 which are produced in an industrial mode. So we set out to clarify these
 limits.
 
-I here submit the concept of a multidimensional balance of human life which
-can serve as a framework for evaluating man's relation to his tools. In each of
-several dimensions of this balance it is possible to identify a natural scale.
-When an enterprise grows beyond a certain point on this scale, it first
-frustrates the end for
-
-**xxiii INTRODUCTION**
-
-****
-
-which it was originally designed, and then rapidly becomes a threat to
-society itself. These scales must be identified and the
-
-parameters of human endeavors within which human life remains viable must be
-explored.
+I here submit the concept of a multidimensional balance of human life
+which can serve as a framework for evaluating man's relation to his
+tools. In each of several dimensions of this balance it is possible to
+identify a natural scale.  When an enterprise grows beyond a certain
+point on this scale, it first frustrates the end for which it was
+originally designed, and then rapidly becomes a threat to society
+itself. These scales must be identified and the parameters of human
+endeavors within which human life remains viable must be explored.
 
 Society can be destroyed when further growth of mass production renders the
 milieu hostile, when it extinguishes the free use of the natural abilities of
@@ -197,23 +189,20 @@ power of man's tools when they tend to overwhelm man and his goals. Such a
 theory should help people invert the present structure of major institutions. I
 hope that this essay will enhance the formulation of such a theory.
 
-It is now difficult to imagine a modern society in which industrial growth is
-balanced and kept in check by several complementary, distinct, and equally
-scientific modes of production. Our vision of the possible and the feasible is
-so restricted by industrial expectations that any alternative to more mass
-production sounds like a return to past oppression or like a Utopian design for
-noble savages. In fact, however, the vision of new pos-
-
-**xxiv** **INTRODUCTION**
-
-****
-
-sibilities requires only the recognition that scientific discoveries can be
-useful in at least two opposite ways. The first leads to specia- lization of
-functions, institutionalization of values and centralization of power and turns
-people into the accessories of bureaucracies or machines. The second enlarges
-the range of each person's competence, control, and initiative, limited only by
-other individuals' claims to an equal range of power and freedom.
+It is now difficult to imagine a modern society in which industrial
+growth is balanced and kept in check by several complementary,
+distinct, and equally scientific modes of production. Our vision of
+the possible and the feasible is so restricted by industrial
+expectations that any alternative to more mass production sounds like
+a return to past oppression or like a Utopian design for noble
+savages. In fact, however, the vision of new possibilities requires
+only the recognition that scientific discoveries can be useful in at
+least two opposite ways. The first leads to specia- lization of
+functions, institutionalization of values and centralization of power
+and turns people into the accessories of bureaucracies or
+machines. The second enlarges the range of each person's competence,
+control, and initiative, limited only by other individuals' claims to
+an equal range of power and freedom.
 
 To formulate a theory about a future society both very modern and not
 dominated by industry, it will be necessary to recognize natural scales and
@@ -242,28 +231,21 @@ and opposite to the austere meaning of modern _"eutrapelia," _which I
 intend. By applying the term "convivial" to tools rather than to people, I hope
 to forestall confusion.
 
-"Austerity," which says something about people, has also been degraded and
-has acquired a bitter taste, while for Aristotle or
-
-**xxv INTRODUCTION**
-
-****
-
-Aquinas it marked the foundation of friendship. In the _Summa Theologica,
-_II, II, in the 186th question, article 5, Thomas deals with disciplined and
-creative playfulness. In his third response he defines "austerity" as a virtue
-which does not exclude all enjoyments, but only those which are distracting from
-or destructive of personal relatedness. For Thomas "austerity" is a
-complementary part of a more embracing virtue, which he calls friendship or
-joyfulness. It is the fruit of an apprehension that things or tools could
-destroy rather than enhance _eutrapelia _(or graceful playfulness) in
-personal relations.\*
+"Austerity," which says something about people, has also been degraded
+and has acquired a bitter taste, while for Aristotle or Aquinas it
+marked the foundation of friendship. In the _Summa Theologica, _II,
+II, in the 186th question, article 5, Thomas deals with disciplined
+and creative playfulness. In his third response he defines "austerity"
+as a virtue which does not exclude all enjoyments, but only those
+which are distracting from or destructive of personal relatedness. For
+Thomas "austerity" is a complementary part of a more embracing virtue,
+which he calls friendship or joyfulness. It is the fruit of an
+apprehension that things or tools could destroy rather than enhance
+_eutrapelia _(or graceful playfulness) in personal relations.\*
 
 \* Hugo v. Rahner, _Man at Play, _New York, 1972\.
 
-**Chapter I**
-
-**Two Watersheds**
+### Chapter I — Two Watersheds
 
 The year 1913 marks a watershed in the history of modern medicine. Around
 that year a patient began to have more than a fifty-fifty chance that a graduate
@@ -273,25 +255,24 @@ the medical science of the time). Many shamans and herb doctors familiar with
 local diseases and remedies and trusted by their clients had always had equal or
 better results.
 
-Since then medicine has gone on to define what constitutes disease and its
-treatment. The Westernized public learned to demand effective medical practice
-as defined by the progress of medical science. For the first time in history
-doctors could measure their efficiency against scales which they themselves had
-devised. This progress was due to a new perspective of the origins of some
-ancient scourges; water could be purified and infant mortality lowered; rat
-control could disarm the plague; treponemas could be made visible under the
-microscope and Salvarsan could eliminate them with statistically defined risks
-of poisoning the patient; syphilis could be avoided, or recognized and cured by
-rather simple procedures; diabetes could be diagnosed and self-treatment with
-insulin could prolong the life of the patient. Paradoxically, the simpler the
-tools became, the more the medical profession insisted on a monopoly of their
-application, the longer became the training demanded before a medicine man was
-initiated into the legitimate use of the simplest tool, and the more the entire
-population felt dependent on the doctor. Hygiene
-
-**2 TOOLS FOR CONVIVIALITY**
-
-turned from being a virtue into a professionally organized ritual at the
+Since then medicine has gone on to define what constitutes disease and
+its treatment. The Westernized public learned to demand effective
+medical practice as defined by the progress of medical science. For
+the first time in history doctors could measure their efficiency
+against scales which they themselves had devised. This progress was
+due to a new perspective of the origins of some ancient scourges;
+water could be purified and infant mortality lowered; rat control
+could disarm the plague; treponemas could be made visible under the
+microscope and Salvarsan could eliminate them with statistically
+defined risks of poisoning the patient; syphilis could be avoided, or
+recognized and cured by rather simple procedures; diabetes could be
+diagnosed and self-treatment with insulin could prolong the life of
+the patient. Paradoxically, the simpler the tools became, the more the
+medical profession insisted on a monopoly of their application, the
+longer became the training demanded before a medicine man was
+initiated into the legitimate use of the simplest tool, and the more
+the entire population felt dependent on the doctor. Hygiene turned
+from being a virtue into a professionally organized ritual at the
 altar of a science.
 
 Infant mortality was lowered, common forms of infection were prevented or
@@ -317,23 +298,20 @@ were assuming control over the patient's entire life, could still be regarded as
 a caricature. Only in the mid-fifties did it become evident that medicine had
 passed a second watershed and had itself created new kinds of disease.
 
-Foremost among iatrogenic (doctor-induced) diseases was the pretense of
-doctors that they provided their clients with superior health. First, social
-planners and doctors became its victims. Soon this epidemic aberration spread to
-society at large. Then, during the last fifteen years, professional medicine
-became a major threat to health. Huge amounts of money were spent to stem
-immeasurable damage caused by medical treatments. The cost of healing was
-dwarfed by the cost of extending sick life; more people survived longer months
-with their lives hanging on a plastic tube, imprisoned in iron lungs, or hooked
-onto kidney machines. New sickness was defined and institutionalized; the cost
-of enabling people to survive in unhealthy cities and in sickening jobs sky-
-
-****
-
-**3 TWO WATERSHEDS **
-
-rocketed. The monopoly of the medical profession was extended over an
-increasing range of everyday occurrences in every man's life.
+Foremost among iatrogenic (doctor-induced) diseases was the pretense
+of doctors that they provided their clients with superior
+health. First, social planners and doctors became its victims. Soon
+this epidemic aberration spread to society at large. Then, during the
+last fifteen years, professional medicine became a major threat to
+health. Huge amounts of money were spent to stem immeasurable damage
+caused by medical treatments. The cost of healing was dwarfed by the
+cost of extending sick life; more people survived longer months with
+their lives hanging on a plastic tube, imprisoned in iron lungs, or
+hooked onto kidney machines. New sickness was defined and
+institutionalized; the cost of enabling people to survive in unhealthy
+cities and in sickening jobs skyrocketed. The monopoly of the medical
+profession was extended over an increasing range of everyday
+occurrences in every man's life.
 
 The exclusion of mothers, aunts, and other nonprofessionals from the care of
 their pregnant, abnormal, hurt, sick, or dying relatives and friends resulted in
@@ -363,59 +341,59 @@ the rich will be given more treatment for iatrogenic diseases and the poor will
 just suffer from them.
 
 After this second turning point, the unwanted hygienic by-products of
-medicine began to affect entire populations rather than just individual men. In
-rich countries medicine began to sustain the middle-aged until they became
-decrepit and needed more doctors and increasingly complex medical tools. In
-poor
+medicine began to affect entire populations rather than just
+individual men. In rich countries medicine began to sustain the
+middle-aged until they became decrepit and needed more doctors and
+increasingly complex medical tools. In poor countries, thanks to
+modern medicine, a larger percentage of children began to survive into
+adolescence and more women survived more pregnancies.  Populations
+increased beyond the capacities of their environments and the
+restraints and efficiencies of their cultures to nurture them. Western
+doctors abused drugs for the treatment of diseases with which native
+populations had learned to live. As a result they bred new strains of
+disease with which modern treatment, natural immunity, and traditional
+culture could not cope. On a world-wide scale, but particularly in the
+U.S.A., medical care concentrated on breeding a human stock that was
+fit only for domesticated life within an increasingly more costly,
+man-made, scientifically controlled environment. One of the main
+speakers at the 1970 AMA convention exhorted her pediatric colleagues
+to consider each newborn baby as a _patient _until the child could be
+certified as healthy. Hospital-born, formula-fed, antibiotic-stuffed
+children thus grow into adults who can breathe the air, eat the food,
+and survive the lifelessness of a modern city, who will breed and
+raise at almost any cost a generation even more dependent on medicine.
 
-**4 TOOLS FOR CONVIVIALITY**
-
-countries, thanks to modern medicine, a larger percentage of children began
-to survive into adolescence and more women survived more pregnancies.
-Populations increased beyond the capacities of their environments and the
-restraints and efficiencies of their cultures to nurture them. Western doctors
-abused drugs for the treatment of diseases with which native populations had
-learned to live. As a result they bred new strains of disease with which modern
-treatment, natural immunity, and traditional culture could not cope. On a
-world-wide scale, but particularly in the U.S.A., medical care concentrated on
-breeding a human stock that was fit only for domesticated life within an increasingly more costly, man-made,
-scientifically controlled environment. One of the main speakers at the 1970 AMA
-convention exhorted her pediatric colleagues to consider each newborn baby as a _patient _until the child could be certified as healthy. Hospital-born,
-formula-fed, antibiotic-stuffed children thus grow into adults who can breathe
-the air, eat the food, and survive the lifelessness of a modern city, who will
-breed and raise at almost any cost a generation even more dependent on
-medicine.
-
-Bureaucratic medicine spread over the entire world. In 1968, after twenty
-years of Mao's regime, the Medical College of Shanghai had to conclude that it
-was engaged in the training of "so-called first-rate doctors ... who ignore five
-million peasants and serve only minorities in cities. They create large expenses
-for routine laboratory examinations . . . Describe huge amounts of antibiotics
-unnecessarily . . . and in the absence of hospital or laboratory facilities have
-to limit themselves to explaining the mechanisms of the disease to people for
-whom they cannot do anything, and to whom this explanation is irrelevant." In
-China this recognition led to a major institutional inversion. Today, the same
-college reports that one million health workers have reached acceptable levels
-of competence. These health workers are laymen who in periods of low
-agricultural manpower needs have attended short courses, starting with the
-dissection of pigs, gone on to the performance of routine lab tests, the study
-of the elements of bacteriology, pathology, clinical medicine, hygiene, and
-acupuncture, and continued in apprenticeship with doctors or previously trained
-colleagues. These "barefoot doctors" re-
-
-**5 TWO WATERSHEDS **
-
-main at their work places but are excused occasionally when fellow workers
-require their assistance. They have responsibility for environmental sanitation,
-for health education, immunization, first aid, primary medical care, post
-illness follow-up, as well as for gynecological assistance, birth control, and
-abortion education. Ten years after the second watershed of Western medicine had
-been acknowledged, China intends to have one fully competent health worker for
-every hundred people. China has proved that a sudden inversion of a major
-institution is possible. It remains to be seen if this deprofessionalization can
-be sustained against the overweening ideology of unlimited progress and
-pressures from classical doctors to incorporate their barefoot homonym as
-part-time professionals on the bottom rung of a medical hierarchy.
+Bureaucratic medicine spread over the entire world. In 1968, after
+twenty years of Mao's regime, the Medical College of Shanghai had to
+conclude that it was engaged in the training of "so-called first-rate
+doctors ... who ignore five million peasants and serve only minorities
+in cities. They create large expenses for routine laboratory
+examinations . . . Describe huge amounts of antibiotics unnecessarily
+. . . and in the absence of hospital or laboratory facilities have to
+limit themselves to explaining the mechanisms of the disease to people
+for whom they cannot do anything, and to whom this explanation is
+irrelevant." In China this recognition led to a major institutional
+inversion. Today, the same college reports that one million health
+workers have reached acceptable levels of competence. These health
+workers are laymen who in periods of low agricultural manpower needs
+have attended short courses, starting with the dissection of pigs,
+gone on to the performance of routine lab tests, the study of the
+elements of bacteriology, pathology, clinical medicine, hygiene, and
+acupuncture, and continued in apprenticeship with doctors or
+previously trained colleagues. These "barefoot doctors" remain at
+their work places but are excused occasionally when fellow workers
+require their assistance. They have responsibility for environmental
+sanitation, for health education, immunization, first aid, primary
+medical care, post illness follow-up, as well as for gynecological
+assistance, birth control, and abortion education. Ten years after the
+second watershed of Western medicine had been acknowledged, China
+intends to have one fully competent health worker for every hundred
+people. China has proved that a sudden inversion of a major
+institution is possible. It remains to be seen if this
+deprofessionalization can be sustained against the overweening
+ideology of unlimited progress and pressures from classical doctors to
+incorporate their barefoot homonym as part-time professionals on the
+bottom rung of a medical hierarchy.
 
 In the West during the sixties dissatisfaction with medicine grew in
 proportion to its cost, reaching the greatest intensity in the U.S.A. Rich
@@ -426,23 +404,22 @@ rich in the United States can now afford what all people in poor countries have:
 personal attention around the deathbed. An American can now spend in two days of
 private nursing the median yearly cash income of the world's population.
 
-Instead of exposing the systemic disorder, however, only the symptoms of
-"sick" medicine are now publicly indicted in the United States. Spokesmen for
-the poor object to the capitalist prejudices of the AMA and the income of
-doctors. Community leaders object to the lack of community control over the
-delivery systems of professional health maintenance or of sick care, believing
-that laymen on hospital boards can harness professional medics. Black spokesmen
-object to the concentration of research grants on the types of disease which
-tend to strike the white, elderly, overfed foundation official who approves
-them. They ask for research on sickle-cell anemia, which strikes only the black.
-The general voter hopes that the end of the war in Vietnam will make more funds
-available for an increase of medical production. This general concern with
-symptoms, however, distracts attention from
-
-**6 TOOLS FOR********CONVIVIALITY**
-
-the malignant expansion of_institutional _health care which is at the
-root of the rising costs and demands and the decline in wellbeing.
+Instead of exposing the systemic disorder, however, only the symptoms
+of "sick" medicine are now publicly indicted in the United
+States. Spokesmen for the poor object to the capitalist prejudices of
+the AMA and the income of doctors. Community leaders object to the
+lack of community control over the delivery systems of professional
+health maintenance or of sick care, believing that laymen on hospital
+boards can harness professional medics. Black spokesmen object to the
+concentration of research grants on the types of disease which tend to
+strike the white, elderly, overfed foundation official who approves
+them. They ask for research on sickle-cell anemia, which strikes only
+the black.  The general voter hopes that the end of the war in Vietnam
+will make more funds available for an increase of medical
+production. This general concern with symptoms, however, distracts
+attention from the malignant expansion of_institutional _health care
+which is at the root of the rising costs and demands and the decline
+in wellbeing.
 
 The crisis of medicine lies on a much deeper level than its symptoms reveal
 and is consistent with the present crisis of all industrial institutions. It
@@ -468,28 +445,27 @@ widely available. The positive contribution of modern medicine to individual
 health during the early part of the twentieth century can hardly be
 questioned.
 
-But then medicine began to approach the second watershed. Every year medical
-science reported a new breakthrough. Practitioners of new specialties
-rehabilitated some individuals suffering from rare diseases. The practice of
-medicine became centered on the performance of hospital-based staffs. Trust in
-miracle cures obliterated good sense and traditional wisdom on healing and
-health care. The irresponsible use of drugs spread from doctors to the general
-public. The second watershed was approached when the marginal utility of further
-professionalization declined,
-
-**7** **TWO WATERSHEDS **
-
-at least insofar as it can be expressed in terms of the physical well-being
-of the largest number of people. The second watershed was superseded when the
-marginal disutility increased as further monopoly by the medical establishment
-became an indicator of more suffering for larger numbers of people. After the
-passage of this second watershed, medicine still claimed continued progress, as
-measured by the new landmarks doctors set for them-selves and then reached: both
-predictable discoveries and costs. For instance, a few patients survived longer
-with transplants of various organs. On the other hand, the total social cost
-exacted by medicine ceased to be measurable in conventional terms. Society can
-have no quantitative standards by which to add up the negative value of
-illusion, social control, prolonged suffering, loneliness, genetic
+But then medicine began to approach the second watershed. Every year
+medical science reported a new breakthrough. Practitioners of new
+specialties rehabilitated some individuals suffering from rare
+diseases. The practice of medicine became centered on the performance
+of hospital-based staffs. Trust in miracle cures obliterated good
+sense and traditional wisdom on healing and health care. The
+irresponsible use of drugs spread from doctors to the general
+public. The second watershed was approached when the marginal utility
+of further professionalization declined, at least insofar as it can be
+expressed in terms of the physical well-being of the largest number of
+people. The second watershed was superseded when the marginal
+disutility increased as further monopoly by the medical establishment
+became an indicator of more suffering for larger numbers of
+people. After the passage of this second watershed, medicine still
+claimed continued progress, as measured by the new landmarks doctors
+set for them-selves and then reached: both predictable discoveries and
+costs. For instance, a few patients survived longer with transplants
+of various organs. On the other hand, the total social cost exacted by
+medicine ceased to be measurable in conventional terms. Society can
+have no quantitative standards by which to add up the negative value
+of illusion, social control, prolonged suffering, loneliness, genetic
 deterioration, and frustration produced by medical treatment.
 
 Other industrial institutions have passed through the same two watersheds.
@@ -503,22 +479,17 @@ achievement is used as a rationale for the exploitation of society as a whole in
 the service of a value which is determined and constantly revised by an element
 of society, by one of its self-certifying professional �lites.
 
-In the case of transportation it has taken almost a century to pass from an
-era served by motorized vehicles to the era in which society has been reduced to
-virtual enslavement to the car. During the American Civil War steam power on
-wheels became effective. The new economy in transportation enabled many people
-to travel by rail at the speed of a royal coach, and to do so with a comfort
-kings had not dared dream of. Gradually, desirable locomotion was associated and
-finally identified with high vehicular speeds. But when transportation had
-passed through its second watershed, vehicles had created more distances than
-they helped
-
-****
-
-**8 TOOLS FOR CONVIVIALITY**
-
-to bridge; more time was used by the entire society for the sake of traffic
-than was "saved."
+In the case of transportation it has taken almost a century to pass
+from an era served by motorized vehicles to the era in which society
+has been reduced to virtual enslavement to the car. During the
+American Civil War steam power on wheels became effective. The new
+economy in transportation enabled many people to travel by rail at the
+speed of a royal coach, and to do so with a comfort kings had not
+dared dream of. Gradually, desirable locomotion was associated and
+finally identified with high vehicular speeds. But when transportation
+had passed through its second watershed, vehicles had created more
+distances than they helped to bridge; more time was used by the entire
+society for the sake of traffic than was "saved."
 
 It is sufficient to recognize the existence of these two watersheds in order
 to gain a fresh perspective on our present social crisis. In one decade several
@@ -554,10 +525,6 @@ information is more of it. It has become fashionable to say that where science
 and technology have created problems, it is only more scientific understanding
 and better technology that can carry us past them.
 
-**9** **TWO WATERSHEDS **
-
-****
-
 The cure for bad management is more management. The cure for specialized
 research is more costly interdisciplinary research, just as the cure for
 polluted rivers is more costly nonpolluting detergents. The pooling of stores of
@@ -565,9 +532,7 @@ information, the building up of a knowledge stock, the attempt to overwhelm
 present problems by the introduction of more science is the ultimate attempt to
 solve a crisis by escalation.
 
-**Chapter II**
-
-**Convivial Reconstruction**
+### Chapter II — Convivial Reconstruction
 
 ****
 
@@ -591,18 +556,13 @@ need new tools to work with rather than tools that "work" for them. They need
 technology to make the most of the energy and imagination each has, rather than
 more well-programmed energy slaves.
 
-I believe that society must be reconstructed to enlarge the contribution of
-autonomous individuals and primary groups to the total effectiveness of a new
-system of production designed to satisfy the human needs which it also
-determines. In fact, the institutions of industrial society do just the
-opposite. As the
-
-****
-
-**11 CONVIVIAL RECONSTRUCTION**
-
-power of machines increases, the role of persons more and more decreases to
-that of mere consumers.
+I believe that society must be reconstructed to enlarge the
+contribution of autonomous individuals and primary groups to the total
+effectiveness of a new system of production designed to satisfy the
+human needs which it also determines. In fact, the institutions of
+industrial society do just the opposite. As the power of machines
+increases, the role of persons more and more decreases to that of mere
+consumers.
 
 Individuals need tools to move and to dwell. They need remedies for their
 diseases and means to communicate with one another. People cannot make all these
@@ -629,24 +589,22 @@ intrinsic ethical value. I believe that, in any society, as conviviality is
 reduced below a certain level, no amount of industrial productivity can
 effectively satisfy the needs it creates among society's members.
 
-Present institutional purposes, which hallow industrial productivity at the
-expense of convivial effectiveness, are a major factor in the amorphousness and
-meaninglessness that plague contemporary society. The increasing demand for
-products has come to define society's process. I will suggest how this present
-trend can be reversed and how modern science and technology can be used to endow
-human activity with unprecedented effectiveness. This reversal would permit the
-evolution of a life style and of a political system which give priority to the
-protection, the maximum use, and the enjoyment of the one resource that is
-almost
-
-**12 TOOLS FOR CONVIVIALITY**
-
-equally distributed among all people: personal energy under personal control.
-I will argue that we can no longer live and work effectively without public
-controls over tools and institutions that curtail or negate any person's right
-to the creative use of his or her energy. For this purpose we need procedures to
-ensure that controls over the tools of society are established and governed by
-political process rather than by decisions by experts.
+Present institutional purposes, which hallow industrial productivity
+at the expense of convivial effectiveness, are a major factor in the
+amorphousness and meaninglessness that plague contemporary
+society. The increasing demand for products has come to define
+society's process. I will suggest how this present trend can be
+reversed and how modern science and technology can be used to endow
+human activity with unprecedented effectiveness. This reversal would
+permit the evolution of a life style and of a political system which
+give priority to the protection, the maximum use, and the enjoyment of
+the one resource that is almost equally distributed among all people:
+personal energy under personal control.  I will argue that we can no
+longer live and work effectively without public controls over tools
+and institutions that curtail or negate any person's right to the
+creative use of his or her energy. For this purpose we need procedures
+to ensure that controls over the tools of society are established and
+governed by political process rather than by decisions by experts.
 
 The transition to socialism cannot be effected without an inversion of our
 present institutions and the substitution of convivial for industrial tools. At
@@ -676,19 +634,17 @@ with output goals. What is right comes to be subordinated to what is good for
 institutions. Justice is debased to mean the equal distribution of institutional
 wares.
 
-The individual's autonomy is intolerably reduced by a society that defines
-the maximum satisfaction of the maximum number as the largest consumption of
-industrial goods. Alternate political
-
-**13** **CONVIVIAL RECONSTRUCTION **
-
-arrangements would have the purpose of permitting all people to define the
-images of their own future. New politics would aim principally to exclude the
-design of artifacts and rules that are obstacles to the exercise of this
-personal freedom. Such politics would limit the scope of tools as demanded by
-the protection of three values: survival, justice, and self-defined work. I take
-these values to be fundamental to any convivial society, however different one
-such society might be from another in practice, institutions, or rationale.
+The individual's autonomy is intolerably reduced by a society that
+defines the maximum satisfaction of the maximum number as the largest
+consumption of industrial goods. Alternate political arrangements
+would have the purpose of permitting all people to define the images
+of their own future. New politics would aim principally to exclude the
+design of artifacts and rules that are obstacles to the exercise of
+this personal freedom. Such politics would limit the scope of tools as
+demanded by the protection of three values: survival, justice, and
+self-defined work. I take these values to be fundamental to any
+convivial society, however different one such society might be from
+another in practice, institutions, or rationale.
 
 Each of these three values imposes its own limits on tools. The _conditions
 for survival _are necessary but not sufficient to ensure justice; people can
@@ -709,35 +665,32 @@ the hands of a Leviathan would sacrifice equal control over inputs to the
 semblance of an equal distribution of outputs. Rationally designed convivial
 tools have become the basis for participatory justice.
 
-But this does not mean that the transition from our present to a convivial
-mode of production can be accomplished without serious threats to the survival
-of many people. At present the relationship between people and their tools is
-suicidally distorted. The survival of Pakistanis depends on Canadian grain, and
-the survival of New Yorkers on world-wide exploitation of natural resources. The
-birth pangs of a convivial world society will inevitably be violently painful
-for hungry Indians and for helpless New Yorkers. I will later argue that the
-transition from the present mode of production, which is Overwhelmingly
-industrial, toward con-
-
-****
-
-**14 TOOLS FOR CONVIVIALITY**
-
-viviality may start suddenly. But for the sake of the survival of many people
-it will be desirable that the transition does not happen all at once. I argue
-that survival in justice is possible only at the cost of those sacrifices
-implicit in the adoption of a convivial mode of production and the universal
-renunciation of unlimited progeny, affluence, and power on the part of both
-individuals and groups. This price cannot be extorted by some despotic
-Leviathan, nor elicited by social engineering. People will rediscover the value
-of joyful sobriety and liberating austerity only if they relearn to depend on
-each other rather than on energy slaves. The price for a convivial society will
-be paid only as the result of a political process which reflects and promotes
-the society-wide inversion of present industrial consciousness. This political
-process will find its concrete expression not in some taboo, but in a series of
-temporary agreements on one or the other concrete limitation of means,
-constantly adjusted under the pressure of conflicting insights and
-interests.
+But this does not mean that the transition from our present to a
+convivial mode of production can be accomplished without serious
+threats to the survival of many people. At present the relationship
+between people and their tools is suicidally distorted. The survival
+of Pakistanis depends on Canadian grain, and the survival of New
+Yorkers on world-wide exploitation of natural resources. The birth
+pangs of a convivial world society will inevitably be violently
+painful for hungry Indians and for helpless New Yorkers. I will later
+argue that the transition from the present mode of production, which
+is Overwhelmingly industrial, toward conviviality may start
+suddenly. But for the sake of the survival of many people it will be
+desirable that the transition does not happen all at once. I argue
+that survival in justice is possible only at the cost of those
+sacrifices implicit in the adoption of a convivial mode of production
+and the universal renunciation of unlimited progeny, affluence, and
+power on the part of both individuals and groups. This price cannot be
+extorted by some despotic Leviathan, nor elicited by social
+engineering. People will rediscover the value of joyful sobriety and
+liberating austerity only if they relearn to depend on each other
+rather than on energy slaves. The price for a convivial society will
+be paid only as the result of a political process which reflects and
+promotes the society-wide inversion of present industrial
+consciousness. This political process will find its concrete
+expression not in some taboo, but in a series of temporary agreements
+on one or the other concrete limitation of means, constantly adjusted
+under the pressure of conflicting insights and interests.
 
 In this volume I want to offer a methodology by which to recognize means
 which have turned into ends. My subject is tools and not intentions. The choice
@@ -751,23 +704,20 @@ flowering of surprises far beyond anyone's imagination and hope. I am not
 proposing a Utopia, but a procedure that provides each community with the choice
 of its unique social arrangements.
 
-2\. I do not want to contribute to an engineering manual for the design of
-convivial institutions or tools, nor do I want to engage in a sales campaign for
-what would be obviously a better technology. My purpose is to lay down criteria
-by which the manipulation of people for the sake of their tools can be
-immediately recognized, and thus to exclude those artifacts and institutions
-which inevitably extinguish a convivial life style. Paradoxically, a society of
-simple tools that allows men to achieve purposes with energy fully under their
-own control is now difficult to imagine. Our imaginations have been industrially
-de-
-
-**15 CONVIVIAL RECONSTRUCTION **
-
-formed to conceive only what can be molded into an engineered system of
-social habits that fit the logic of large-scale production. We have almost lost
-the ability to frame in fancy a world in which sound and shared reasoning sets
-limits to everybody's power to interfere with anybody's equal power to shape the
-world.
+2\. I do not want to contribute to an engineering manual for the
+design of convivial institutions or tools, nor do I want to engage in
+a sales campaign for what would be obviously a better technology. My
+purpose is to lay down criteria by which the manipulation of people
+for the sake of their tools can be immediately recognized, and thus to
+exclude those artifacts and institutions which inevitably extinguish a
+convivial life style. Paradoxically, a society of simple tools that
+allows men to achieve purposes with energy fully under their own
+control is now difficult to imagine. Our imaginations have been
+industrially deformed to conceive only what can be molded into an
+engineered system of social habits that fit the logic of large-scale
+production. We have almost lost the ability to frame in fancy a world
+in which sound and shared reasoning sets limits to everybody's power
+to interfere with anybody's equal power to shape the world.
 
 The present world is divided into those who do not have enough and those who
 have more than enough, those who are pushed off the road by cars and those who
@@ -797,8 +747,6 @@ postulating the creation of a new man as a condition for a new society, nor am I
 pretending to know how either social character or cultures will change. A
 pluralism of limited tools and of convivial commonweals would of necessity
 encourage a diversity of life styles.
-
-**16 TOOLS FOR CONVIVIALITY**
 
 4\. It would distract from the core of my argument if I were to deal with
 political strategies or tactics. With the possible exception of China under Mao,
@@ -830,21 +778,19 @@ only by eliminating the machinery that makes it necessary and, therefore, the
 demands for output that give it sway. In a convivial society there is little
 need for replacing the chairman of the board.
 
-In a society in which power-both political and physical-is bounded and spread
-by political decision there is place not only for a new flowering of products
-and characters, but also for a variety in forms of governance. Certainly, new
-tools would provide new options. Convivial tools rule out certain levels of
-power,
-
-**17 CONVIVIAL RECONSTRUCTION **
-
-compulsion, and programming, which are precisely those features that now tend
-to make all governments look more or less alike. But the adoption of a convivial
-mode of production does not of itself mean that one specific form of government
-would be more fitting than another, nor does it rule out a world federation, or
-agreements between nation-states, or communes, or many of the most traditional
-forms of governance. I restrict myself to the description of basic structural
-criteria within which the retooling of society can be achieved.
+In a society in which power-both political and physical-is bounded and
+spread by political decision there is place not only for a new
+flowering of products and characters, but also for a variety in forms
+of governance. Certainly, new tools would provide new
+options. Convivial tools rule out certain levels of power, compulsion,
+and programming, which are precisely those features that now tend to
+make all governments look more or less alike. But the adoption of a
+convivial mode of production does not of itself mean that one specific
+form of government would be more fitting than another, nor does it
+rule out a world federation, or agreements between nation-states, or
+communes, or many of the most traditional forms of governance. I
+restrict myself to the description of basic structural criteria within
+which the retooling of society can be achieved.
 
 5\. A methodology by which to recognize when corporate tools become
 destructive of society itself requires the recognition of the value of
@@ -853,31 +799,29 @@ will be sufficient to identify necessary restraints on tools, but it will also
 preclude that in this essay I reach any conclusion about a desirable degree of
 subordination of means to ends.
 
-6\. The economics applicable to a postindustrial and convivial society can
-neither be ignored nor taken for granted. In a society that accepts politically
-defined limits on all types of industrial growth, many accepted terms will have
-to be redefined, but it is certain that in such a society inequality will not be
-excluded. In fact, each individual's power to make effective changes would be
-greater than in preindustrial or in industrial times. Though they would be
-bounded, common tools would be incomparably more efficient than primitive, and
-more widely distributed than industrial, devices. Their products would accrue
-more to some than to others. The task of keeping net transfer of power within
-bounds requires the use of traditional as well as new economic devices. It will
-be argued that the limitation of tools cannot be effected before a corresponding
-new economic theory has been elaborated and has become operational. This is
-correct. I do propose that we use a dimensional analysis to obtain information
-about the major variables which can upset the balance of life, and that we rely
-on political process to identify the significant dimensions which man can
-control. I therefore propose an approach to the relationship between man's ends
-and his means in which the key units of economics come to signify a
-dimensionless set of factors. Economics useful for the inversion of our present
-in-
-
-**18 TOOLS FOR CONVIVIALITY**
-
-stitutional structure starts out from politically defined limiting criteria.
-It is on these negative design criteria for technological devices that I want to
-focus attention.
+6\. The economics applicable to a postindustrial and convivial society
+can neither be ignored nor taken for granted. In a society that
+accepts politically defined limits on all types of industrial growth,
+many accepted terms will have to be redefined, but it is certain that
+in such a society inequality will not be excluded. In fact, each
+individual's power to make effective changes would be greater than in
+preindustrial or in industrial times. Though they would be bounded,
+common tools would be incomparably more efficient than primitive, and
+more widely distributed than industrial, devices. Their products would
+accrue more to some than to others. The task of keeping net transfer
+of power within bounds requires the use of traditional as well as new
+economic devices. It will be argued that the limitation of tools
+cannot be effected before a corresponding new economic theory has been
+elaborated and has become operational. This is correct. I do propose
+that we use a dimensional analysis to obtain information about the
+major variables which can upset the balance of life, and that we rely
+on political process to identify the significant dimensions which man
+can control. I therefore propose an approach to the relationship
+between man's ends and his means in which the key units of economics
+come to signify a dimensionless set of factors. Economics useful for
+the inversion of our present institutional structure starts out from
+politically defined limiting criteria.  It is on these negative design
+criteria for technological devices that I want to focus attention.
 
 A methodology, by which to recognize the public perversion of tools into
 purposes, encounters resistance on the part of people who are used to measuring
@@ -897,28 +841,25 @@ young, and from the study in which some engaged later on in life and for which a
 teacher was needed. Voltaire still called it a presumptuous neologism, used only
 by pretentious schoolmasters.
 
-The endeavor to put all men through successive stages of enlightenment is
-rooted deeply in alchemy, the Great Art of the waning Middle Ages. John Amos
-Comenius, a Moravian bishop of the seventeenth century, a self-styled pansophist
-and pedagogue, is rightly considered one of the founders of the modern school.
-He was among the first to propose seven or twelve grades of compulsory learning.
-In his _Magna Didactica _he described schools as devices to "teach
-everybody everything" and outlined a blueprint for the assembly-line production
-of knowledge, which according to his method would make education cheaper and
-better and make growth into full humanity possible for all. But Comenius was not
-only an early theoretician of mass production, he was an alchemist who adapted
-the technical language of his craft to describe the art of rearing children. The
-alchemist sought to refine base elements by graduating their spirits through
-twelve
-
-****
-
-**19 CONVIVIAL RECONSTRUCTION**
-
-stages of successive enlightenment, so that for their own and all the world's
-benefit they might be transformed into gold. Of course, alchemists failed no
-matter how often they tried, but each time their "science" yielded new reasons
-for their failure, and they tried again.
+The endeavor to put all men through successive stages of enlightenment
+is rooted deeply in alchemy, the Great Art of the waning Middle
+Ages. John Amos Comenius, a Moravian bishop of the seventeenth
+century, a self-styled pansophist and pedagogue, is rightly considered
+one of the founders of the modern school.  He was among the first to
+propose seven or twelve grades of compulsory learning.  In his _Magna
+Didactica _he described schools as devices to "teach everybody
+everything" and outlined a blueprint for the assembly-line production
+of knowledge, which according to his method would make education
+cheaper and better and make growth into full humanity possible for
+all. But Comenius was not only an early theoretician of mass
+production, he was an alchemist who adapted the technical language of
+his craft to describe the art of rearing children. The alchemist
+sought to refine base elements by graduating their spirits through
+twelve stages of successive enlightenment, so that for their own and
+all the world's benefit they might be transformed into gold. Of
+course, alchemists failed no matter how often they tried, but each
+time their "science" yielded new reasons for their failure, and they
+tried again.
 
 The industrial mode of production was first fully rationalized in the
 manufacture of a new invisible commodity, called "education." Pedagogy opened a
@@ -949,18 +890,16 @@ are reduced to mechanical processes that enslave men. This serfdom can be broken
 only by the joyful self-recognition of the fool who assumes personal
 responsibility for his folly.
 
-The institutional definition of values has made it difficult to
-
-**20 TOOLS FOR CONVIVIALITY**
-
-focus our attention on the deep structure of social means. It is hard to
-imagine that the division of sciences, of labor, and of professions has gone too
-far. It is difficult to conceive of higher social effectiveness with lower
-industrial efficiency. To recognize the nature of desirable limits to
-specialization and output, we must focus our attention on the industrially
-determined shape of our expectations. Only then can we recognize that the
-emergence of a convivial and pluralist mode of production will follow the
-limitation of industrial institutions.
+The institutional definition of values has made it difficult to focus
+our attention on the deep structure of social means. It is hard to
+imagine that the division of sciences, of labor, and of professions
+has gone too far. It is difficult to conceive of higher social
+effectiveness with lower industrial efficiency. To recognize the
+nature of desirable limits to specialization and output, we must focus
+our attention on the industrially determined shape of our
+expectations. Only then can we recognize that the emergence of a
+convivial and pluralist mode of production will follow the limitation
+of industrial institutions.
 
 In the past, convivial life for some inevitably demanded the servitude of
 others. Labor efficiency was low before the steel ax, the pump, the bicycle, and
@@ -974,25 +913,24 @@ expectations of machines, however, we must guard against falling into the
 equally damaging rejection of all machines as if they were works of the
 devil.
 
-A convivial society should be designed to allow all its members the most
-autonomous action by means of tools least controlled by others. People feel joy,
-as opposed to mere pleasure, to the extent that their activities are creative;
-while the growth of tools beyond a certain point increases regimentation,
-dependence, exploitation, and impotence. I use the term "tool" broadly enough to
-include not only simple hardware such as drills, pots, syringes, brooms,
-building elements, or motors, and not just large machines like cars or power
-stations; I also include among tools productive institutions such as factories
-that produce tangible commodities like corn flakes or electric current, and
-productive systems for intangible commodities such as those which produce
-"education," "health," "knowledge," or "decisions." I use this term because it
-allows me to subsume into one category all rationally designed devices, be they
-artifacts or rules, codes or operators, and
-
-**21** **CONVIVIAL RECONSTRUCTION **
-
-to distinguish all these planned and engineered instrumentalities from other
-things such as basic food or implements, which in a given culture are not deemed
-to be subject to rationalization. School curricula or marriage laws are no less
+A convivial society should be designed to allow all its members the
+most autonomous action by means of tools least controlled by
+others. People feel joy, as opposed to mere pleasure, to the extent
+that their activities are creative; while the growth of tools beyond a
+certain point increases regimentation, dependence, exploitation, and
+impotence. I use the term "tool" broadly enough to include not only
+simple hardware such as drills, pots, syringes, brooms, building
+elements, or motors, and not just large machines like cars or power
+stations; I also include among tools productive institutions such as
+factories that produce tangible commodities like corn flakes or
+electric current, and productive systems for intangible commodities
+such as those which produce "education," "health," "knowledge," or
+"decisions." I use this term because it allows me to subsume into one
+category all rationally designed devices, be they artifacts or rules,
+codes or operators, and to distinguish all these planned and
+engineered instrumentalities from other things such as basic food or
+implements, which in a given culture are not deemed to be subject to
+rationalization. School curricula or marriage laws are no less
 purposely shaped social devices than road networks.
 
 Tools are intrinsic to social relationships. An individual relates himself in
@@ -1017,21 +955,16 @@ system equipped with repair stations and perhaps even covered roadways. Hand
 tools are mere transducers of the energy generated by man's extremities and fed
 by the intake of air and of nourishment.
 
-_Power tools _are moved, at least partially, by energy converted outside
-the human body. Some of them act as amplifiers of human energy: the oxen pull
-the plow, but man works with the oxen-the result is obtained by pooling the
-powers of beast and man. Power saws and motor pulleys are used in the same
-fashion. On the other hand, the energy used to steer a jet plane has ceased to
-be a significant fraction of its power output. The pilot is reduced to a mere
-operator guided by data which a computer digests for
-
-****
-
-**22 TOOLS FOR CONVIVIALITY**
-
-him. The machine needs him for lack of a better computer; or he is in the
-cockpit because the social control of unions over airplanes imposes his
-presence.
+_Power tools _are moved, at least partially, by energy converted
+outside the human body. Some of them act as amplifiers of human
+energy: the oxen pull the plow, but man works with the oxen-the result
+is obtained by pooling the powers of beast and man. Power saws and
+motor pulleys are used in the same fashion. On the other hand, the
+energy used to steer a jet plane has ceased to be a significant
+fraction of its power output. The pilot is reduced to a mere operator
+guided by data which a computer digests for him. The machine needs him
+for lack of a better computer; or he is in the cockpit because the
+social control of unions over airplanes imposes his presence.
 
 Tools foster conviviality to the extent to which they can be easily used, by
 anybody, as often or as seldom as desired, for the accomplishment of a purpose
@@ -1059,18 +992,15 @@ screwdrivers are insufficient to repair modern cars. This institutional monopoly
 or manipulation usually constitutes an abuse and changes the nature of the tool
 as little as the nature of the knife is changed by its abuse for murder.
 
-In principle the distinction between convivial and manipulatory tools is
-independent of the level of technology of the tool. What has been said of the
-telephone could be repeated point by point for the mails or for a typical
-Mexican market. Each is an institutional arrangement that maximizes liberty,
-even though in a broader context it can be abused for purposes of manipulation
-and control. The telephone is the result of advanced engineering;
-
-**23 CONVIVIAL RECONSTRUCTION **
-
-the mails require in principle little technology and considerable
-organization and scheduling; the Mexican market runs with minimum planning along
-customary patterns.
+In principle the distinction between convivial and manipulatory tools
+is independent of the level of technology of the tool. What has been
+said of the telephone could be repeated point by point for the mails
+or for a typical Mexican market. Each is an institutional arrangement
+that maximizes liberty, even though in a broader context it can be
+abused for purposes of manipulation and control. The telephone is the
+result of advanced engineering; the mails require in principle little
+technology and considerable organization and scheduling; the Mexican
+market runs with minimum planning along customary patterns.
 
 Any institution that moves toward its second watershed tends to become highly
 manipulative. For instance, it costs more to make teaching possible than to
@@ -1085,29 +1015,28 @@ alternatives has usually coincided with the increased power of the tool and the
 development of more complex tool systems.
 
 It is possible that not every means of desirable production in a
-postindustrial society would fit the criteria of conviviality. It is probable
-that even in an overwhelmingly convivial world some communities would choose
-greater affluence at the cost of some restrictions on creativity. It is almost
-certain that in a period of transition from the present to the future mode of
-production in certain countries electricity would not commonly be produced in
-the backyard. It is also true that trains must run on tracks and stop on
-schedule at a limited number of points. Oceangoing vessels are built for one
-purpose; if they were sailing clippers, they might be even more specialized for
-one route than are present tankers. Telephone systems are highly determined for
-the transmission of messages of a certain band width and must be centrally
-administered even if they are limited to the service of only one area. It is a
-mistake to believe that all large tools and all centralized production would
-have to be excluded from a convivial society. It would equally be a mistake to
-demand that for the sake of conviviality the distribution of industrial goods
-and services be reduced to the minimum consistent with survival in order to
-protect the maximum equal right to self-determined participation. Different
-balances between distributive justice and partici-
-
-**24 TOOLS FOR CONVIVIALITY**
-
-patory justice can prevail in societies equally striving for post-industrial
-conviviality, depending on the history, political ideals, and physical resources
-of a community.
+postindustrial society would fit the criteria of conviviality. It is
+probable that even in an overwhelmingly convivial world some
+communities would choose greater affluence at the cost of some
+restrictions on creativity. It is almost certain that in a period of
+transition from the present to the future mode of production in
+certain countries electricity would not commonly be produced in the
+backyard. It is also true that trains must run on tracks and stop on
+schedule at a limited number of points. Oceangoing vessels are built
+for one purpose; if they were sailing clippers, they might be even
+more specialized for one route than are present tankers. Telephone
+systems are highly determined for the transmission of messages of a
+certain band width and must be centrally administered even if they are
+limited to the service of only one area. It is a mistake to believe
+that all large tools and all centralized production would have to be
+excluded from a convivial society. It would equally be a mistake to
+demand that for the sake of conviviality the distribution of
+industrial goods and services be reduced to the minimum consistent
+with survival in order to protect the maximum equal right to
+self-determined participation. Different balances between distributive
+justice and participatory justice can prevail in societies equally
+striving for post-industrial conviviality, depending on the history,
+political ideals, and physical resources of a community.
 
 What is fundamental to a convivial society is not the total absence of
 manipulative institutions and addictive goods and services, but the balance
@@ -1134,32 +1063,31 @@ liberty, and not as a set of prescriptions which can be mechanically
 applied.
 
 At present the reverse guideline prevails, even in societies where the
-producer is told that he is in the saddle. The socialist planner competes with
-the free-market advocate in claiming that a society run on his principles is
-more productive. In 1931****Stalin translated "control over the means of
-production" to mean the increase of productivity by new methods used to control
-the producer. In the midst of the U.S. Depression he launched Russia on an
-industrial race. Since then a socialist policy has been considered one which
-serves the industrially organized productivity
-
-**25 CONVIVIAL RECONSTRUCTION **
-
-of a socialist country. Stalin's reinterpretation of Marxism has since then
-served as a form of blackmail against socialists and the left. It remains to be
-seen if after Mao's death China will also trade productive conviviality for
-institutional productivity. The Stalinist interpretation of socialism has made
-it possible for socialists and capitalists alike to agree on how to measure the
-level of development a society has achieved. Societies in which most people
-depend for most of their goods and services on the personal whim, kindness, or
-skill of another are called "underdeveloped," while those in which living has
-been transformed into a process of ordering from an all-encompassing store
-catalogue are called "advanced." Stalinism makes it possible to interpret as
-revolutionary whatever increases the amount of schooling, expands the road
-systems, or increases the productivity of extraction and manufacture. To be
-revolutionary has come to mean either to champion the nation that lags in
-production and to make its members keenly aware of the lag, or to inflame the
-frantic and frustrated attempts of underconsuming minorities in rich countries
-to catch up.
+producer is told that he is in the saddle. The socialist planner
+competes with the free-market advocate in claiming that a society run
+on his principles is more productive. In 1931****Stalin translated
+"control over the means of production" to mean the increase of
+productivity by new methods used to control the producer. In the midst
+of the U.S. Depression he launched Russia on an industrial race. Since
+then a socialist policy has been considered one which serves the
+industrially organized productivity of a socialist country. Stalin's
+reinterpretation of Marxism has since then served as a form of
+blackmail against socialists and the left. It remains to be seen if
+after Mao's death China will also trade productive conviviality for
+institutional productivity. The Stalinist interpretation of socialism
+has made it possible for socialists and capitalists alike to agree on
+how to measure the level of development a society has
+achieved. Societies in which most people depend for most of their
+goods and services on the personal whim, kindness, or skill of another
+are called "underdeveloped," while those in which living has been
+transformed into a process of ordering from an all-encompassing store
+catalogue are called "advanced." Stalinism makes it possible to
+interpret as revolutionary whatever increases the amount of schooling,
+expands the road systems, or increases the productivity of extraction
+and manufacture. To be revolutionary has come to mean either to
+champion the nation that lags in production and to make its members
+keenly aware of the lag, or to inflame the frantic and frustrated
+attempts of underconsuming minorities in rich countries to catch up.
 
 Every aspect of industrial societies has become part of a larval system for
 escalating production and increasing the demand necessary to justify the total
@@ -1177,8 +1105,6 @@ they will not condemn Ford for making cars. The issue at hand is not the
 juridical ownership of tools, but rather the discovery of the characteristic of
 some tools which make it impossible for anybody to "own" them. The concept of
 ownership cannot be applied to a tool that cannot be controlled.
-
-**26 TOOLS FOR CONVIVIALITY**
 
 The issue at hand, therefore, is what tools can be controlled in the public
 interest. Only secondarily does the question arise whether private control of a
@@ -1213,25 +1139,21 @@ manufacture, and war. Individual skills were the controls that shaped animal
 energy into socially defined work. The energy that rulers could control was the
 sum of the performance their subjects voluntarily or involuntarily conceded.
 
-I do not claim that human metabolism provided all useful
-
-****
-
-**27 CONVIVIAL RECONSTRUCTION**
-
-power, but I do claim that in most cultures it was the main source of power.
-Men knew how to harness some of the forces of the environment. They steered
-barges down the Nile: they gentled beasts to draw the plow; they caught the wind
-in their sails: they became experts in the construction of simple machines which
-combined the power of men and of rain and of gravity. They also tamed fire in
-the forge and the kitchen, but the total output of these sources remained
-secondary. Even Mongols who lived on their mounts provided more energy with
-their muscles than with their horsepower. All the energy tapped from the
-environment to build Athens and Florence did not contribute as much controlled
-power to these classical societies as did their men. Only when man lit fires to
-turn cities into ruins or jungles into swiddens did he release--but certainly
-not control--energies that overwhelmed the power of the people who used
-them.
+I do not claim that human metabolism provided all useful power, but I
+do claim that in most cultures it was the main source of power.  Men
+knew how to harness some of the forces of the environment. They
+steered barges down the Nile: they gentled beasts to draw the plow;
+they caught the wind in their sails: they became experts in the
+construction of simple machines which combined the power of men and of
+rain and of gravity. They also tamed fire in the forge and the
+kitchen, but the total output of these sources remained
+secondary. Even Mongols who lived on their mounts provided more energy
+with their muscles than with their horsepower. All the energy tapped
+from the environment to build Athens and Florence did not contribute
+as much controlled power to these classical societies as did their
+men. Only when man lit fires to turn cities into ruins or jungles into
+swiddens did he release--but certainly not control--energies that
+overwhelmed the power of the people who used them.
 
 The amount of physical power available to old societies can be estimated. It
 can be expressed in multiples of the average man's working time and metabolic
@@ -1252,21 +1174,19 @@ energy parcel from each man was the major source of physical power with which
 temples were built, mountains were moved, cloth was woven, wars were waged, and
 kings were carried around or amused.
 
-Power was limited. It was proportional to the population. Its
-
-**28 TOOLS FOR CONVIVIALITY**
-
-major source was the muscles of individual men. Its efficient
-use depended on the stage of development which hand tools had reached and the
-distribution of necessary tools throughout the population. Tools all matched the
-impedance of manpower to the task. Except by redirecting the forces of gravity
-and wind they did not and could not act as amplifiers of this power. To control
-more power than others in his society, a man had to lord it over his fellows. If
-a ruler could draw power from sources other than men, his control over this
-power still depended on his control over men. Each pair of oxen required a man
-to lead them. Even the forge needed a boy to blow into the fire. Political
-control co incided with the control over physical power, and the control of
-power depended entirely on authority.
+Power was limited. It was proportional to the population. Its major
+source was the muscles of individual men. Its efficient use depended
+on the stage of development which hand tools had reached and the
+distribution of necessary tools throughout the population. Tools all
+matched the impedance of manpower to the task. Except by redirecting
+the forces of gravity and wind they did not and could not act as
+amplifiers of this power. To control more power than others in his
+society, a man had to lord it over his fellows. If a ruler could draw
+power from sources other than men, his control over this power still
+depended on his control over men. Each pair of oxen required a man to
+lead them. Even the forge needed a boy to blow into the
+fire. Political control co incided with the control over physical
+power, and the control of power depended entirely on authority.
 
 Equal power and equal direct control of power were both
 features of preindustrial societies, but this did not guarantee an equal
@@ -1287,18 +1207,15 @@ be put to work for the king or the village. Ideology, economic structure, and
 life style tended to favor this concentration of excess energy under the control
 of a few.
 
-The degree to which this concentration of control polarized
-social benefits varied from one culture to another. At best it improved the
-range within which most members of society could employ their remaining
-energies. High peasant cultures offer good examples. While all shared in the
-tasks of defending their land from enemies or floods, each was also better
-dressed, housed, and
-**29 CONVIVIAL RECONSTRUCTION**
-
-
-fed. At worst, the concentration of decisions over power led to
-the establishment of empires which were expanded by merce naries and fed from
-plantations worked by slaves.
+The degree to which this concentration of control polarized social
+benefits varied from one culture to another. At best it improved the
+range within which most members of society could employ their
+remaining energies. High peasant cultures offer good examples. While
+all shared in the tasks of defending their land from enemies or
+floods, each was also better dressed, housed, and fed. At worst, the
+concentration of decisions over power led to the establishment of
+empires which were expanded by merce naries and fed from plantations
+worked by slaves.
 
 The total energy available to socieq increased rapidly toward
 the end of the Iron Age, that is, between the time of Agrippa and the time of
@@ -1327,29 +1244,19 @@ of Power _points out that one particular enterprise, namely mining,
 
 set the pattern for later modes of mechanizadon by its callous
 disregard for human factors, by its indifference to the pollution and
-destruction of the neighboring environment, by its concentration upon the
-physico chemical process for obtaining the desired metal or fuel, and abo~re all
-by its topographic and mental isolation from the organic world of the farmer and
-the craftsman, and tbe spiritual world of the Church, the University and the
-Ciq. In its destruction of the environment and
-
-**30 TOOLS FOR CONVIVIALITY**
-
-> > > > its indifference to the risks to human life, mining closely resembles
-> > > > warfare--through likewise it often, through its confrontation of danger
-> > > > and death, brings into existence a tough, self-respecting personality .
-> > > > . . the soldier at his best. But the destructive animus of mining and
-> > > > its punishing routine of work, along with its environmental poverty and
-> > > > disorder were passed on to the new industries that used its products.
-> > > > These negative social results offset the mechanical gains.
-> > > >
-> > > >
-> > >
-> > >
-> >
-> >
->
->
+destruction of the neighboring environment, by its concentration upon
+the physico chemical process for obtaining the desired metal or fuel,
+and abo~re all by its topographic and mental isolation from the
+organic world of the farmer and the craftsman, and tbe spiritual world
+of the Church, the University and the Ciq. In its destruction of the
+environment and its indifference to the risks to human life, mining
+closely resembles warfare--through likewise it often, through its
+confrontation of danger and death, brings into existence a tough,
+self-respecting personality .  . . the soldier at his best. But the
+destructive animus of mining and its punishing routine of work, along
+with its environmental poverty and disorder were passed on to the new
+industries that used its products.  These negative social results
+offset the mechanical gains.
 
 This new attitude toward gainful activity is well reflected in the
 introduction of a new term to designate it. _Tripaliare _meant to torture
@@ -1375,11 +1282,7 @@ same change of mind appears also in a transfer from ritual regularity to
 mechanical regularity with an emphasis on time-keeping, space-measuring,
 account-keeping, thus translating concrete objects and complex events into
 abstract quantities. According to Mumford, it was this capitalistic devotion to
-repetitive order that helped undermine the
-
-unmeasurable personal balance between the workman and his tools.
-
-**31 CONVIVIAL RECONSTRUCTION **
+repetitive order that helped undermine the unmeasurable personal balance between the workman and his tools.
 
 New power meant a new relation to time. The lending of money against interest
 was considered "against nature" by the Church: money naturally was a means of
@@ -1406,19 +1309,16 @@ Industrial Revolution rather than the cause of it. Power plants soon became
 mobile, and with the railroad the Iron Age and the Industrial Revolution came to
 an end. Industrial ways became the status quo.
 
-Immense new sources of power were tapped during the twentieth century, and
-much of this power became self-governing. Man has now been almost replaced by
-machines and reduced to being their operator. Fewer men are needed as gang
-workers in the fields: slavery has become uneconomical. But also fewer men are
-needed on the assembly line, as engineers have designed machines to perform the
-tasks that mass production and industrialization had created in the centuries
-before the steam engine. More power has become available, so more power is used,
-The
-
-**32 TOOLS FOR CONVIVIALITY**
-
-human slaveowner is replaced by the operant conditioning of men in the
-mega-machine.
+Immense new sources of power were tapped during the twentieth century,
+and much of this power became self-governing. Man has now been almost
+replaced by machines and reduced to being their operator. Fewer men
+are needed as gang workers in the fields: slavery has become
+uneconomical. But also fewer men are needed on the assembly line, as
+engineers have designed machines to perform the tasks that mass
+production and industrialization had created in the centuries before
+the steam engine. More power has become available, so more power is
+used, The human slaveowner is replaced by the operant conditioning of
+men in the mega-machine.
 
 We have all grown up as children of our time, and therefore it is extremely
 difficult to envisage a postindustrial yet human type of "work." To reduce
@@ -1452,11 +1352,11 @@ fact they are discriminatory devices. Compulsory schools constitute a huge
 bureaucratic system; no matter how convivially a teacher tries to conduct his
 class, his pupils learn through him to which class they belong.
 
-**33** **CONVIVIAL RECONSTRUCTION **
-
 Cars _operate _on highways as teachers operate in schools. Only in a
-very limited sense can what the truck driver and the teacher do be called _labor. _Only exceptionally will a teacher feel that his operations within
-the school system do not directly interfere with his _work._
+very limited sense can what the truck driver and the teacher do be
+called _labor. _Only exceptionally will a teacher feel that his
+operations within the school system do not directly interfere with his
+_work._
 
 The market characteristics of these three types of human activity help to
 clarify the distinction among them. Labor can be purchased or sold in the
@@ -1488,18 +1388,15 @@ heralded as costly breakthroughs in the interest of further public service.
 Research is now mostly oriented toward industrial development.
 
 This unqualified identification of scientific advance with the
-
-**34 TOOLS FOR CONVIVIALITY**
-
 replacement of human initiative by programmed tools springs from an
-ideological prejudice and is not the result of scientific analysis. Science
-could be applied for precisely the opposite purpose. Advanced or "high"
-technology could become identified with labor-sparing, work-intensive
-decentralized productivity. Natural and social science can be used for the
-creation of tools, utilities, and rules available to everyone, permitting
-individuals and transient associations to constantly recreate their mutual
-relationships and their environment with unenvisaged freedom and
-self-expression.
+ideological prejudice and is not the result of scientific
+analysis. Science could be applied for precisely the opposite
+purpose. Advanced or "high" technology could become identified with
+labor-sparing, work-intensive decentralized productivity. Natural and
+social science can be used for the creation of tools, utilities, and
+rules available to everyone, permitting individuals and transient
+associations to constantly recreate their mutual relationships and
+their environment with unenvisaged freedom and self-expression.
 
 New understanding of nature can now be applied to our tools either for the
 purpose of propelling us into a hyperindustrial age of electronic cybernetics or
@@ -1516,22 +1413,21 @@ to shape his immediate environment to his taste. The time has come to take the
 syringe out of the hand of the doctor, as the pen was taken out of the band of
 the scribe during the Reformation in Europe.
 
-Most curable sickness can now be diagnosed and treated by laymen. People find
-it so difficult to accept this statement because the complexity of medical
-ritual has hidden from them the simplicity of its basic procedures. It took the
-example of the barefoot doctor in China to show how modern practice by simple
-workers in their spare time could, in three years, catapult health care in China
-to levels unparalleled elsewhere. In most other countries health care by laymen
-is considered a crime. A seventeen-year-old friend of mine was recently tried
-for having treated some 130 of her high-school colleagues for VD. She was
-acquitted on a technicality by the judge when expert counsel compared her
-performance
-
-**35 CONVIVIAL RECONSTRUCTION **
-
-with that of the U.S. Health Service. Nowhere in the U.S.A. can her
-achievement be considered "standard," because she succeeded in making retests on
-all her patients six weeks after their first treatment. Progress _should _mean growing competence in self-care rather than growing dependence.
+Most curable sickness can now be diagnosed and treated by
+laymen. People find it so difficult to accept this statement because
+the complexity of medical ritual has hidden from them the simplicity
+of its basic procedures. It took the example of the barefoot doctor in
+China to show how modern practice by simple workers in their spare
+time could, in three years, catapult health care in China to levels
+unparalleled elsewhere. In most other countries health care by laymen
+is considered a crime. A seventeen-year-old friend of mine was
+recently tried for having treated some 130 of her high-school
+colleagues for VD. She was acquitted on a technicality by the judge
+when expert counsel compared her performance with that of the
+U.S. Health Service. Nowhere in the U.S.A. can her achievement be
+considered "standard," because she succeeded in making retests on all
+her patients six weeks after their first treatment. Progress _should
+_mean growing competence in self-care rather than growing dependence.
 
 The possibilities of lay therapy also run up against our commitment to
 "better" health, and have blinded us to the distinction between curable and
@@ -1559,18 +1455,15 @@ idiots in the street, and where a distinction is made between plumbing and
 healing, quite a few people would grow up capable of assisting others to heal,
 to suffer, or to die.
 
-Just as with proper social arrangements most people would grow up as readers
-without having to be schooled and without having to recreate the pre-Gutenberg
-profession of the scribe, so a sufficient number would grow up competent with
-medical tools. This would make healing so plentiful that it would be
-difficult
-
-**36 TOOLS FOR CONVIVIALITY**
-
-to turn this competence into a monopoly or to sell it as a commodity.
-Deprofessionalization means a renewed distinction between the freedom of
-vocation and the occasional boost sick people derive from the quasi-religious
-authority of the certified doctor.
+Just as with proper social arrangements most people would grow up as
+readers without having to be schooled and without having to recreate
+the pre-Gutenberg profession of the scribe, so a sufficient number
+would grow up competent with medical tools. This would make healing so
+plentiful that it would be difficult to turn this competence into a
+monopoly or to sell it as a commodity.  Deprofessionalization means a
+renewed distinction between the freedom of vocation and the occasional
+boost sick people derive from the quasi-religious authority of the
+certified doctor.
 
 Of course the deprofessionalization of most ordinary medicine could sometimes
 substitute a quack for today's impostor, but the threat of quackery becomes less
@@ -1593,19 +1486,17 @@ merchandise, but long-distance travel had become possible for all. instead of a
 man driving his pig to market, man and pig could go together in a truck. Any
 Mexican could now reach any point in his country in a few days.
 
-Since 1945 the money spent on roads has increased every year. It has been
-used to build highways between a few major centers. Fragile cars now move at
-high speeds over smooth roads. Large, specialized trucks connect factories. The
-old, all-purpose tramp truck has been pushed back into the mountains or swamps.
-In most areas either the peasant must take a bus to go to the market to buy
-industrially packaged commodities, or he sells his pig to the trucker in the
-employ of the meat merchant. He can no longer go to town with his pig. He pays
-taxes for the roads which serve
-
-**37 CONVIVIAL RECONSTRUCTION **
-
-the owners of various specialized monopolies and does so under the illusion
-that the benefits will ultimately spread to him.
+Since 1945 the money spent on roads has increased every year. It has
+been used to build highways between a few major centers. Fragile cars
+now move at high speeds over smooth roads. Large, specialized trucks
+connect factories. The old, all-purpose tramp truck has been pushed
+back into the mountains or swamps.  In most areas either the peasant
+must take a bus to go to the market to buy industrially packaged
+commodities, or he sells his pig to the trucker in the employ of the
+meat merchant. He can no longer go to town with his pig. He pays taxes
+for the roads which serve the owners of various specialized monopolies
+and does so under the illusion that the benefits will ultimately
+spread to him.
 
 In exchange for an occasional ride on an upholstered seat in an
 air-conditioned bus, the common man has lost much of the mobility the old system
@@ -1633,52 +1524,51 @@ inefficient because of the obsessive identification of higher speed with better
 transport. Just as the demand for better health at all costs is a form of mental
 sickness, so is the pretense of higher speed.
 
-The railroads reflected the class societies they served simply by putting
-different fares on the same speed. But when a society commits itself to higher
-speeds, the speedometer becomes an indicator of social class. Any peasant could
-accompany L�zaro C�rdenas on horseback. Today only his personal staff can
-accompany a modern governor in his private helicopter. In capi-
-
-**38 TOOLS FOR CONVIVIALITY**
-
-talist countries _how _often you _can _cover great distances is
-determined by what your _can _pay. In socialist countries your velocity
-depends on the social importance the bureaucracy attaches to you. In both cases
-the particular speed at which you travel puts you into your class and company.
-Speed is one of the means by which an****efficiency-oriented society is
-stratified.
+The railroads reflected the class societies they served simply by
+putting different fares on the same speed. But when a society commits
+itself to higher speeds, the speedometer becomes an indicator of
+social class. Any peasant could accompany L�zaro C�rdenas on
+horseback. Today only his personal staff can accompany a modern
+governor in his private helicopter. In capitalist countries _how
+_often you _can _cover great distances is determined by what your _can
+_pay. In socialist countries your velocity depends on the social
+importance the bureaucracy attaches to you. In both cases the
+particular speed at which you travel puts you into your class and
+company.  Speed is one of the means by which an****efficiency-oriented
+society is stratified.
 
 Fostered addiction to speed is also a****means of social control.
-Transportation in its various forms now swallows 23****percent of the U.S.
-gross expenditures. The United States may be rich enough to****allocate
-one-fourth of its energy resources and human time to time enterprise of getting
-somewhere. Under Khufu, Egyptians might have spent that much during a few years
-to build the Great Pyramid and to get their ruler to the underworld.
-Unfortunately, however, transportation exacts an ever higher percentage of the
-cash spent in a given year within many a Latin-American municipality. The road
-degrades the subsistence farmer and artisan, integrates the village into time
-money economy, and swallows much of the available cash. Pt is true that modern
-transportation does incorporate a region into the world market. It also trains
-the inhabitants for the consumption of foreign goods and the acceptance of
-foreign values. For example, throughout history Thailand was known for its
-klongs. These canals crisscrossed the country; people, rice, and tax collectors
-all moved easily along them. Some villages were cut off during the dry season,
-but their seasonal rhythm of life turned this periodic isolation into an
-occasion for meditation and festivities. A society that can afford long holidays
-and fill them with activities is certainly not poor. During time Past
-half-decade major klongs were filled in to build roads. Since bus drivers are
-paid by the number of miles they can cover in a day, and since cars are still
-few, the Thais for a short while will be able to circulate in their country at
-world-record bus speeds. They will pay with the destruction of waterways that
-took millennia to build. The economists argue that busses and trucks pump more
-money per year through the economy. They do, but at the cost of depriving most
-Thais of the independence which their sleek rice boats once granted each family.
-Of course, car owners could never have competed with rice boats unless time
-World Bank had financed roads for them and time Thai govern-
-
-**39 CONVIVIAL RECONSTRUCTION **
-
-ment had made new laws that permitted them to profane the klongs.
+Transportation in its various forms now swallows 23****percent of the
+U.S.  gross expenditures. The United States may be rich enough
+to****allocate one-fourth of its energy resources and human time to
+time enterprise of getting somewhere. Under Khufu, Egyptians might
+have spent that much during a few years to build the Great Pyramid and
+to get their ruler to the underworld.  Unfortunately, however,
+transportation exacts an ever higher percentage of the cash spent in a
+given year within many a Latin-American municipality. The road
+degrades the subsistence farmer and artisan, integrates the village
+into time money economy, and swallows much of the available cash. Pt
+is true that modern transportation does incorporate a region into the
+world market. It also trains the inhabitants for the consumption of
+foreign goods and the acceptance of foreign values. For example,
+throughout history Thailand was known for its klongs. These canals
+crisscrossed the country; people, rice, and tax collectors all moved
+easily along them. Some villages were cut off during the dry season,
+but their seasonal rhythm of life turned this periodic isolation into
+an occasion for meditation and festivities. A society that can afford
+long holidays and fill them with activities is certainly not
+poor. During time Past half-decade major klongs were filled in to
+build roads. Since bus drivers are paid by the number of miles they
+can cover in a day, and since cars are still few, the Thais for a
+short while will be able to circulate in their country at world-record
+bus speeds. They will pay with the destruction of waterways that took
+millennia to build. The economists argue that busses and trucks pump
+more money per year through the economy. They do, but at the cost of
+depriving most Thais of the independence which their sleek rice boats
+once granted each family.  Of course, car owners could never have
+competed with rice boats unless time World Bank had financed roads for
+them and time Thai government had made new laws that permitted them to
+profane the klongs.
 
 The building trades are another example of an industry that modern
 nation-states impose on their societies, thereby modernizing the poverty of
@@ -1709,20 +1599,17 @@ occasionally employed or those who live near the subsistence level do not use
 the noun form when they go to work.
 
 These people, who _have _work, not only get subsidies for the building
-of their homes; the entire public-service sector is rearranged and developed to
-serve them. In Mexico City it has been estimated that 10 percent of the people
-use 50 percent of the household water, and on tire high plain water is very
-scarce in-
-
-**40 TOOLS FOR CONVIVIALITY**
-
-deed. The building code has standards far below those of rich countries, but
-by prescribing certain ways in which houses must be built, it creates a rising
-scarcity of housing. The pretense of a society to provide ever better housing is
-the same kind of abberation we have met in the pretense of doctors to provide
-better health and of engineers to provide higher speeds. The setting of abstract
-impossible goals turns the means by which these are t9 be achieved into
-ends.
+of their homes; the entire public-service sector is rearranged and
+developed to serve them. In Mexico City it has been estimated that 10
+percent of the people use 50 percent of the household water, and on
+tire high plain water is very scarce indeed. The building code has
+standards far below those of rich countries, but by prescribing
+certain ways in which houses must be built, it creates a rising
+scarcity of housing. The pretense of a society to provide ever better
+housing is the same kind of abberation we have met in the pretense of
+doctors to provide better health and of engineers to provide higher
+speeds. The setting of abstract impossible goals turns the means by
+which these are t9 be achieved into ends.
 
 What happened in Mexico happened all over Latin America during the decade of
 the Alliance for Progress, including Cuba under Castro. It also happened in
@@ -1744,32 +1631,26 @@ inversion of the present policy could give a post-industrial society modern
 homes almost as desirable for its members as those which were standard for the
 old Mayas and are still the rule in Yucat�n.
 
-Our present tools are engineered to deliver professional energies. Such
-energies come in quanta. Less than a quantum cannot be delivered. Less than four
-years of schooling is worse than none. It only defines the former pupil as a
-dropout. This is equally true in medicine, transportation, and housing, as in
-agriculture and in the administration of justice. Mechanical transportation is
-worthwhile only at certain speeds. Conflict
-
-****
-
-**41 CONVIVIAL RECONSTRUCTION **
-
-****
-
-****
-
-resolution is effective only when the issue is of sufficient weight to
-justify the costs of court action. The planting of new grains is productive only
-if the acreage and capital of the farmer are beyond a certain size. Powerful
-tools created to achieve abstractly conceived social goals inevitably deliver
-their output in quanta that are beyond the reach of a majority. What is more,
-these tools are integrated. Access to key positions in government or industry is
-reserved to those who are certified consumers of high quanta of schooling. They
-are the individuals chosen to run the plantation of mutant rubber trees, and
-they need a car to rush from meeting to meeting. Productivity demands the output
-of packaged quanta of institutionally defined values, and productive management
-demands the access of an individual to all these packages at once.
+Our present tools are engineered to deliver professional
+energies. Such energies come in quanta. Less than a quantum cannot be
+delivered. Less than four years of schooling is worse than none. It
+only defines the former pupil as a dropout. This is equally true in
+medicine, transportation, and housing, as in agriculture and in the
+administration of justice. Mechanical transportation is worthwhile
+only at certain speeds. Conflict resolution is effective only when the
+issue is of sufficient weight to justify the costs of court
+action. The planting of new grains is productive only if the acreage
+and capital of the farmer are beyond a certain size. Powerful tools
+created to achieve abstractly conceived social goals inevitably
+deliver their output in quanta that are beyond the reach of a
+majority. What is more, these tools are integrated. Access to key
+positions in government or industry is reserved to those who are
+certified consumers of high quanta of schooling. They are the
+individuals chosen to run the plantation of mutant rubber trees, and
+they need a car to rush from meeting to meeting. Productivity demands
+the output of packaged quanta of institutionally defined values, and
+productive management demands the access of an individual to all these
+packages at once.
 
 Professional goal-setting produces goods for an environment produced by other
 professions. Life that depends on high speed and apartment houses makes
@@ -1778,36 +1659,34 @@ as they approach the standards set more recently by an ever-evolving profession;
 thereby each unit or quantum appearing on the market frustrates more people than
 it satisfies.
 
-A just society would be one in which liberty for one person is constrained
-only by the demands created by equal liberty for another. Such a society
-requires as a precondition an agreement excluding tools that by their very
-nature prevent such liberty. This is true for tools that are fundamentally
-purely social arrangements, such as the school system, as well as for tools that
-are physical machines. In a convivial society compulsory and open-ended
-schooling would have to be excluded for the sake of justice. Age-specific,
-compulsory competition on an unending ladder for lifelong privileges cannot
-increase equality but must favor those who start earlier, or who are healthier,
-or who are better equipped outside the classroom. Inevitably, it organizes
-society into many layers of failure, with each layer inhabited by dropouts
-schooled to believe that those who have consumed more education deserve more
-privilege because they are more valuable assets to society as a whole. A society
-constructed so that education by means of
-
-****
-
-**42 TOOLS FOR CONVIVIALITY**
-
-schools is a necessity for its functioning cannot be a just society. Power
-tools having certain structural characteristics are inevitably manipulative and
-must also be eliminated for the sake of justice. In a modern society, energy
-inputs represent one of the major new liberties. Each man's ability to produce
-change depends on his ability to control low-entropy energy. On this control of
-energy depends his right to give his meaning to the physical environment. His
-ability to act toward the future lie chooses depends on his control of the
-energy that gives shape to that future. Equal freedom in a society that uses
-large amounts of environmental energy means equal control over the
-transformation of that energy and not just an equal claim to what has been done
-with it.
+A just society would be one in which liberty for one person is
+constrained only by the demands created by equal liberty for
+another. Such a society requires as a precondition an agreement
+excluding tools that by their very nature prevent such liberty. This
+is true for tools that are fundamentally purely social arrangements,
+such as the school system, as well as for tools that are physical
+machines. In a convivial society compulsory and open-ended schooling
+would have to be excluded for the sake of justice. Age-specific,
+compulsory competition on an unending ladder for lifelong privileges
+cannot increase equality but must favor those who start earlier, or
+who are healthier, or who are better equipped outside the
+classroom. Inevitably, it organizes society into many layers of
+failure, with each layer inhabited by dropouts schooled to believe
+that those who have consumed more education deserve more privilege
+because they are more valuable assets to society as a whole. A society
+constructed so that education by means of schools is a necessity for
+its functioning cannot be a just society. Power tools having certain
+structural characteristics are inevitably manipulative and must also
+be eliminated for the sake of justice. In a modern society, energy
+inputs represent one of the major new liberties. Each man's ability to
+produce change depends on his ability to control low-entropy
+energy. On this control of energy depends his right to give his
+meaning to the physical environment. His ability to act toward the
+future lie chooses depends on his control of the energy that gives
+shape to that future. Equal freedom in a society that uses large
+amounts of environmental energy means equal control over the
+transformation of that energy and not just an equal claim to what has
+been done with it.
 
 Most of the power tools now in use favor centralization of control.
 industrial plants with their highly specialized tools give neither the worker
@@ -1822,25 +1701,24 @@ clients of control over what they may get. Few people get the cars that most
 people want, and GM designers can only build vehicles to fit the existing
 roads.
 
-Nations and multinational corporations have become means for the spreading
-empire of international professions. Professional imperialism triumphs even
-where political and economic domination has been broken. Schools everywhere are
-governed by pedagogues who read the same books on learning theory and
-curriculum-planning. In a given year, schools produce more or less the same
-model of pupils in every nation. Nineteen-fifty graduates are as obsolete in
-Dakar as they are in Paris. The same iatrogenic sicknesses are produced all over
-the world by doctors who administer chloromycin or steroid pills. Every country
-tends to select those productive processes which are more capital-intensive and
-promise greater cost-benefit ratios, so that the same kind of technological
-unemployment is produced everywhere. Basic needs are defined as
-
-**43 CONVIVIAL RECONSTRUCTION **
-
-those that international professions can meet. Since the local production of
-these wares is to the advantage of highly schooled national �lites, a country's
-doctors, teachers, and engineers will defend it as an antidote to foreign
-domination. The knowledge capitalism of professional imperialism subjugates
-people more imperceptibly than and as effectively as international finance or
+Nations and multinational corporations have become means for the
+spreading empire of international professions. Professional
+imperialism triumphs even where political and economic domination has
+been broken. Schools everywhere are governed by pedagogues who read
+the same books on learning theory and curriculum-planning. In a given
+year, schools produce more or less the same model of pupils in every
+nation. Nineteen-fifty graduates are as obsolete in Dakar as they are
+in Paris. The same iatrogenic sicknesses are produced all over the
+world by doctors who administer chloromycin or steroid pills. Every
+country tends to select those productive processes which are more
+capital-intensive and promise greater cost-benefit ratios, so that the
+same kind of technological unemployment is produced everywhere. Basic
+needs are defined as those that international professions can
+meet. Since the local production of these wares is to the advantage of
+highly schooled national �lites, a country's doctors, teachers, and
+engineers will defend it as an antidote to foreign domination. The
+knowledge capitalism of professional imperialism subjugates people
+more imperceptibly than and as effectively as international finance or
 weaponry.
 
 The principal source of injustice in our epoch is political approval for the
@@ -1866,17 +1744,15 @@ as now with the choice of production goals. These politics would mean a
 structural inversion of the institutions now providing and defining new manmade
 essentials.
 
-To invert politics, it will not be enough to show that a convivial life style
-is possible, or even to demonstrate that it is more attractive than life in a
-society ruled by industrial productivity. We
-
-**44 TOOLS FOR CONVIVIALITY**
-
-cannot rest with the claim that this inversion would bring society closer to
-meeting the goals now stated as those of our major in-stitutions. It is not even
-enough to show that a just or socially equal order can become a reality only
-through a convivial reconstruction of tools and the consequent redefinition of
-ownership and power. We need a way to recognize that the inversion of present
+To invert politics, it will not be enough to show that a convivial
+life style is possible, or even to demonstrate that it is more
+attractive than life in a society ruled by industrial productivity. We
+cannot rest with the claim that this inversion would bring society
+closer to meeting the goals now stated as those of our major
+in-stitutions. It is not even enough to show that a just or socially
+equal order can become a reality only through a convivial
+reconstruction of tools and the consequent redefinition of ownership
+and power. We need a way to recognize that the inversion of present
 political purpose is necessary for the survival of all people.
 
 Most people have staked their self-images in the present structure and are
@@ -1889,29 +1765,29 @@ ideal of a more labor-intensive, yet modern, production process seems to them
 quixotic and anachronistic.
 
 It seems absurd to prepare politicians who have pledged themselves to
-increased outputs and better distribution of goods and services among their
-constituents for the day when a majority of voters will choose limits for all
-rather than promises of equal consumption. It appears equally hopeless to expect
-inverse insight from humanitarian liberals who have come to feel that feeding
-the starving millions is their vocation. They forget that people _eat, _amid that people die when they are _fed. _These self-appointed keepers
-of their brothers make other people's survival depend on their own growing
-efficiency. By shifting from the production of guns to the production of grains
-they reduce their sense of guilt amid increase their sense of power. They are
-blind to the convergence of population growth and the failure of the green
-revolution, which guarantees that feeding people now will escalate starvation by
-1985\. Their hubris distracts them from understanding that only the renunciation
-of industrial expansion can bring food and population into a balance in the
-so-called backward countries. The attempt to feed people and to control their
-increase are two mutually reinforcing, and very dangerous, illusions. Nor can
-economists foresee institutional inversion when for them all institutions must
-be evaluated according to the increase in
-
-**45 CONVIVIAL RECONSTRUCTION **
-
-their planned output and their ability to externalize internal dis-economics
-in an unobtrusive way. The terms and frameworks of economics have been shaped by
-the ideology of an irresistible institutionalization of values that overarches
-otherwise opposed economic creeds.
+increased outputs and better distribution of goods and services among
+their constituents for the day when a majority of voters will choose
+limits for all rather than promises of equal consumption. It appears
+equally hopeless to expect inverse insight from humanitarian liberals
+who have come to feel that feeding the starving millions is their
+vocation. They forget that people _eat, _amid that people die when
+they are _fed. _These self-appointed keepers of their brothers make
+other people's survival depend on their own growing efficiency. By
+shifting from the production of guns to the production of grains they
+reduce their sense of guilt amid increase their sense of power. They
+are blind to the convergence of population growth and the failure of
+the green revolution, which guarantees that feeding people now will
+escalate starvation by 1985\. Their hubris distracts them from
+understanding that only the renunciation of industrial expansion can
+bring food and population into a balance in the so-called backward
+countries. The attempt to feed people and to control their increase
+are two mutually reinforcing, and very dangerous, illusions. Nor can
+economists foresee institutional inversion when for them all
+institutions must be evaluated according to the increase in their
+planned output and their ability to externalize internal dis-economics
+in an unobtrusive way. The terms and frameworks of economics have been
+shaped by the ideology of an irresistible institutionalization of
+values that overarches otherwise opposed economic creeds.
 
 To translate the theoretical possibility of a postindustrial convivial life
 style into a political program for new tools, it must soon be shown that the
@@ -1922,42 +1798,35 @@ For this purpose we must identify the range within which our present
 institutions have become frustrating, and we must recognize another range within
 which our tools become destructive of society as a whole.
 
-**Chapter III**
+### Chapter III — The Multiple Balance
 
-**The Multiple Balance**
-
-The human equilibrium is open. It is
-capable of shifting within flexible but finite parameters. People can change,
-but only within bounds. In contrast, the present industrial system is
-dynamically unstable. It is organized for indefinite expansion and the
-concurrent unlimited creation of new needs, which in an industrial environment
+The human equilibrium is open. It is capable of shifting within
+flexible but finite parameters. People can change, but only within
+bounds. In contrast, the present industrial system is dynamically
+unstable. It is organized for indefinite expansion and the concurrent
+unlimited creation of new needs, which in an industrial environment
 soon become basic necessities.
 
-Once the industrial mode of production
-has become dominant in a society, it may still admit shifts from one type of
-output to another, but it does not admit limits to the further
-institutionalization of values. Such growth makes the incongruous demand that
-man seek his satisfaction by submitting to the logic of his tools.
+Once the industrial mode of production has become dominant in a
+society, it may still admit shifts from one type of output to another,
+but it does not admit limits to the further institutionalization of
+values. Such growth makes the incongruous demand that man seek his
+satisfaction by submitting to the logic of his tools.
 
-The demands made by tools on people
-become increasingly costly. This rising cost of fitting man to the service of
-his tools is reflected in the ongoing shift from goods to services in over-all
-production. Increasing manipulation of man becomes necessary to overcome the
-resistance of his vital equilibrium to the dynamic of growing industries; it
-takes the form of educational, medical, and administrative therapies. Education
-turns out competitive consumers; medicine keeps them alive in the engineered
-environment they have come to require; bureaucracy reflects the necessity of
-exercising social control over people to do meaningless work. The parallel
-increase in the cost of the defense of new levels of privilege through:
-military, police, and insurance measures reflects the fact that in a consumer
-society there are in-
-
-****
-
-**47 THE MULTIPLE BALANCE **
-
-evitably two kinds of slaves: the
-prisoners of addiction and the prisoners of envy.
+The demands made by tools on people become increasingly costly. This
+rising cost of fitting man to the service of his tools is reflected in
+the ongoing shift from goods to services in over-all
+production. Increasing manipulation of man becomes necessary to
+overcome the resistance of his vital equilibrium to the dynamic of
+growing industries; it takes the form of educational, medical, and
+administrative therapies. Education turns out competitive consumers;
+medicine keeps them alive in the engineered environment they have come
+to require; bureaucracy reflects the necessity of exercising social
+control over people to do meaningless work. The parallel increase in
+the cost of the defense of new levels of privilege through: military,
+police, and insurance measures reflects the fact that in a consumer
+society there are inevitably two kinds of slaves: the prisoners of
+addiction and the prisoners of envy.
 
 Political debate must now be focused on
 the various ways in which unlimited production threatens human life. This
@@ -1986,26 +1855,20 @@ their perpetrators and victims are the same people: both operators and clients
 of inexorably destructive tools. Though some people may cash in on the game at
 first, ultimately all lose everything they have.
 
-I will identify six ways in which all
-people of the world are threatened by industrial development after passage
-through the second watershed: (i) Overgrowth threatens the right to the
-fundamental physical structure of the environment with which man has evolved.
-(2) Industrialization threatens the right to convivial work. (3) The
-overprogramming of man for the new environment deadens his creative imagination.
-(4) New levels of
-
-****
-
-**48 TOOLS FOR
-CONVIVIALITY**
-
-productivity threaten the right to
-participatory politics. (5) Enforced obsolescence threatens the right to
-tradition: the recourse to precedent in language, myth, morals, and judgment. I
-will describe these five threats as distinct though interrelated categories all
-having in common a destructive inversion of means into ends. (6) Pervasive
-frustration by means of compulsory though engineered satisfaction constitutes a
-sixth and more subtle threat.
+I will identify six ways in which all people of the world are
+threatened by industrial development after passage through the second
+watershed: (i) Overgrowth threatens the right to the fundamental
+physical structure of the environment with which man has evolved.  (2)
+Industrialization threatens the right to convivial work. (3) The
+overprogramming of man for the new environment deadens his creative
+imagination.  (4) New levels of productivity threaten the right to
+participatory politics. (5) Enforced obsolescence threatens the right
+to tradition: the recourse to precedent in language, myth, morals, and
+judgment. I will describe these five threats as distinct though
+interrelated categories all having in common a destructive inversion
+of means into ends. (6) Pervasive frustration by means of compulsory
+though engineered satisfaction constitutes a sixth and more subtle
+threat.
 
 I am typifying the hazards created by
 the overgrowth of tools in six categories chosen so the damages can be
@@ -2024,80 +1887,71 @@ structure of procedure is recovered and clearly agreed upon. This structure can
 even now be discussed in concrete terms. I will therefore refer to formal
 juristic concepts in illustrating my argument.
 
-> 1\. _Biological
-> Degradation_
->
+1\. _Biological Degradation_
 
-The precarious balance between man and
-the biosphere has been recognized and has suddenly begun to worry many people.
-The degradation of the environment is dramatic and highly visible. For years car
-traffic in Mexico City increased steadily under a sparkling sky. Then, within a
-couple of years, smog descended and soon became worse than in Los Angeles. This
-phenomenon can be easily discussed and appreciated by people who have never
-studied science. Poisons of unknown potency are discharged into the biotic
-system of the earth. There is no way to retrieve some of them, nor any means to
-predict how some of them may suddenly combine their action so that the whole
-earth, like Lake
-
-**49 THE MULTIPLE BALANCE **
-
-Erie or Baikal, will die. Man has
-evolved to fit into one niche in the universe. The earth is his home. This home
+The precarious balance between man and the biosphere has been
+recognized and has suddenly begun to worry many people.  The
+degradation of the environment is dramatic and highly visible. For
+years car traffic in Mexico City increased steadily under a sparkling
+sky. Then, within a couple of years, smog descended and soon became
+worse than in Los Angeles. This phenomenon can be easily discussed and
+appreciated by people who have never studied science. Poisons of
+unknown potency are discharged into the biotic system of the
+earth. There is no way to retrieve some of them, nor any means to
+predict how some of them may suddenly combine their action so that the
+whole earth, like Lake Erie or Baikal, will die. Man has evolved to
+fit into one niche in the universe. The earth is his home. This home
 is now threatened by the impact of man.
 
-Overpopulation, excessive affluence,
-and faulty technology are usually identified as the three trends which combine
-and threaten to break the environmental balance. Paul Ehrlich points out that to
-face honestly the need for population control and stabilized consumption may
-"expose one to the painful criticism of being both anti-people and anti-poor,"
-but he also emphasizes that "these unpopular measures offer mankind's only hope
-for averting unprecedented misery." Ehrlich wants to implement birth control
-with industrial efficiency. Barry Commoner insists that faulty technology, the
-third element in the equation, accounts for most of the recent deterioration in
-the quality of the environment. He exposes himself to the criticism of being an
-antitechnological demagogue. Commoner wants to retool industry rather than
-invert the basic structure of our tools.
+Overpopulation, excessive affluence, and faulty technology are usually
+identified as the three trends which combine and threaten to break the
+environmental balance. Paul Ehrlich points out that to face honestly
+the need for population control and stabilized consumption may "expose
+one to the painful criticism of being both anti-people and anti-poor,"
+but he also emphasizes that "these unpopular measures offer mankind's
+only hope for averting unprecedented misery." Ehrlich wants to
+implement birth control with industrial efficiency. Barry Commoner
+insists that faulty technology, the third element in the equation,
+accounts for most of the recent deterioration in the quality of the
+environment. He exposes himself to the criticism of being an
+antitechnological demagogue. Commoner wants to retool industry rather
+than invert the basic structure of our tools.
 
-Fascination with the environmental
-crisis has forced the debate about survival to focus on only one balance
-threatened by tools. A one-dimensional dispute is futile. Three trends have
-indeed been identified, each of them tending to upset the balance between man
-and the physical environment. Overpopulation makes more people dependent on
-limited resources. Affluence compels each person to use more energy. Faulty
-technology degrades energy in an inefficient way.
+Fascination with the environmental crisis has forced the debate about
+survival to focus on only one balance threatened by tools. A
+one-dimensional dispute is futile. Three trends have indeed been
+identified, each of them tending to upset the balance between man and
+the physical environment. Overpopulation makes more people dependent
+on limited resources. Affluence compels each person to use more
+energy. Faulty technology degrades energy in an inefficient way.
 
-If these three trends are considered to
-be the only significant threats, and the physical environment is considered as
-the only fundamental milieu that is threatened, only two central issues must be
-discussed: (i) To decide which factor or trend has degraded the environment
-most, and which factor will impose the greatest burden on the environment during
-the next few years. (2) To decide which factor merits most attention because we
-can in some way reduce or invert it. One party claims it is easier to do away
-with people, the other that it is more feasible to reduce entropy-producing
-production.
+If these three trends are considered to be the only significant
+threats, and the physical environment is considered as the only
+fundamental milieu that is threatened, only two central issues must be
+discussed: (i) To decide which factor or trend has degraded the
+environment most, and which factor will impose the greatest burden on
+the environment during the next few years. (2) To decide which factor
+merits most attention because we can in some way reduce or invert
+it. One party claims it is easier to do away with people, the other
+that it is more feasible to reduce entropy-producing production.
 
-Honesty requires that we each recognize
-the need to limit procreation, consumption, and waste, but equally we must
-radically reduce our expectations that machines will do our work for
-
-****
-
-**50 TOOLS FOR
-CONVIVIALITY**
-
-us or that therapists can make us
-learned or healthy. The only solution to the environmental crisis is the shared
-insight of people that they would be happier if they could _work _together
-and _care _for each other. Such an inversion of the current world view
-requires intellectual courage for it exposes us to the unenlightened yet painful
-criticism of being not only antipeople and against economic progress, but
-equally against liberal education and scientific and technological advance. We
-must face the fact that the imbalance between man and the environment is just
-one of several mutually reinforcing stresses, each distorting the balance of
-life in a different dimension. In this view, overpopulation is the result of a
-distortion in the balance of learning, dependence on affluence is the result of
-a radical monopoly of institutional over personal values, and faulty technology
-is inexorably consequent upon a transformation of means into ends.
+Honesty requires that we each recognize the need to limit procreation,
+consumption, and waste, but equally we must radically reduce our
+expectations that machines will do our work for us or that therapists
+can make us learned or healthy. The only solution to the environmental
+crisis is the shared insight of people that they would be happier if
+they could _work _together and _care _for each other. Such an
+inversion of the current world view requires intellectual courage for
+it exposes us to the unenlightened yet painful criticism of being not
+only antipeople and against economic progress, but equally against
+liberal education and scientific and technological advance. We must
+face the fact that the imbalance between man and the environment is
+just one of several mutually reinforcing stresses, each distorting the
+balance of life in a different dimension. In this view, overpopulation
+is the result of a distortion in the balance of learning, dependence
+on affluence is the result of a radical monopoly of institutional over
+personal values, and faulty technology is inexorably consequent upon a
+transformation of means into ends.
 
 The one-dimensional debate among
 proponents of various panaceas for the ecological imbalance will only inspire
@@ -2117,13 +1971,8 @@ development is founded on an erroneous supposition, namely, that "The historical
 achievement of science and technology has rendered possible the _translation
 of values into technical tasks-the _materialization of values. Consequently,
 what is at stake is the redefinition of values in _technical terms, _as
-elements in technological process. The new ends, as technical ends,
-
-**51 THE MULTIPLE BALANCE **
-
-would then operate in the project and
+elements in technological process. The new ends, as technical ends, would then operate in the project and
 in the construction of the machinery, and not only in its utilization."
-\*
 
 The re-establishment of an ecological
 balance depends on the ability of society to counteract the progressive
@@ -2136,9 +1985,7 @@ re-established unless we recognize again that only persons have ends and that
 only persons can work toward them. Machines only operate ruthlessly to reduce
 people to the role of impotent allies in their destructive progress.
 
-> 2\. _Radical
-> Monopoly_
->
+2\. _Radical Monopoly_
 
 When overefficient tools are applied to
 facilitate man's relations with the physical environment, they can destroy the
@@ -2148,37 +1995,30 @@ the relationship between what people need to do by themselves and what they need
 to obtain ready-made. In this second dimension overefficient production results
 in radical monopoly.
 
-By radical monopoly I mean a kind of
-dominance by one product that goes far beyond what the concept of monopoly
-usually implies. Generally we mean by "monopoly" the exclusive control by one
-corporation over the means of producing (or selling) a commodity or service.
-Coca-Cola can create a monopoly over the soft-drink market in Nicaragua by being
-the only maker of soft drinks which advertises with modern means. Nestl� might
-impose its brand of cocoa by controlling the raw material, some car maker by
-restricting imports of other makes, a television channel by licensing.
-Monopolies of this kind have been recognized for a century as dangerous
-by-products of industrial expansion, and legal devices have been developed in a
+By radical monopoly I mean a kind of dominance by one product that
+goes far beyond what the concept of monopoly usually
+implies. Generally we mean by "monopoly" the exclusive control by one
+corporation over the means of producing (or selling) a commodity or
+service.  Coca-Cola can create a monopoly over the soft-drink market
+in Nicaragua by being the only maker of soft drinks which advertises
+with modern means. Nestl� might impose its brand of cocoa by
+controlling the raw material, some car maker by restricting imports of
+other makes, a television channel by licensing.  Monopolies of this
+kind have been recognized for a century as dangerous by-products of
+industrial expansion, and legal devices have been developed in a
 largely futile attempt to control them. Monop_olies of this _kind
-restrict the
-
-� Herbert Marcuse,_One-Dimensional Man_,
-Boston, 1970\.
-
-****
-
-**52 TOOLS FOR CONVIVIALITY**
-
-choices open to the consumer. They might even compel him to buy one product
-on the market, but they seldom simultaneously abridge his liberties in other
-domains. A thirsty man might desire a cold, gaseous, and sweet drink and find
-himself restricted to the choice of just one brand. He still remains free to
-quench his thirst with beer or water. Only if and when his thirst is translated
-without meaningful alternatives into the need for a Coke would the monopoly
-become radical. By "radical monopoly" I mean the dominance of one type of
-product rather than the dominance of one brand. I speak about radical monopoly
-when one industrial production process exercises an exclusive control over the
-satisfaction of a pressing need, and excludes nonindustrial activities from
-competition.
+restrict the choices open to the consumer. They might even compel him
+to buy one product on the market, but they seldom simultaneously
+abridge his liberties in other domains. A thirsty man might desire a
+cold, gaseous, and sweet drink and find himself restricted to the
+choice of just one brand. He still remains free to quench his thirst
+with beer or water. Only if and when his thirst is translated without
+meaningful alternatives into the need for a Coke would the monopoly
+become radical. By "radical monopoly" I mean the dominance of one type
+of product rather than the dominance of one brand. I speak about
+radical monopoly when one industrial production process exercises an
+exclusive control over the satisfaction of a pressing need, and
+excludes nonindustrial activities from competition.
 
 Cars can thus monopolize traffic. They can shape a city into their
 image--practically ruling out locomotion on foot or by bicycle in Los Angeles.
@@ -2198,20 +2038,16 @@ and buses could run as nonpolluting, nondepleting public services, their inhuman
 velocities would degrade man's innate mobility and force him to spend more time
 for the sake of travel.
 
-Schools tried to extend a radical monopoly on learning by redefining it as
-education. As long as people accepted the teacher's definition of reality, those
-who learned outside school were officially stamped "uneducated." Modern medicine
-deprives the ailing of care not prescribed by doctors. Radical monopoly
-exists
-
-****
-
-**53 THE MULTIPLE BALANCE **
-
-where a major tool rules out natural competence. Radical monopoly imposes
-compulsory consumption and thereby restricts personal autonomy. It constitutes a
-special kind of social control because it is enforced by means of the imposed
-consumption of a standard product that only large institutions can provide.
+Schools tried to extend a radical monopoly on learning by redefining
+it as education. As long as people accepted the teacher's definition
+of reality, those who learned outside school were officially stamped
+"uneducated." Modern medicine deprives the ailing of care not
+prescribed by doctors. Radical monopoly exists where a major tool
+rules out natural competence. Radical monopoly imposes compulsory
+consumption and thereby restricts personal autonomy. It constitutes a
+special kind of social control because it is enforced by means of the
+imposed consumption of a standard product that only large institutions
+can provide.
 
 The control of undertakers over burial shows how radical monopoly functions
 and how it differs from other forms of culturally defined behavior. A generation
@@ -2231,27 +2067,26 @@ compulsory. Once he gets hold of the body, the funeral director will have
 established a radical monopoly over burial, as medicine is at the point of
 establishing one over dying.
 
-The current debate over health-care delivery in the United States clearly
-illustrates the entrenchment of a radical monopoly. Each political party in the
-debate makes sick-care a burning public issue and thereby relegates health care
-to an area about which politics has nothing important to say. Each party
-promises more funds to doctors, hospitals, and drugstores. Such promises are not
-in the interest of the majority. They only serve to increase the power of a
-minority of professionals to prescribe the tools men are to use in maintaining
-health, healing sickness, and repressing death. More funds will strengthen the
-hold of the health industry over public resources and heighten its prestige and
-arbitrary power. Such power in the hands of a minority will produce only an
-increase in suffering and a decrease in personal self-reli-
-
-**54 TOOLS FOR CONVIVIALITY**
-
-ance. More money will be invested in tools that only postpone unavoidable
-death and in services that abridge even further the civil rights of those who
-want to heal each other. More money spent under the control of the health
-profession means that more people are operationally conditioned into playing the
-role of the sick, a role they are not allowed to interpret for themselves. Once
-they accept this role, their most trivial needs can be satisfied only through
-commodities that are scarce by professional definition.
+The current debate over health-care delivery in the United States
+clearly illustrates the entrenchment of a radical monopoly. Each
+political party in the debate makes sick-care a burning public issue
+and thereby relegates health care to an area about which politics has
+nothing important to say. Each party promises more funds to doctors,
+hospitals, and drugstores. Such promises are not in the interest of
+the majority. They only serve to increase the power of a minority of
+professionals to prescribe the tools men are to use in maintaining
+health, healing sickness, and repressing death. More funds will
+strengthen the hold of the health industry over public resources and
+heighten its prestige and arbitrary power. Such power in the hands of
+a minority will produce only an increase in suffering and a decrease
+in personal self-reliance. More money will be invested in tools that
+only postpone unavoidable death and in services that abridge even
+further the civil rights of those who want to heal each other. More
+money spent under the control of the health profession means that more
+people are operationally conditioned into playing the role of the
+sick, a role they are not allowed to interpret for themselves. Once
+they accept this role, their most trivial needs can be satisfied only
+through commodities that are scarce by professional definition.
 
 People have a native capacity for healing, consoling, moving, learning,
 building their houses, and burying their dead. Each of these capacities meets a
@@ -2278,15 +2113,12 @@ of personal--as opposed to institutional-service.
 Against this radical monopoly people need protection. They need this
 protection whether consumption is imposed by the private interests of
 undertakers, by the government for the sake of hygiene, or by the
-self-destructive collusion between the mortician and the survivors, who want to
-do the best thing for their
-
-**55 THE MULTIPLE BALANCE **
-
-dear departed. They need this protection even if the majority is now sold on
-the professional's services. Unless the need for protection from radical
-monopoly is recognized, its multiple implementation can break the tolerance of
-man for enforced inactivity and passivity.
+self-destructive collusion between the mortician and the survivors,
+who want to do the best thing for their dear departed. They need this
+protection even if the majority is now sold on the professional's
+services. Unless the need for protection from radical monopoly is
+recognized, its multiple implementation can break the tolerance of man
+for enforced inactivity and passivity.
 
 It is not always easy to determine what constitutes compulsory consumption.
 The monopoly held by schools is not established primarily by a law that
@@ -2317,17 +2149,15 @@ has frozen not only the shape of the physical world but also the range of
 behavior and of imagination. Radical monopoly is generally discovered only when
 it is too late.
 
-Commercial monopoly is broken at the cost of the few who
-
-**56 TOOLS FOR CONVIVIALITY**
-
-profit from it. Usually, these few manage to evade controls. The cost of
-radical monopoly is already borne by the public and will be broken only if the
-public realizes that it would be better off paying the costs of ending the
-monopoly than by continuing to pay for its maintenance. But the price will not
-be paid unless the public learns to value the potential of a convivial society
-over the illusion of progress. It will not be paid voluntarily by those who
-confuse conviviality with intolerable poverty.
+Commercial monopoly is broken at the cost of the few who profit from
+it. Usually, these few manage to evade controls. The cost of radical
+monopoly is already borne by the public and will be broken only if the
+public realizes that it would be better off paying the costs of ending
+the monopoly than by continuing to pay for its maintenance. But the
+price will not be paid unless the public learns to value the potential
+of a convivial society over the illusion of progress. It will not be
+paid voluntarily by those who confuse conviviality with intolerable
+poverty.
 
 Some of the symptoms of radical monopoly are reaching public awareness, above
 all the degree to which frustration grows faster than output in even the most
@@ -2354,26 +2184,24 @@ become aware of them. Discerning consumers who are discriminatory in their
 purchasing habits may finally discover that they can do better by doing things
 for themselves.
 
-The second palliative proposed to cure growing frustration with growing
-output is planning. The illusion is common that planners with socialist ideals
-might somehow create a socialist society in which industrial workers constitute
-a majority. The proponents of this idea overlook the fact that anticonvivial
-and
-
-**57 THE MULTIPLE BALANCE **
-
-manipulative tools can fit into a socialist society in only a very limited
-measure. Once transportation, education, or medicine is offered by a government
-free of cost, its use can be enforced by moral guardians. The underconsumer can
-be blamed for sabotage of the national effort. In a market economy, someone who
-wants to cure his flu by staying in bed will be penalized only through loss of
-income. In a society that appeals to the "people" to meet centrally determined
-production goals, resistance to the consumption of medicine becomes an act of
-public immorality. Protection against radical monopoly depends on a political
-consensus opposed to growth. Such a consensus is diametrically opposed to the
-issues now raised by political oppositions, since these converge in the demand
-to increase growth and to provide more and better things for more completely
-disabled people.
+The second palliative proposed to cure growing frustration with
+growing output is planning. The illusion is common that planners with
+socialist ideals might somehow create a socialist society in which
+industrial workers constitute a majority. The proponents of this idea
+overlook the fact that anticonvivial and manipulative tools can fit
+into a socialist society in only a very limited measure. Once
+transportation, education, or medicine is offered by a government free
+of cost, its use can be enforced by moral guardians. The underconsumer
+can be blamed for sabotage of the national effort. In a market
+economy, someone who wants to cure his flu by staying in bed will be
+penalized only through loss of income. In a society that appeals to
+the "people" to meet centrally determined production goals, resistance
+to the consumption of medicine becomes an act of public
+immorality. Protection against radical monopoly depends on a political
+consensus opposed to growth. Such a consensus is diametrically opposed
+to the issues now raised by political oppositions, since these
+converge in the demand to increase growth and to provide more and
+better things for more completely disabled people.
 
 Both the balance that defines man's need for a hospitable environment and the
 balance that defines everyone's need for authentic activity are now close to the
@@ -2383,8 +2211,7 @@ correct it. I believe that the blindness is due to the decline in a third
 balance-the balance of learning-and that the impotence people experience is the
 result of yet a fourth upset in what I call the balance of power.
 
-> 3\. _Overprogramming_
->
+3\. _Overprogramming_
 
 The balance of learning is determined by the ratio of two kinds of knowledge
 in a society. The first is a result of the creative action of people on their
@@ -2397,10 +2224,6 @@ the first way, while some pupils learn mathematics in the second. No sane person
 would say that speaking or walking or nursing a child is primarily the result of
 education, while competence in mathematics, ballet dancing, or painting usually
 is.
-
-****
-
-**58 TOOLS FOR CONVIVIALITY**
 
 The relation between what can be learned from ordinary living and what must
 be learned as a result of intentional teaching differs widely with place and
@@ -2435,22 +2258,18 @@ certain point, they require highly programmed operators and clients. More of
 what each man must know is due to what another man has designed and has the
 power to force on him.
 
-The city child is born into an environment made up of systems that have a
-different meaning for their designers than for their
-
-****
-
-**59 THE MULTIPLE BALANCE **
-
-clients. The inhabitant of the city is in touch with thousands of systems,
-but only peripherally with each. He knows how to operate the TV or the
-telephone, but their workings are hidden from him. Learning by primary
-experience is restricted to self-adjustment in the midst of packaged
-commodities. He feels less and less secure in doing his own thing. Cooking,
-courtesy, and sex become subject matters in which instruction is required. The
-balance of learning deteriorates: it is skewed in favor of "education." People
-know what they have been taught, but learn little from their own doing. People
-come to feel that they need "'education."
+The city child is born into an environment made up of systems that
+have a different meaning for their designers than for their
+clients. The inhabitant of the city is in touch with thousands of
+systems, but only peripherally with each. He knows how to operate the
+TV or the telephone, but their workings are hidden from him. Learning
+by primary experience is restricted to self-adjustment in the midst of
+packaged commodities. He feels less and less secure in doing his own
+thing. Cooking, courtesy, and sex become subject matters in which
+instruction is required. The balance of learning deteriorates: it is
+skewed in favor of "education." People know what they have been
+taught, but learn little from their own doing. People come to feel
+that they need "'education."
 
 Learning thus becomes a commodity, and, like any commodity that is marketed,
 it becomes scarce. The nature of this scarcity is hidden-at a high cost-by the
@@ -2466,23 +2285,19 @@ the accountant must be reprogrammed for each new generation of computers, then
 learning has indeed become scarce. Educator becomes the most vulnerable and
 confusing issue in the society.
 
-Everywhere the direct cost of training
-rises faster than the total output. This has been interpreted in either of two
-ways. One interpretation assumes that education is a means to a social end. From
-this perspective the capitalization of man through knowledge inputs is a
-necessary requirement for higher productivity. The disproportionate growth rate
-of the educational sector means total production is nearing an asymptote. To
-avoid this, ways must be found to increase the cost-benefit ratio in education.
-Schools will be the first victims of a drive for ration-
-
-**60 TOOLS FOR
-CONVIVIALITY**
-
-alization in the production of
-knowledge capital. In my opinion, this is unfortunate. Although the school is
-destructive and quite inefficient, its traditional character protects at least
-some rights of the pupil. Educators freed from the restraint of schools could be
-much more effective and deadly conditioners.
+Everywhere the direct cost of training rises faster than the total
+output. This has been interpreted in either of two ways. One
+interpretation assumes that education is a means to a social end. From
+this perspective the capitalization of man through knowledge inputs is
+a necessary requirement for higher productivity. The disproportionate
+growth rate of the educational sector means total production is
+nearing an asymptote. To avoid this, ways must be found to increase
+the cost-benefit ratio in education.  Schools will be the first
+victims of a drive for rationlization in the production of knowledge
+capital. In my opinion, this is unfortunate. Although the school is
+destructive and quite inefficient, its traditional character protects
+at least some rights of the pupil. Educators freed from the restraint
+of schools could be much more effective and deadly conditioners.
 
 The second interpretation starts from
 the opposite assumption. According to this view, education is the most valuable
@@ -2513,28 +2328,24 @@ welfare. Men overwhelmed by commodities are rendered impotent and in their rage
 either kill or die. The corruption of the balance of learning makes people into
 puppets of their tools.
 
-Poets and clowns have always risen up
-against the oppression of creative thought by dogma. They expose
-literal-mindedness
-
-****
-
-**61 THE MULTIPLE BALANCE **
-
-with metaphor. They demonstrate the
-follies of seriousness in a framework of humor. Their intimate wonder dissolves
-certainties, banishes fears, and undoes paralysis. The prophet can denounce
-creeds and expose superstitions and mobilize persons to use their lights and
-wits. Poetry, intuition, and theory can offer intimations of the advance of
-dogma against wit that may lead to a revolution in awareness. Only the
-separation of Church and State, of compulsory knowledge from political action,
-can redress the balance of learning. The law has been used, and can be used
-again, to this purpose. The law has protected societies against the exaggerated
-claims of its priests, and can protect it against the claims of educators.
-Compulsory school attendance or other compulsory treatment is analogous to
-compulsory attendance at a religious ritual. The law can disestablish it. The
-law can be used against the rising cost of education, and against the use of
-education in the reproduction of a class society.
+Poets and clowns have always risen up against the oppression of
+creative thought by dogma. They expose literal-mindedness with
+metaphor. They demonstrate the follies of seriousness in a framework
+of humor. Their intimate wonder dissolves certainties, banishes fears,
+and undoes paralysis. The prophet can denounce creeds and expose
+superstitions and mobilize persons to use their lights and
+wits. Poetry, intuition, and theory can offer intimations of the
+advance of dogma against wit that may lead to a revolution in
+awareness. Only the separation of Church and State, of compulsory
+knowledge from political action, can redress the balance of
+learning. The law has been used, and can be used again, to this
+purpose. The law has protected societies against the exaggerated
+claims of its priests, and can protect it against the claims of
+educators.  Compulsory school attendance or other compulsory treatment
+is analogous to compulsory attendance at a religious ritual. The law
+can disestablish it. The law can be used against the rising cost of
+education, and against the use of education in the reproduction of a
+class society.
 
 To understand the rising cost of
 education, we must recognize two facts: first, that nonconvivial tools create
@@ -2546,38 +2357,33 @@ formal education; the second recognition permits us to set up educational
 arrangements that favor self-initiated, self-chosen learning, and that relegate
 programmed teaching to limited, clearly specified occasions.
 
-Throughout the world, highly
-capitalized tools require highly capitalized men. Following the Second World
-War, economic development penetrated even "backward" areas. Spot
-industrialization created an intense demand for schools to program people not
-only to operate but also to live with their new tools. The establishment of more
-schools in Malaysia or Brazil teaches people the accountant's view of the value
-of time, the bureaucrat's view of the value of promotion, the salesman's view of
-the value of increased consumption, and the union leader's view of the purpose
-of work. People are taught all this not by the teacher but by the curriculum
-hidden in the structure of school. It does not matter what the teacher teaches
-so long as the pupil has to attend hun-
-
-****
-
-**62 TOOLS FOR
-CONVIVIALITY**
-
-dreds of hours of age-specific
-assemblies to engage in a routine decreed by the curriculum and is graded
-according to his ability to submit to it. People learn that they acquire more
-value in the market if they spend more hours in class. They learn to value
-progressive consumption of curricula. They learn that whatever a major
-institution produces has value, even invisible things such as education or
-health. They learn to value grade advancement, passive submission, and even the
-standard misbehavior that teachers like to interpret as a sign of creativity.
-They learn disciplined competition for the favor of the bureaucrat who presides
-over their daily sessions, who is called their teacher as long as they are in
-class and their boss when they go to work. They learn to define themselves as
-holders of knowledge stock in the specialty in which they have made investments
-of their time. They learn to accept their place in society precisely in the
-class and career corresponding to the level at which they leave school and to
-the field of their academic specialization.
+Throughout the world, highly capitalized tools require highly
+capitalized men. Following the Second World War, economic development
+penetrated even "backward" areas. Spot industrialization created an
+intense demand for schools to program people not only to operate but
+also to live with their new tools. The establishment of more schools
+in Malaysia or Brazil teaches people the accountant's view of the
+value of time, the bureaucrat's view of the value of promotion, the
+salesman's view of the value of increased consumption, and the union
+leader's view of the purpose of work. People are taught all this not
+by the teacher but by the curriculum hidden in the structure of
+school. It does not matter what the teacher teaches so long as the
+pupil has to attend hundreds of hours of age-specific assemblies to
+engage in a routine decreed by the curriculum and is graded according
+to his ability to submit to it. People learn that they acquire more
+value in the market if they spend more hours in class. They learn to
+value progressive consumption of curricula. They learn that whatever a
+major institution produces has value, even invisible things such as
+education or health. They learn to value grade advancement, passive
+submission, and even the standard misbehavior that teachers like to
+interpret as a sign of creativity.  They learn disciplined competition
+for the favor of the bureaucrat who presides over their daily
+sessions, who is called their teacher as long as they are in class and
+their boss when they go to work. They learn to define themselves as
+holders of knowledge stock in the specialty in which they have made
+investments of their time. They learn to accept their place in society
+precisely in the class and career corresponding to the level at which
+they leave school and to the field of their academic specialization.
 
 Industrial jobs are arranged so that
 the better-schooled fit into the scarcer slots. Scarce jobs are defined as more
@@ -2589,31 +2395,29 @@ and more capital-intensive, the screening process performed by tax-supported
 schools not only costs more for those who get through it, but double-charges
 those who do not.
 
-Education becomes necessary not only to
-grade people for jobs but to upgrade them for consumption. As industrial output
-rises, it pushes the education system to exercise the social control necessary
-for its efficient use. The housing industry in Latin-American countries is a
-good example of the educational diseconomies produced by architects. All the
-major cities in such countries are surrounded by vast tracts of self-built _favelas, barriadas, _or _poblac�ones. _Components for new houses and utilities could be
-made very cheaply and designed for self-assembly. People could build more
-durable, more comfortable, and more sanitary dwellings, as well as learn about
-new materials and systems. But in-
-
-****
-
-**63 THE MULTIPLE BALANCE **
-
-stead of supporting the ability of
-people to shape their own environment, the government deposits in these
-shantytowns public utilities designed for people who live in standard modern
-houses. The presence of a new school, a paved road, and a glass-and-steel police
-station defines the professionally built house as the functional unit, and
-stamps the self-built home a shanty. The law establishes this definition by
-refusing a building permit to people who cannot submit a plan signed by an
-architect. People are deprived of their ability to invest their own time with
-the power to produce use-value, and are compelled to work for wages and to
-exchange their earnings for industrially defined rented space. They are deprived
-also of the opportunity to learn while building.
+Education becomes necessary not only to grade people for jobs but to
+upgrade them for consumption. As industrial output rises, it pushes
+the education system to exercise the social control necessary for its
+efficient use. The housing industry in Latin-American countries is a
+good example of the educational diseconomies produced by
+architects. All the major cities in such countries are surrounded by
+vast tracts of self-built _favelas, barriadas, _or
+_poblac�ones. _Components for new houses and utilities could be made
+very cheaply and designed for self-assembly. People could build more
+durable, more comfortable, and more sanitary dwellings, as well as
+learn about new materials and systems. But instead of supporting the
+ability of people to shape their own environment, the government
+deposits in these shantytowns public utilities designed for people who
+live in standard modern houses. The presence of a new school, a paved
+road, and a glass-and-steel police station defines the professionally
+built house as the functional unit, and stamps the self-built home a
+shanty. The law establishes this definition by refusing a building
+permit to people who cannot submit a plan signed by an
+architect. People are deprived of their ability to invest their own
+time with the power to produce use-value, and are compelled to work
+for wages and to exchange their earnings for industrially defined
+rented space. They are deprived also of the opportunity to learn while
+building.
 
 Industrial society demands that some
 people be taught before they can drive a truck and that other people be taught
@@ -2639,20 +2443,13 @@ speeds, or greater yields depends on more disciplined recipients. The real cost
 of these doubtful benefits is hidden by unloading much of them on the schools
 that produce social control.
 
-Pressure for more and better
-conditioning of people in the
-
-****
-
-**64 TOOLS FOR
-CONVIVIALITY**
-
-name of education has led schools over
-their second watershed. Planners make programs more varied and complex, but
-their marginal utility thereby declines. Compulsory attendance has been extended
-to the point that it now can be defined by teachers as independent study on the
-city streets, or as a field project supervised by the weavers of Teotitl�n del
-Valle.
+Pressure for more and better conditioning of people in the name of
+education has led schools over their second watershed. Planners make
+programs more varied and complex, but their marginal utility thereby
+declines. Compulsory attendance has been extended to the point that it
+now can be defined by teachers as independent study on the city
+streets, or as a field project supervised by the weavers of Teotitl�n
+del Valle.
 
 Parallel with the growing pretensions
 of school, other agencies discovered their educational mission. Newspapers,
@@ -2683,13 +2480,7 @@ tools at the service of more one-way teaching. Schools train people in the use
 of constantly revised textbooks. They produce readers of instructions and of
 news. The per capita purchase of nontechnical books by high-school graduates
 declines with the increased percentage of people who finish high school. More
-books are written for the school-trained spe-
-
-****
-
-**65 THE MULTIPLE BALANCE **
-
-cialist, and the self-initiated reading
+books are written for the school-trained specialist, and the self-initiated reading
 of books declines. More people spend more time hooked on the curriculum defined
 by new principals: the publisher, the producer, and the program director. Every
 week they wait for _Time._
@@ -2729,11 +2520,6 @@ poverty or to manipulate them into self-control. It is impossible to _teach _joy
 a world totally structured for higher output and the illusion of declining
 costs.
 
-****
-
-**66 TOOLS FOR
-CONVIVIALITY**
-
 People must learn why and how to
 practice contraception. The reason is clear. Man has evolved in a small corner
 of the universe. His world is bounded by the resources of the ecosphere, and can
@@ -2768,10 +2554,6 @@ advocate. But equally, the psychological inversion that will accompany a
 limitation of tools is a premise for the convivial psychological pressure
 necessary for effective contraception.
 
-****
-
-**67 THE MULTIPLE BALANCE **
-
 The devices needed for birth control are a paradigm for modern convivial
 tools. They incorporate science in instruments that can be handled by any
 reasonably prudent and well-apprenticed person. They provide new ways to engage
@@ -2801,25 +2583,19 @@ use in each sector truly effective. Only among convivially structured tools can
 people learn to use the new levels of power that modern technology can
 incorporate in them.
 
-> 4\. _Polarization_
->
+4\. _Polarization_
 
-The present organization of tools
-impels societies to grow both in population and in levels of affluence. This
-growth takes place at the opposite ends of the privilege spectrum. The
-underprivi-
-
-**68 TOOLS FOR
-CONVIVIALITY**
-
-leged grow in number, while the already
-privileged grow in affluence. The underprivileged thus strengthen their
-frustrating claims, while the rich defend their presumed rights and needs.
-Hunger and impotence lead the poor to demand rapid industrialization, and the
-defense of growing luxuries pushes the rich into more frantic production. Power
-is polarized, frustration is generalized, and the alternative of greater
-happiness at lower affluence is pushed into the blind spot of social
-vision.
+The present organization of tools impels societies to grow both in
+population and in levels of affluence. This growth takes place at the
+opposite ends of the privilege spectrum. The underprivileged grow in
+number, while the already privileged grow in affluence. The
+underprivileged thus strengthen their frustrating claims, while the
+rich defend their presumed rights and needs.  Hunger and impotence
+lead the poor to demand rapid industrialization, and the defense of
+growing luxuries pushes the rich into more frantic production. Power
+is polarized, frustration is generalized, and the alternative of
+greater happiness at lower affluence is pushed into the blind spot of
+social vision.
 
 This blindness is a result of the
 broken balance of learning. People who are hooked on teaching are conditioned to
@@ -2850,13 +2626,7 @@ this fantasy.
 The rich will get richer and many more
 of the poor will be-come destitute during the next ten years. But anguish about
 the hungry should not prevent us from understanding the structural problem of
-power distribution that constitutes the fourth dimen
-
-****
-
-**69 THE MULTIPLE BALANCE **
-
-sion of destructive overgrowth.
+power distribution that constitutes the fourth dimension of destructive overgrowth.
 Unchecked industrialization modernizes poverty. Poverty levels rise and the gap
 between rich and poor widens. These two aspects must be seen together or the
 nature of destructive polarization will be missed.
@@ -2894,14 +2664,7 @@ few is in the nature of industrial dominance.
 
 With the introduction of agriculture
 and animal husbandry, patriarchal government and some centralization of power
-became fea-
-
-****
-
-**70 TOOLS FOR
-CONVIVIALITY**
-
-sible. At this stage political means
+became feasible. At this stage political means
 could be used to get the power of many slaves under one man's control. One man
 could transform a multitude into a tool for the realization of his design.
 Religion, ideology, and the whip were the principal means of control. But the
@@ -2937,11 +2700,7 @@ small �lite. Kings could not claim divine right with as little challenge as
 executives claim services for the sake of greater production. The Russians
 justify supersonic transport by saying it will economize the time of their
 scientists. High-speed transportation, broad band-width communication, special
-health maintenance, and
-
-**71** **THE MULTIPLE BALANCE **
-
-unlimited bureaucratic assistance are
+health maintenance, and unlimited bureaucratic assistance are
 all explained as requirements to get the most out of the most highly capitalized
 people.
 
@@ -2976,18 +2735,12 @@ needs. If properly schooled, the black porter will blame himself for not being a
 black lawyer. At the same time, schooling generates a new intensity of
 frustration which ultimately can act as social dynamite.
 
-It does not matter for what specific
-purpose minorities now organize if they seek an equal share in consumption, an
-equal place on the pyramid of production, or equal nominal power in the
-government of ungovernable tools. As long as a minority acts to increase its
-share within a growth-oriented society, the
-
-**72 TOOLS FOR
-CONVIVIALITY**
-
-> final result will be a keener sense
-> of inferiority for most of its members.
->
+It does not matter for what specific purpose minorities now organize
+if they seek an equal share in consumption, an equal place on the
+pyramid of production, or equal nominal power in the government of
+ungovernable tools. As long as a minority acts to increase its share
+within a growth-oriented society, the final result will be a keener
+sense of inferiority for most of its members.
 
 Movements that seek control over
 existing institutions give them a new legitimacy, and also render their
@@ -3003,38 +2756,35 @@ of so-called underemployment somewhere else in society. A majority loses further
 productive ability, and a minority is forced to seek new reasons and weapons to
 protect its privilege.
 
-New classes of underconsumers and of underemployed are one of the inevitable
-by-products of industrial progress. Organization makes them aware of their
-common plight. At present articulate minorities-often claiming the leadership of
-majorities--seek equal treatment. If one day they were to seek equal work rather
-than equal pay-equal inputs rather than equal outputs-they could be the pivot of
-social reconstruction. Industrial society could not possibly resist a strong
-women's movement, for example, which would lead to the demand that all people,
-without distinction, do equal work. Women are integrated into all classes and
-races. Most of their daily activities are performed in nonindustrial ways.
-Industrial societies remain viable precisely because women are there to perform
-those daily tasks which resist industrialization. It is easier to imagine that
-the North American continent would cease to exploit the underindustrialization
-of South America than that it would cease to use its women for
-industry-resistant chores. In a society ruled by the standards of industrial
-efficiency, housework is rendered inhuman and devalued. It would be rendered
-even less tolerable if it were given _pro-forma _industrial status. The further expansion of
-industry would be brought to a halt if women forced upon us the recognition that
-society is no
+New classes of underconsumers and of underemployed are one of the
+inevitable by-products of industrial progress. Organization makes them
+aware of their common plight. At present articulate minorities-often
+claiming the leadership of majorities--seek equal treatment. If one
+day they were to seek equal work rather than equal pay-equal inputs
+rather than equal outputs-they could be the pivot of social
+reconstruction. Industrial society could not possibly resist a strong
+women's movement, for example, which would lead to the demand that all
+people, without distinction, do equal work. Women are integrated into
+all classes and races. Most of their daily activities are performed in
+nonindustrial ways.  Industrial societies remain viable precisely
+because women are there to perform those daily tasks which resist
+industrialization. It is easier to imagine that the North American
+continent would cease to exploit the underindustrialization of South
+America than that it would cease to use its women for
+industry-resistant chores. In a society ruled by the standards of
+industrial efficiency, housework is rendered inhuman and devalued. It
+would be rendered even less tolerable if it were given _pro-forma
+_industrial status. The further expansion of industry would be brought
+to a halt if women forced upon us the recognition that society is no
+longer viable if a single mode of production prevails. The effective
+recognition that not two but several equally valuable, dignified, and
+important modes of production must coexist within any viable society
+would bring industrial expansion under control. Growth would stop if
+women obtained equally creative work for all, instead of demanding
+equal rights over the gigantic and expanding tools now appropriated by
+men.
 
-****
-
-**73 THE MULTIPLE BALANCE **
-
-longer viable if a single mode of
-production prevails. The effective recognition that not two but several equally
-valuable, dignified, and important modes of production must coexist within any
-viable society would bring industrial expansion under control. Growth would stop
-if women obtained equally creative work for all, instead of demanding equal
-rights over the gigantic and expanding tools now appropriated by men.
-
-> 5\. _Obsolescence_
->
+5\. _Obsolescence_
 
 Convivial reconstruction demands the
 disruption of the present monopoly of industry, but not the abolition of all
@@ -3063,30 +2813,25 @@ Product elaboration and obsolescence are two distinct dimensions of
 overefficiency, both of which underpin a society of hierarchically layered
 privilege.
 
-It does not really matter if forced
-obsolescence becomes destruc-
-
-****
-
-**74 TOOLS FOR
-CONVIVIALITY**
-
-tive of old models or of old functions,
-if Ford discontinues the distribution of spare parts for its 1955****model, or if the police rule old cars
-off the road because they lack features that safety lobbyists have made
-standard. Renewal is intrinsic to the industrial mode of production coupled to
-the ideology of progress. Products cannot be improved unless huge machines are _retooled--and _in the
-technical sense engineers have given this word. To make this pay, huge markets
-must be created for the new model. The most effective way to open a market is to
-identify the use of what is new as an important privilege. If this
-identification succeeds, the old model is devalued and the self-interest of the
-consumer is wedded to the ideology of never-ending and progressive consumption.
-Individuals are socially graded according to the number of years their bill of
-goods is out of date. Some people can afford to keep up with the Joneses who buy
-the latest model, while others still use cars, stoves, and radios that are five
-to ten years old-and probably spend their vacations in places that are just as
-many years out of style. They know where they fit on the social
-ladder.
+It does not really matter if forced obsolescence becomes destructive
+of old models or of old functions, if Ford discontinues the
+distribution of spare parts for its 1955****model, or if the police
+rule old cars off the road because they lack features that safety
+lobbyists have made standard. Renewal is intrinsic to the industrial
+mode of production coupled to the ideology of progress. Products
+cannot be improved unless huge machines are _retooled--and _in the
+technical sense engineers have given this word. To make this pay, huge
+markets must be created for the new model. The most effective way to
+open a market is to identify the use of what is new as an important
+privilege. If this identification succeeds, the old model is devalued
+and the self-interest of the consumer is wedded to the ideology of
+never-ending and progressive consumption.  Individuals are socially
+graded according to the number of years their bill of goods is out of
+date. Some people can afford to keep up with the Joneses who buy the
+latest model, while others still use cars, stoves, and radios that are
+five to ten years old-and probably spend their vacations in places
+that are just as many years out of style. They know where they fit on
+the social ladder.
 
 The social grading of individuals by
 the age of the things they use is not just a capitalist practice. Wherever the
@@ -3098,25 +2843,21 @@ recognize each other by the recent date at which the products they use came onto
 the market, and it makes little difference whether they use them at home or at
 work.
 
-Industrial innovations are costly, and managers must justify their high cost
-by producing measurable proof of their superiority. Under the rule of industrial
-socialism, pseudo science will have to provide the alibi, while in market
-economies, appeal can be made to a survey of consumer opinion. In any case,
-periodic innovations in goods or tools foster the belief that anything new will
-be proven better. This belief has become an integral part of the modern world
-view. It is forgotten that whenever a society lives by this delusion, each
-marketed unit generates more wants
-
-****
-
-**75 THE MULTIPLE BALANCE **
-
-than it satisfies. If new things are made because they are better, then the
-things most people use are not quite good. New models constantly renovate
-poverty. The consumer feels the lag between what he has and what he ought to
-get. He believes that products can be made measurably more valuable and allows
-himself to be constantly re-educated for their consumption. The "better"
-replaces the "good" as the fundamental normative concept.
+Industrial innovations are costly, and managers must justify their
+high cost by producing measurable proof of their superiority. Under
+the rule of industrial socialism, pseudo science will have to provide
+the alibi, while in market economies, appeal can be made to a survey
+of consumer opinion. In any case, periodic innovations in goods or
+tools foster the belief that anything new will be proven better. This
+belief has become an integral part of the modern world view. It is
+forgotten that whenever a society lives by this delusion, each
+marketed unit generates more wants than it satisfies. If new things
+are made because they are better, then the things most people use are
+not quite good. New models constantly renovate poverty. The consumer
+feels the lag between what he has and what he ought to get. He
+believes that products can be made measurably more valuable and allows
+himself to be constantly re-educated for their consumption. The
+"better" replaces the "good" as the fundamental normative concept.
 
 In a society caught up in the race for the better, limits on change are
 experienced as a threat. The commitment to the better at any cost makes the good
@@ -3147,11 +2888,7 @@ people who have been carefully programmed to look at the world through the
 prisms of profit and power; most of its goals are set by the need for more power
 and efficiency. Leisurely scientific research does not exclude a bevatron or
 some ultracentrifuges; removal of access restrictions now created by schools
-would
-
-**76 TOOLS FOR CONVIVIALITY**
-
-again admit the curious, rather than the orthodox, to the alchemist's vault;
+would again admit the curious, rather than the orthodox, to the alchemist's vault;
 and study for its own sake would produce more surprises than team research on
 how to eliminate production snags.
 
@@ -3170,8 +2907,7 @@ of man for the milieu becomes the major industry when this milieu changes beyond
 a certain rate; then man's need for language and law, for memories and myths,
 imposes limits to the change of tools.
 
-> _6\. Frustration_
->
+_6\. Frustration_
 
 I have identified five realms in each
 of which the efficiency of tools can upset the balance of life. Faulty
@@ -3190,24 +2926,19 @@ In the assessment of society it is not
 sufficient to select just one of these realms. Each one of these balances must
 be preserved.
 
-Even clean and equally distributed
-electricity could lead to in-
-
-****
-
-**77 THE MULTIPLE BALANCE **
-
-tolerable radical monopoly of power
-tools over man's personal energy. Not only compulsory schools but pervasive
-teaching media can be used to upset the balance of learning or to polarize
-society into an oppressive meritocracy. Any form of engineering can lead to
-unendurable obsolescence. It is true that man's physical niche is threatened;
-but just as he evolved within one particular physiological environment, so he
-also evolved within a social, political and psychological environment which can
-also be irreversibly destroyed. Mankind may wither and disappear because he is
-deprived of basic structures of language, law, and myth, just as much as he can
-be smothered by smog. Future shock can destroy what is human just as much as
-radical monopoly or social polarization.
+Even clean and equally distributed electricity could lead to
+intolerable radical monopoly of power tools over man's personal
+energy. Not only compulsory schools but pervasive teaching media can
+be used to upset the balance of learning or to polarize society into
+an oppressive meritocracy. Any form of engineering can lead to
+unendurable obsolescence. It is true that man's physical niche is
+threatened; but just as he evolved within one particular physiological
+environment, so he also evolved within a social, political and
+psychological environment which can also be irreversibly
+destroyed. Mankind may wither and disappear because he is deprived of
+basic structures of language, law, and myth, just as much as he can be
+smothered by smog. Future shock can destroy what is human just as much
+as radical monopoly or social polarization.
 
 I have argued that in each of five
 realms conceptual criteria can be used to recognize escalating imbalance. These
@@ -3235,14 +2966,7 @@ all.
 
 Counterfoil research is not a new
 branch of science, nor is it some interdisciplinary project. It is the
-dimensional analysis of
-
-****
-
-**78 TOOLS FOR
-CONVIVIALITY**
-
-the relationship of man to his tools.
+dimensional analysis of the relationship of man to his tools.
 It seems obvious that each person lives in several concentric social
 environments. To each social environment there corresponds a set of natural
 scales. This is true for the primary group, for the production unit, for the
@@ -3279,13 +3003,7 @@ public transportation moving at high velocity.
 There is a form of malfunction in which
 growth does not yet tend toward the destruction of life, yet renders a tool
 antagonistic to its specific aims. Tools, in other words, have an optimal, a
-tolerable, and a negative range. Tolerable overefficiency also dis-
-
-****
-
-**79 THE MULTIPLE BALANCE **
-
-turbs a balance, but a balance of a
+tolerable, and a negative range. Tolerable overefficiency also disturbs a balance, but a balance of a
 subtler and more subjective kind than those discussed before. The balance here
 threatened is that between personal cost and return. It can be expressed more
 generally as the perception of the balance between means and ends. When ends
@@ -3323,16 +3041,7 @@ the travel industry increases.
 
 High output leads to time lack. Time
 becomes scarce, partly because it takes time to consume goods and to undergo
-therapies,
-
-****
-
-**80 TOOLS ****FOR
-CONVIVIALITY**
-
-****
-
-and partly because dependence on production makes abstention from it more
+therapies, and partly because dependence on production makes abstention from it more
 costly. The richer we get in a consumer society, the more acutely we become
 aware of how many grades of value--of both leisure and labor--we have climbed.
 The higher we are on the pyramid, the less likely we are to give up time to
@@ -3366,14 +3075,7 @@ routes.
 As speed increases, the adaptation of
 life patterns to vehicles becomes more tyrannical. It becomes necessary to make
 constant corrections and amendments to the allocation of shorter periods. It
-becomes necessary to make appointments and commitments
-
-****
-
-**81********THE MULTIPLE
-BALANCE **
-
-months or even years ahead. Since some of these commitments, which have been
+becomes necessary to make appointments and commitments months or even years ahead. Since some of these commitments, which have been
 made at great cost, cannot be kept, there is a sense of constant failure which
 produces a sense of constant tension. Man has only a limited ability to submit
 to programming. When speed increases beyond a certain point, the transportation
@@ -3406,13 +3108,7 @@ they want to transport a heavy load or move over a great distance, or because
 they just want to relax. Simply on the basis of equal distribution on a
 world-wide scale, speeds above those attained by bicycles could be ruled out. It
 is of course mere fantasy to assume an egalitarian consensus sufficiently strong
-to accept such a proposal. At closer inspection though, many com-
-
-**82** **TOOLS FOR CONVIVIALITY**
-
-****
-
-munities will find that the very same
+to accept such a proposal. At closer inspection though, many communities will find that the very same
 speed limit necessary for equal distribution of mobility is also very close to
 the optimum velocity giving maximum value to community life. At 20 mph constant
 speed Phileas Fogg could have made his trip around the world in half of eighty
@@ -3444,14 +3140,7 @@ judgments. Addicts of any kind are willing to pay increasing amounts for
 declining satisfactions. They have become tolerant to escalating marginal
 disutility. They are blind to deeper frustration because they are absorbed in
 playing for always mounting stakes. Minds accustomed to thinking that
-transportation ought to pro-
-
-****
-
-**83** **THE MULTIPLE
-BALANCE **
-
-vide speedy motion rather than
+transportation ought to provide speedy motion rather than
 reduction of the time and effort spent moving are boggled by this contrary
 hypothesis. Man is inherently mobile, and speeds higher than those he can
 achieve by the use of his limbs must be proven to be of great social value to
@@ -3475,11 +3164,7 @@ transition and above all for those most disabled by consumption. If their plight
 could be vividly remembered, it might help the next generation avoid what they
 know would enslave them.
 
-**Chapter IV**
-
-**Recovery**
-
-****
+### Chapter IV — Recovery
 
 I have discussed five dimensions on which the balance of life depends. In
 each I have indicated tendencies that must be kept in equilibrium to maintain
@@ -3505,11 +3190,6 @@ estranged from his activity. Addiction to progress can enslave all men to a race
 in which none ever reaches the goal.
 
 There are two ranges in the growth of tools: the range within
-
-****
-
-**85 RECOVERY **
-
 which machines are used to extend human capability and the range in which
 they are used to contract, eliminate, or replace human functions. In the first,
 man as an individual can exercise authority on his own behalf and therefore
@@ -3526,8 +3206,7 @@ effective. This urgent task is faced, however, with three formidable obstacles:
 the idolatry of science, the corruption of ordinary language, and loss of
 respect for the formal process by which social decisions are made.
 
-> 1\. _The Demythologization of Science_
->
+1\. _The Demythologization of Science_
 
 Above all, political discussion is stunned by a delusion about science. This
 term has come to mean an institutional enterprise rather than a personal
@@ -3542,9 +3221,6 @@ They foster a declining concern with healthful environments, healthy life
 styles, and competence in the personal care of one's neighbor. Deceptions about
 health are circumstantial. The institutionalization of knowledge leads to a more
 general and degrading delusion. It makes people dependent on having their
-
-**86 TOOLS FOR CONVIVIALITY**
-
 knowledge produced for them. It leads to a paralysis of the moral and
 political imagination.
 
@@ -3582,9 +3258,6 @@ frenzied consumption of the offerings of some menu: a curriculum, a therapy, or
 a court case. The promise that science will provide affluence for all and for
 each according to his objectively verified merits deprives personal conflict of
 its creative legitimacy. People who have
-
-**87** **RECOVERY **
-
 unlearned how to decide about their own rights on their own evidence become
 pawns in a world game operated by mega-machines. No longer can each person make
 his or her own contribution to the constant renewal of society. Recourse to
@@ -3618,8 +3291,6 @@ torture, but this did not tell them anything about what someone can tolerate.
 These doctors were condemned under a statute signed in Nuremberg two days after
 Hiroshima and the day before the bomb was dropped on Nagasaki.
 
-**88** **TOOLS FOR CONVIVIALITY**
-
 What a population will endure remains beyond experiment. We can tell what
 happens to particular groups of people under extreme circumstances--in prison,
 on an expedition, or in an experiment. Such precedents cannot serve as measures
@@ -3632,8 +3303,7 @@ clarify the dimensions of man's realm in the universe. Only a political
 community can dialectically choose the dimensions of the roof under which its
 members will live.
 
-> 2\.****_The Rediscovery of Language_
->
+2\.****_The Rediscovery of Language_
 
 Between 1830****and 1850 a dozen inventors formulated the law of the
 conservation of energy. Most of them were engineers, and independently from each
@@ -3655,11 +3325,6 @@ competition the winner is easily recognized as the more capital-intensive
 factory, the better-organized business, the more exploitative and
 better-protected branch of industry, the corporation that sheds diseconomies the
 most unobtrusively or produces for war. On a broad scale this race
-
-****
-
-**89** **RECOVERY **
-
 takes the form of a competition among multinational corporations and
 industrializing nation-states. But this deadly game among giants diverts
 attention from the ritual service which the game itself renders to the
@@ -3691,9 +3356,6 @@ This shift from verb to noun reflects a transformation in the idea of
 ownership. "Possessing," "holding," and "seizing" no longer describe the
 relationships people can have to corporations, such as systems of schools or
 highways. Possessive statements made
-
-**90 TOOLS FOR CONVIVIALITY**
-
 about tools come to mean the ability to command their outputs, interest from
 capital, or merchandise, or some kind of prestige connected with their
 operation. Fully industrialized man calls his own principally what has been made
@@ -3726,17 +3388,15 @@ fewer people than it degrades. An example of the second would be the transition
 from private to public transport: at least for the time being, more commuters
 could get faster wherever they want to go.
 
-Conflict does not have to be a competition for scarce com-
-
-**91 RECOVERY **
-
-modities. It could also manifest disagreement about which conditions would
-best remove restraints on autonomous action. Conflict can lead to the creation
-of new freedom; but this possibility has been obscured by nominalist language.
-It can create for both parties the right to do, and to do things which by
-definition are neither commodities nor scarce. Conflict which leads to the right
-to walk, to participate in shaping society, to speak and communicate equally, to
-live in clean air or to use convivial tools deprives both adversaries of some
+Conflict does not have to be a competition for scarce commodities. It
+could also manifest disagreement about which conditions would best
+remove restraints on autonomous action. Conflict can lead to the
+creation of new freedom; but this possibility has been obscured by
+nominalist language.  It can create for both parties the right to do,
+and to do things which by definition are neither commodities nor
+scarce. Conflict which leads to the right to walk, to participate in
+shaping society, to speak and communicate equally, to live in clean
+air or to use convivial tools deprives both adversaries of some
 affluence for the sake of an incommensurable gain new liberty.
 
 In some societies the corruption of language has crippled the political
@@ -3763,9 +3423,7 @@ each person's right to share in the shaping of the community becomes, so to
 speak, a second-order tool to clarify the relationships of a people to
 engineered instrumentalities.
 
-**92 TOOLS FOR CONVIVIALITY**
-
-_3\. The Recovery of Legal Procedure_
+3\. The Recovery of Legal Procedure_
 
 Support of an ever-expanding productive society has become the overwhelmingly
 dominant purpose of the existing structure of politics and law. The procedure by
@@ -3800,9 +3458,6 @@ dialectics, so the simultaneous acceptance of contradictory norms proves the
 existence of normative procedures.
 
 Public confidence in the existence of shared procedures has
-
-**93 RECOVERY **
-
 been shaken because these procedures are constantly misused. They have become
 tools to support unlimited production through converging arguments that
 alternately take a moral, a political, or a legal character. Christian churches
@@ -3820,29 +3475,26 @@ precariously maintained. Managers will always re-emerge to increase
 institutional productivity and capture public support for the better service
 they promise.
 
-Three objections are usually made whenever law is proposed as a tool for the
-inversion of society. One of them is rather superficial: not everybody can be a
-lawyer, and so not everybody can operate the law on his own. This, of course, is
-true only to some degree. Parajuridical systems could be set up in particular
-communities and incorporated into the over-all structure. Much wider scope could
-be given to alternative mechanisms to allow for greater participation by the
-nonprofessional, such as mediation, conciliation, and arbitration. But insofar
-as this objection is valid, it is also irrelevant to my point. The law, as it
-deals with the regulation of large-scale production agencies, can surely be
-decentralized, demystified and debureaucratized. But even then some social
-concerns are, and could for a long time remain, complex and of vast range,
-demanding corresponding legal tools. Precisely if it is to be used for the
-negotiating of world-wide proscriptions among large communities, each with its
-own centuries-old traditions, the law as the process enabling us to regulate
-these concerns is and will remain a tool requiring some experts to operate it.
-But this does not mean that such experts have to be gradu-
-
-****
-
-**94 TOOLS FOR CONVIVIALITY**
-
-ates of a law school, or that they must be members of a closed
-profession.
+Three objections are usually made whenever law is proposed as a tool
+for the inversion of society. One of them is rather superficial: not
+everybody can be a lawyer, and so not everybody can operate the law on
+his own. This, of course, is true only to some degree. Parajuridical
+systems could be set up in particular communities and incorporated
+into the over-all structure. Much wider scope could be given to
+alternative mechanisms to allow for greater participation by the
+nonprofessional, such as mediation, conciliation, and arbitration. But
+insofar as this objection is valid, it is also irrelevant to my
+point. The law, as it deals with the regulation of large-scale
+production agencies, can surely be decentralized, demystified and
+debureaucratized. But even then some social concerns are, and could
+for a long time remain, complex and of vast range, demanding
+corresponding legal tools. Precisely if it is to be used for the
+negotiating of world-wide proscriptions among large communities, each
+with its own centuries-old traditions, the law as the process enabling
+us to regulate these concerns is and will remain a tool requiring some
+experts to operate it.  But this does not mean that such experts have
+to be graduates of a law school, or that they must be members of a
+closed profession.
 
 The second objection is completely relevant and much more profound: persons
 who now operate the law as a social tool are deeply infected with the myths that
@@ -3876,10 +3528,6 @@ an epoch in which people raise consciousness, movements pretend to provide
 make" revolutions. The law can again serve to highlight the general difference
 between substance and what might be called not "due process" but rather "due
 procedure."
-
-****
-
-**95 RECOVERY **
 
 Two major complementary features of the common law make its formal structure
 particularly applicable to the needs which arise in a profound crisis. One is
@@ -3915,17 +3563,15 @@ laws setting upper limits to productivity, privilege, professional monopoly, or
 efficiency. In principle, the existing process of legislatures and courts can,
 with a reversal of its focus, make and apply such law.
 
-The adversary nature of the common law is equally important. The common law
-is not formally concerned with what is ethically or technically good. It is a
-tool for the understanding of mutual-
-
-**96 TOOLS FOR CONVIVIALITY**
-
-ities that surface as actual conflicts. It leaves to those directly concerned
-with a social interest the task of insisting on the protection of their rights
-or the pursuit of their claims to what they consider to be good. This works in
-both legislation and jurisprudence; the decision is an act of balancing
-conflicting interests in a way that is theoretically best for all.
+The adversary nature of the common law is equally important. The
+common law is not formally concerned with what is ethically or
+technically good. It is a tool for the understanding of mutualities
+that surface as actual conflicts. It leaves to those directly
+concerned with a social interest the task of insisting on the
+protection of their rights or the pursuit of their claims to what they
+consider to be good. This works in both legislation and jurisprudence;
+the decision is an act of balancing conflicting interests in a way
+that is theoretically best for all.
 
 It is obvious that during the last few generations this balance has been
 wholly distorted in favor of a production-oriented society. But the current
@@ -3956,11 +3602,6 @@ An objection is frequently raised when adversary procedures are presented as
 a major tool to oppose industrial growth. Society already heavily relies on such
 proceedings. Their extension to new areas is continually recommended. Legal
 reformers tend to provide new weapons to all classes of disadvantaged:
-
-**97** **RECOVERY **
-
-****
-
 blacks, Indians, women, employees, cripples. As a result proceedings have
 become cumbersome, costly, and only a few of the interested parties can come
 forward. Decisions are often delayed until they have lost their relevance.
@@ -3996,11 +3637,6 @@ corporation is an agency of the state, and even if this interest favors or
 opposes any functioning or proposed program.
 
 It would be absurd to expect that professionals who are experts
-
-**98** **TOOLS FOR CONVIVIALITY**
-
-****
-
 in the corrupt use of language or of law could suddenly think clearly and
 proceed rightly. Educators who are aware of the breakdown of schools usually
 engage in a frantic search for advice that permits them to teach more people
@@ -4035,13 +3671,7 @@ Most of the present laws and present legislators, most of the present courts
 and their decisions, most of the claimants and their demands are deeply
 corrupted by an overarching industrial consensus: that more is better, and that
 corporations serve the public interest better than men. But this entrenched
-consensus
-
-**99** **RECOVERY **
-
-****
-
-does not invalidate my thesis that any revolution which neglects the use of
+consensus does not invalidate my thesis that any revolution which neglects the use of
 formal legal and political procedures will fail. Only an active majority in
 which all individuals and groups insist for their own reasons on their own
 rights, and whose members share the same convivial procedure, can recover the
@@ -4053,11 +3683,7 @@ the law and as subversion of the only order which they recognize. The use of due
 convivial procedure appears corrupt and criminal to the bureaucrat, even one who
 calls himself a judge.
 
-**Chapter V**
-
-**Political Inversion**
-
-****
+### Chapter V — Political Inversion
 
 If within the very near future man cannot set limits to the interference of
 his tools with the environment and practice effective birth control, the next
@@ -4074,21 +3700,17 @@ of Western societies is clearly recognized and reclaimed. Analogous efforts to
 recover entirely different formal structures will become necessary when former
 political or cultural colonies shake off the Western mode of production.
 
-The bureaucratic management of human survival is unacceptable on both ethical
-and political grounds. It would also be as futile as former attempts at mass
-therapy. This does not, of course, mean that a majority might not at first
-submit to it. People could be so frightened by the increasing evidence of
-growing population and dwindling resources that they would voluntarily put their
-destiny into the hands of Big Brothers. Technocratic caretakers could be
-mandated to set limits on growth in every dimension, and to set them just at the
-point beyond which further
-
-****
-
-**101 POLITICAL INVERSION **
-
-production would mean utter destruction. Such a _kakotopia _could
-maintain the industrial age at the highest endurable level of output.
+The bureaucratic management of human survival is unacceptable on both
+ethical and political grounds. It would also be as futile as former
+attempts at mass therapy. This does not, of course, mean that a
+majority might not at first submit to it. People could be so
+frightened by the increasing evidence of growing population and
+dwindling resources that they would voluntarily put their destiny into
+the hands of Big Brothers. Technocratic caretakers could be mandated
+to set limits on growth in every dimension, and to set them just at
+the point beyond which further production would mean utter
+destruction. Such a _kakotopia _could maintain the industrial age at
+the highest endurable level of output.
 
 Man would live in a plastic bubble that would protect his survival and make
 it increasingly worthless. Since man's tolerance would become the most serious
@@ -4117,16 +3739,10 @@ society and learn how to use them to establish and protect convivial life where
 it emerges. Such procedures may sound idealistic at the present moment. This is
 not proof that they cannot become effective as the present crisis deepens.
 
-> 1\. _Myths and Majorities_
->
+1\. _Myths and Majorities_
 
 The ultimate obstacle to the restructuring of society is not the lack of
 information about which limits are needed, nor the lack
-
-****
-
-**102 TOOLS FOR CONVIVIALITY**
-
 of people who would accept them if they became inevitable, but the power of
 political myths.
 
@@ -4157,26 +3773,23 @@ demanding attention and partisan action; the second is the existence of new
 �lites which can provide an interpretative framework for new-and hitherto
 unexpected-alignments of interest.
 
-> 2\. _From Breakdown to Chaos_
->
+2\. _From Breakdown to Chaos_
 
 I can only conjecture on how the breakdown of industrial society will
-ultimately become a critical issue. But I can make rather firm statements about
-the qualifications for providing guidance within the coming crisis. I believe
-that growth will
-
-**103** **POLITICAL INVERSION **
-
-grind to a halt. The total collapse of the industrial monopoly on production
-will be the result of synergy in the failure of the multiple systems that fed
-its expansion. This expansion is maintained by the illusion that careful systems
-engineering can stabilize and harmonize present growth, while in fact it pushes
-all institutions simultaneously toward their second watershed. Almost overnight
-people will lose confidence not only in the major institutions but also in the
-miracle prescriptions of the would-be crisis managers. The ability of present
-institutions to define values such as education, health, welfare,
-transportation, or news will suddenly be extinguished because it will be
-recognized as an illusion.
+ultimately become a critical issue. But I can make rather firm
+statements about the qualifications for providing guidance within the
+coming crisis. I believe that growth will grind to a halt. The total
+collapse of the industrial monopoly on production will be the result
+of synergy in the failure of the multiple systems that fed its
+expansion. This expansion is maintained by the illusion that careful
+systems engineering can stabilize and harmonize present growth, while
+in fact it pushes all institutions simultaneously toward their second
+watershed. Almost overnight people will lose confidence not only in
+the major institutions but also in the miracle prescriptions of the
+would-be crisis managers. The ability of present institutions to
+define values such as education, health, welfare, transportation, or
+news will suddenly be extinguished because it will be recognized as an
+illusion.
 
 This crisis may be triggered by an unforeseen event, as the Great Depression
 was touched off by the Wall Street Crash. Some fortuitous coincidence will
@@ -4189,24 +3802,20 @@ lose their respectability, their legitimacy, and their reputation for serving
 the public good. It happened to the Roman Church in the Reformation, to Royalty
 in the Revolution. The unthinkable became obvious overnight:
 
-that people could and would behead their rulers.
+    that people could and would behead their rulers.
 
-Sudden change is of a different order than feedback or evolution. Observe the
-whirlpools below a waterfall. For many seasons the eddies stay in the same place
-no matter whether the water is high or low. Then, suddenly, one more stone falls
-into the basin, the entire array changes, and the old can never be
-reconstructed. People who invoke the specter of a hopelessly growth-oriented
-majority seem incapable of envisaging political behavior in a crash. Business
-ceases to be as usual when the populace loses confidence in industrial
+Sudden change is of a different order than feedback or
+evolution. Observe the whirlpools below a waterfall. For many seasons
+the eddies stay in the same place no matter whether the water is high
+or low. Then, suddenly, one more stone falls into the basin, the
+entire array changes, and the old can never be reconstructed. People
+who invoke the specter of a hopelessly growth-oriented majority seem
+incapable of envisaging political behavior in a crash. Business ceases
+to be as usual when the populace loses confidence in industrial
 productivity, and not just in paper currency.
 
 It is still possible to face the breakdown of each of our various systems in
 a separate perspective. No remedy seems to work, but
-
-****
-
-**104 TOOLS FOR CONVIVIALITY**
-
 we can still find resources to support every remedy proposed. Governments
 think they can deal with the breakdown of utilities, the disruption of the
 educational system, intolerable transportation, the chaos of the judicial
@@ -4242,9 +3851,6 @@ happens, the noise that accompanies the crash will distract attention from
 seeing it in proper perspective.
 
 We still have a chance to understand the causes of the coming
-
-**105** **POLITICAL INVERSION **
-
 crisis, and to prepare for it. If we are to anticipate its effects, we must
 investigate how sudden change can bring about the emergence into power of
 previously submerged social groups. It is not calamity as such that creates
@@ -4261,8 +3867,7 @@ share of power within the structure. In the weakened labor market during the
 Second World War, industry could not do without black labor. The blacks began to
 assert their power.
 
-> 3\. _Insight into Crisis_
->
+3\. _Insight into Crisis_
 
 Forces tending to limit production are already at work within society.
 Public, counterfoil research can significantly help these individuals become
@@ -4280,11 +3885,7 @@ pivot in a political inversion. A second pivot is needed.
 Further growth must lead to a multiple catastrophe. That people would accept
 multiple limits to growth without catastrophe seems highly improbable. The
 inevitable catastrophic event could be either a crisis in civilization or its
-end: end by annihila-
-
-**106 TOOLS FOR CONVIVIALITY**
-
-tion or end in B. F. Skinner's world-wide concentration camp run by a T. E.
+end: end by annihilation or end in B. F. Skinner's world-wide concentration camp run by a T. E.
 Frazier. The foreseeable catastrophe will be a true crisis--that is, the
 occasion for a choice--only if at the moment it strikes the necessary social
 demands can be effectively expressed. They must be represented by people who can
@@ -4307,29 +3908,27 @@ power because of the purpose to which it has been put in recent history; a tool
 which, like language, possesses a fundamental structure that misuse cannot
 totally corrupt.
 
-I have already argued that such a tool can only be the formal structure of
-politics and law. At the moment of the crash which is industrial rather than
-simply financial, the transformation of catastrophe into crisis depends on the
-confidence an emerging group of clear-thinking and feeling people can inspire in
-their peers. They must then argue that the transition to a convivial society can
-be, and must be, the result of conscious use of disciplined procedure that
-recognizes the legitimacy of conflicting interests, the historical precedent out
-of which the conflict arose, and the necessity of abiding by the decision of
-peers. Convivially used procedure guarantees that an institutional revolution
-will remain a tool whose goals emerge as they are enacted; the conscious use of
-procedure in a continually antibureaucratic sense is the only possible
-protection against the revolution itself becoming
+I have already argued that such a tool can only be the formal
+structure of politics and law. At the moment of the crash which is
+industrial rather than simply financial, the transformation of
+catastrophe into crisis depends on the confidence an emerging group of
+clear-thinking and feeling people can inspire in their peers. They
+must then argue that the transition to a convivial society can be, and
+must be, the result of conscious use of disciplined procedure that
+recognizes the legitimacy of conflicting interests, the historical
+precedent out of which the conflict arose, and the necessity of
+abiding by the decision of peers. Convivially used procedure
+guarantees that an institutional revolution will remain a tool whose
+goals emerge as they are enacted; the conscious use of procedure in a
+continually antibureaucratic sense is the only possible protection
+against the revolution itself becoming an institution. Whether the
+application of this procedure to the inversion of all major
+institutions of society is then called a cultural revolution, or the
+recuperation of the formal structure of law, or participatory
+socialism or a return to the spirit of the _Fueros de Espa�a, _is
+merely a matter of labeling.
 
-**107 POLITICAL INVERSION **
-
-an institution. Whether the application of this procedure to the inversion of
-all major institutions of society is then called a cultural revolution, or the
-recuperation of the formal structure of law, or participatory socialism or a
-return to the spirit of the _Fueros de Espa�a, _is merely a matter of
-labeling.
-
-> 4\. _Sudden Change_
->
+4\. _Sudden Change_
 
 When I speak about emerging interest groups and their preparation, I am not
 speaking of action groups, or of a church, or of new kinds of experts. I am
@@ -4358,9 +3957,6 @@ basic industrial structure of modern society, it would inevitably provide more
 power to the growth-optimizing bureaucrats and become their pawn. One of the
 first results of transition toward a stable-state industrial economy would be
 the development of a labor-intensive, highly disciplined, and growing
-
-**108 TOOLS FOR CONVIVIALITY**
-
 subsector of production that would control people by giving them jobs. Such a
 stabilized production of highly rationalized and standardized goods and services
 would be--if this were possible-even further away from convivial production than
@@ -4395,11 +3991,7 @@ The nation-state has become so powerful that it cannot per-form its stated
 functions. Just as General Vo Nguyen Giap could use the U.S. military machine to
 win his war, so the multinational corporations and professions can now use the
 law and the two-party system to establish their empire. But while democracy
-in
-
-**109 POLITICAL INVERSION **
-
-the United States can survive a victory by Giap, it cannot survive one by ITT
+in the United States can survive a victory by Giap, it cannot survive one by ITT
 and its like. As a total crisis approaches, it becomes more obvious that the
 nation-state has grown into the holding corporation for a multiplicity of
 self-serving tools, and the political party into an instrument to organize
@@ -4431,9 +4023,6 @@ recognized, the framework of due procedure can be used as the most dramatic,
 symbolic, and convivial tool in the political area. The appeal to law remains
 powerful even where society makes access to legal machinery a privilege, or
 where it systematically denies justice, or where it cloaks despotism in the
-
-**110 TOOLS FOR CONVIVIALITY**
-
 mantle of show tribunals. Even when he who upholds the formal structure of
 ordinary language and procedure earns the scorn, ridicule, and persecution of
 his fellow revolutionaries, the appeal of an individual to the formal structure
@@ -4456,7 +4045,6 @@ enough. Defense of conviviality is possible only if undertaken by the people
 with tools they control. Imperialist mercenaries can poison or maim but never
 conquer a people who have chosen to set boundaries to their tools for the sake
 of conviviality.
-
 
 
 [0]: #Acknowledgments
