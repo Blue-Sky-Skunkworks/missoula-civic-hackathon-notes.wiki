@@ -83,7 +83,7 @@ Cuernavaca, Mexico
 
 November, 1970
 
-## 1\. WHY WE MUST DISESTABLISH SCHOOL
+## 1\. WHY WE MUST DISESTABLISH SCHOOL [chapter1]
 
 Many students, especially those who are poor, intuitively know what the
 schools do for them. They school them to confuse process and substance.
