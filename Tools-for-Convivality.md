@@ -657,13 +657,14 @@ that no one person's ability to express him- or herself in work will require as
 a condition the enforced labor or the enforced learning or the enforced
 consumption of another.
 
-In an age of scientific technology, the convivial structure of tools is a
-necessity for survival in full justice which is both distributive and
-participatory. This is so because science has opened new energy sources.
-Competition for inputs must lead to destruction, while their central control in
-the hands of a Leviathan would sacrifice equal control over inputs to the
-semblance of an equal distribution of outputs. Rationally designed convivial
-tools have become the basis for participatory justice.
+In an age of scientific technology, the convivial structure of tools
+is a necessity for survival in full justice which is both distributive
+and participatory. This is so because science has opened new energy
+sources.  Competition for inputs must lead to destruction, while their
+central control in the hands of a Leviathan would sacrifice equal
+control over inputs to the semblance of an equal distribution of
+outputs. Rationally designed convivial tools have become the basis for
+[[participatory justice|Distributory and Participatory Justice]].
 
 But this does not mean that the transition from our present to a
 convivial mode of production can be accomplished without serious
@@ -794,10 +795,11 @@ which the retooling of society can be achieved.
 
 5\. A methodology by which to recognize when corporate tools become
 destructive of society itself requires the recognition of the value of
-distributory and participatory justice. I believe that my succinct statement
-will be sufficient to identify necessary restraints on tools, but it will also
-preclude that in this essay I reach any conclusion about a desirable degree of
-subordination of means to ends.
+[[distributory and participatory justice|Distributory and Participatory Justice]]. I
+believe that my succinct statement will be sufficient to identify
+necessary restraints on tools, but it will also preclude that in this
+essay I reach any conclusion about a desirable degree of subordination
+of means to ends.
 
 6\. The economics applicable to a postindustrial and convivial society
 can neither be ignored nor taken for granted. In a society that
@@ -1033,10 +1035,11 @@ excluded from a convivial society. It would equally be a mistake to
 demand that for the sake of conviviality the distribution of
 industrial goods and services be reduced to the minimum consistent
 with survival in order to protect the maximum equal right to
-self-determined participation. Different balances between distributive
-justice and participatory justice can prevail in societies equally
-striving for post-industrial conviviality, depending on the history,
-political ideals, and physical resources of a community.
+self-determined participation. Different balances between
+[[distributive justice and participatory justice|Distributory and Participatory Justice]]
+can prevail in societies equally striving for post-industrial
+conviviality, depending on the history, political ideals, and physical
+resources of a community.
 
 What is fundamental to a convivial society is not the total absence of
 manipulative institutions and addictive goods and services, but the balance
