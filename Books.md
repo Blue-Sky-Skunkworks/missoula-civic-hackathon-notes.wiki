@@ -9,3 +9,8 @@
 ## Rick Falkving
 
 + [[Swarmwise]]
+
+
+## Harrison Owen
+
++ [[Open Space Technology]]
