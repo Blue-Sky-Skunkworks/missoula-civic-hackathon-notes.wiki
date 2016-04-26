@@ -83,7 +83,7 @@ Cuernavaca, Mexico
 
 November, 1970
 
-## 1\. WHY WE MUST DISESTABLISH SCHOOL [chapter1]
+## 1\. WHY WE MUST DISESTABLISH SCHOOL
 
 Many students, especially those who are poor, intuitively know what the
 schools do for them. They school them to confuse process and substance.
@@ -4052,11 +4052,11 @@ Siempre, America, Commonweal, Epreuves, and Tern PS Modernes.
 
 
 [0]: #introduction
-[1]: #chapter1
-[2]: #chapter2
-[3]: #chapter3
-[4]: #chapter4
-[5]: #chapter5
-[6]: #chapter6
-[7]: #chapter7
-[8]: #author
+[1]: #1-why-we-must-disestablish-school
+[2]: #2-phenomenology-of-school
+[3]: #3-ritualization-of-progress
+[4]: #4-institutional-spectrum
+[5]: #5-irrational-consistencies
+[6]: #6-learning-webs
+[7]: #7-rebirth-of-epimethean-man
+[8]: #about-the-author
