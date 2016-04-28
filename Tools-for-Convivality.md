@@ -20,37 +20,38 @@
 
 [III The Multiple Balance][4]
 
-1\. _Biological Degradation_
+1\. [_Biological Degradation_][7]
 
-2\. _Radical Monopoly_
+2\. [_Radical Monopoly_][8]
 
-3\. _Overprogramming_
+3\. [_Overprogramming_][9]
 
-4\. _Polarization_
+4\. [_Polarization_][10]
 
-5\._Obsolescence_
+5\. [_Obsolescence_][11]
 
-6\. _Frustration_
+6\. [_Frustration_][[12]
 
 [IV Recovery][5]
 
-1\. _The Demythologization of Science_
+1\. [_The Demythologization of Science_][13]
 
-2\. _The Rediscovery of Language_
+2\. [_The Rediscovery of Language_][14]
 
-3\. _The Recovery of Legal Procedure_
+3\. [_The Recovery of Legal Procedure_][15]
 
 [V Political Inversion][6]
 
-1\. _Myths and Majorities_
+1\. [_Myths and Majorities_][16]
 
-2\._From Breakdown to Chaos_
+2\. [_From Breakdown to Chaos_][17]
 
-3\. _Insight into Crisis_
+3\. [_Insight into Crisis_][18]
 
-4\. _Sudden Change_
+4\. [_Sudden Change_][19]
 
-**Acknowledgments**
+
+## Acknowledgments
 
 The multidimensional analysis of ceilings for industrial growth was
 first formulated in a Spanish document co-authored by Valentina
@@ -85,7 +86,8 @@ Borremans and Greer Taylor, Heinz von Foerster, Erich Fromm, Hermann
 Schwember and Abrah�n Diaz Gonzales have exerted the most decisive
 influence on the formulation of my ideas.
 
-**Introduction**
+
+## Introduction
 
 During the next several years I intend to work on an epilogue to the
 industrial age. I want to trace the changes in language, myth, ritual,
@@ -245,7 +247,8 @@ _eutrapelia _(or graceful playfulness) in personal relations.\*
 
 \* Hugo v. Rahner, _Man at Play, _New York, 1972\.
 
-### Chapter I — Two Watersheds
+
+## Chapter I — Two Watersheds
 
 The year 1913 marks a watershed in the history of modern medicine. Around
 that year a patient began to have more than a fifty-fifty chance that a graduate
@@ -532,9 +535,7 @@ information, the building up of a knowledge stock, the attempt to overwhelm
 present problems by the introduction of more science is the ultimate attempt to
 solve a crisis by escalation.
 
-### Chapter II — Convivial Reconstruction
-
-****
+## Chapter II — Convivial Reconstruction
 
 The symptoms of accelerated crisis are widely recognized. Multiple attempts
 have been made to explain them. I believe that this crisis is rooted in a major
@@ -1801,7 +1802,8 @@ For this purpose we must identify the range within which our present
 institutions have become frustrating, and we must recognize another range within
 which our tools become destructive of society as a whole.
 
-### Chapter III — The Multiple Balance
+
+## Chapter III — The Multiple Balance
 
 The human equilibrium is open. It is capable of shifting within
 flexible but finite parameters. People can change, but only within
@@ -1890,7 +1892,7 @@ structure of procedure is recovered and clearly agreed upon. This structure can
 even now be discussed in concrete terms. I will therefore refer to formal
 juristic concepts in illustrating my argument.
 
-1\. _Biological Degradation_
+### 1. _Biological Degradation_
 
 The precarious balance between man and the biosphere has been
 recognized and has suddenly begun to worry many people.  The
@@ -1988,7 +1990,7 @@ re-established unless we recognize again that only persons have ends and that
 only persons can work toward them. Machines only operate ruthlessly to reduce
 people to the role of impotent allies in their destructive progress.
 
-2\. _Radical Monopoly_
+### 2. _Radical Monopoly_
 
 When overefficient tools are applied to
 facilitate man's relations with the physical environment, they can destroy the
@@ -2214,7 +2216,7 @@ correct it. I believe that the blindness is due to the decline in a third
 balance-the balance of learning-and that the impotence people experience is the
 result of yet a fourth upset in what I call the balance of power.
 
-3\. _Overprogramming_
+### 3. _Overprogramming_
 
 The balance of learning is determined by the ratio of two kinds of knowledge
 in a society. The first is a result of the creative action of people on their
@@ -2586,7 +2588,7 @@ use in each sector truly effective. Only among convivially structured tools can
 people learn to use the new levels of power that modern technology can
 incorporate in them.
 
-4\. _Polarization_
+### 4. _Polarization_
 
 The present organization of tools impels societies to grow both in
 population and in levels of affluence. This growth takes place at the
@@ -2787,7 +2789,7 @@ women obtained equally creative work for all, instead of demanding
 equal rights over the gigantic and expanding tools now appropriated by
 men.
 
-5\. _Obsolescence_
+### 5. _Obsolescence_
 
 Convivial reconstruction demands the
 disruption of the present monopoly of industry, but not the abolition of all
@@ -2910,7 +2912,7 @@ of man for the milieu becomes the major industry when this milieu changes beyond
 a certain rate; then man's need for language and law, for memories and myths,
 imposes limits to the change of tools.
 
-_6\. Frustration_
+### 6. _Frustration_
 
 I have identified five realms in each
 of which the efficiency of tools can upset the balance of life. Faulty
@@ -3167,7 +3169,8 @@ transition and above all for those most disabled by consumption. If their plight
 could be vividly remembered, it might help the next generation avoid what they
 know would enslave them.
 
-### Chapter IV — Recovery
+
+## Chapter IV — Recovery
 
 I have discussed five dimensions on which the balance of life depends. In
 each I have indicated tendencies that must be kept in equilibrium to maintain
@@ -3209,7 +3212,7 @@ effective. This urgent task is faced, however, with three formidable obstacles:
 the idolatry of science, the corruption of ordinary language, and loss of
 respect for the formal process by which social decisions are made.
 
-1\. _The Demythologization of Science_
+### 1. _The Demythologization of Science_
 
 Above all, political discussion is stunned by a delusion about science. This
 term has come to mean an institutional enterprise rather than a personal
@@ -3306,7 +3309,8 @@ clarify the dimensions of man's realm in the universe. Only a political
 community can dialectically choose the dimensions of the roof under which its
 members will live.
 
-2\.****_The Rediscovery of Language_
+
+### 2. _The Rediscovery of Language_
 
 Between 1830****and 1850 a dozen inventors formulated the law of the
 conservation of energy. Most of them were engineers, and independently from each
@@ -3426,7 +3430,8 @@ each person's right to share in the shaping of the community becomes, so to
 speak, a second-order tool to clarify the relationships of a people to
 engineered instrumentalities.
 
-3\. The Recovery of Legal Procedure_
+
+### 3. _The Recovery of Legal Procedure_
 
 Support of an ever-expanding productive society has become the overwhelmingly
 dominant purpose of the existing structure of politics and law. The procedure by
@@ -3686,7 +3691,8 @@ the law and as subversion of the only order which they recognize. The use of due
 convivial procedure appears corrupt and criminal to the bureaucrat, even one who
 calls himself a judge.
 
-### Chapter V — Political Inversion
+
+## Chapter V — Political Inversion
 
 If within the very near future man cannot set limits to the interference of
 his tools with the environment and practice effective birth control, the next
@@ -4057,3 +4063,16 @@ of conviviality.
 [4]: #ChapterIII
 [5]: #ChapterIV
 [6]: #ChapterV
+[7]: #bd
+[8]: #rm
+[9]: #op
+[10]: #po
+[11]: #ob
+[12]: #fr
+[13]: #de
+[14]: #re
+[15]: #le
+[16]: #my
+[17]: #br
+[18]: #in
+[19]: #su
