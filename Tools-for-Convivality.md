@@ -4076,8 +4076,8 @@ of conviviality.
 [12]: #1-the-demythologization-of-science
 [13]: #2-the-rediscovery-of-language
 [14]: #3-the-recovery-of-legal-procedure
-[15]: #1-myths-and-majorities
-[16]: #chapter-v--political-inversion
+[15]: #chapter-v--political-inversion
+[16]: #1-myths-and-majorities
 [17]: #2-from-breakdown-to-chaos
 [18]: #3-insight-into-crisis
 [19]: #4-sudden-change
