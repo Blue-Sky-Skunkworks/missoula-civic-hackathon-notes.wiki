@@ -1,8 +1,8 @@
 Tools for Conviviality
 ======================
 
-**Ivan Illich**
----------------
+by **Ivan Illich**
+------------------
 
 
 ## Contents
@@ -11,41 +11,31 @@ Tools for Conviviality
 
 [Introduction][1]
 
-[I Two Watersheds][2]
+I. [Two Watersheds][2]
 
-[II Convivial Reconstruction][3]
+II. [Convivial Reconstruction][3]
 
-[III The Multiple Balance][4]
+III. [The Multiple Balance][4]
 
-1\. [_Biological Degradation_][7]
+1. [_Biological Degradation_][5]
+2. [_Radical Monopoly_][6]
+3. [_Overprogramming_][7]
+4. [_Polarization_][8]
+5. [_Obsolescence_][9]
+6. [_Frustration_][[10]
 
-2\. [_Radical Monopoly_][8]
+IV. [Recovery][11]
 
-3\. [_Overprogramming_][9]
+1. [_The Demythologization of Science_][12]
+2. [_The Rediscovery of Language_][13]
+3. [_The Recovery of Legal Procedure_][14]
 
-4\. [_Polarization_][10]
+[V Political Inversion][15]
 
-5\. [_Obsolescence_][11]
-
-6\. [_Frustration_][[12]
-
-[IV Recovery][5]
-
-1\. [_The Demythologization of Science_][13]
-
-2\. [_The Rediscovery of Language_][14]
-
-3\. [_The Recovery of Legal Procedure_][15]
-
-[V Political Inversion][6]
-
-1\. [_Myths and Majorities_][16]
-
-2\. [_From Breakdown to Chaos_][17]
-
-3\. [_Insight into Crisis_][18]
-
-4\. [_Sudden Change_][19]
+1. [_Myths and Majorities_][16]
+2. [_From Breakdown to Chaos_][17]
+3. [_Insight into Crisis_][18]
+4. [_Sudden Change_][19]
 
 
 ## Acknowledgments
@@ -4071,23 +4061,23 @@ conquer a people who have chosen to set boundaries to their tools for the sake
 of conviviality.
 
 
-[0]: #Acknowledgments
-[1]: #Introduction
-[2]: #ChapterI
-[3]: #ChapterII
-[4]: #ChapterIII
-[5]: #ChapterIV
-[6]: #ChapterV
-[7]: #1-biological-degradation
-[8]: #2-radical-monopoly
-[9]: #3-overprogramming
-[10]: #4-polarization
-[11]: #5-obsolescence
-[12]: #6-frustration
-[13]: #1-the-demythologization-of-science
-[14]: #2-the-rediscovery-of-language
-[15]: #3-the-recovery-of-legal-procedure
-[16]: #1-myths-and-majorities
+[0]: #acknowledgments
+[1]: #introduction
+[2]: #chapter-i--two-watersheds
+[3]: #chapter-ii--convivial-reconstruction
+[4]: #chapter-iii--the-multiple-balance
+[5]: #1-biological-degradation
+[6]: #2-radical-monopoly
+[7]: #3-overprogramming
+[8]: #4-polarization
+[9]: #5-obsolescence
+[10]: #6-frustration
+[11]: #chapter-iv--recovery
+[12]: #1-the-demythologization-of-science
+[13]: #2-the-rediscovery-of-language
+[14]: #3-the-recovery-of-legal-procedure
+[15]: #1-myths-and-majorities
+[16]: #chapter-v--political-inversion
 [17]: #2-from-breakdown-to-chaos
 [18]: #3-insight-into-crisis
 [19]: #4-sudden-change
