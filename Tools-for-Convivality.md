@@ -53,16 +53,16 @@ Lapierre, Michel Panoff, Henri Pequignot, Jean Marie Domenach, and
 Paul Thibaud.  A third version served me and my deceased friend Greer
 Taylor as the basis for our participation in the Canadian Conference
 on the Law in January 1972 in Ottawa. Comments by David Weisstub, Nils
-Christie, Allen M. Linden, J. G.  Castel, H. w. Arthurs, Jos� Antonio
+Christie, Allen M. Linden, J. G.  Castel, H. w. Arthurs, JosŽ Antonio
 Viera-Gallo, J. C. Smith, and Bonaventura de Sousa Santos, and other
 critical papers by jurists, will be published in mid-1973 in
 Toronto. During the summer of 1972, participants in my CIDOC seminar
 contributed very helpful papers. I'm especially grateful for the
-assistance of John Bradley, John Brewer, Jos� Maria and Veronica
+assistance of John Bradley, John Brewer, JosŽ Maria and Veronica
 Bulnes, Martin Cohen, Irene Curbelo de Diaz, Dennis Detzel, Joseph
 Fitzpatrick, Amnon Goldworth, Conrad Johnson, Hartmut von Hentig, John
 MacKnight, Michael Maccoby, Leslie Marcus, Francisco Mir6 Quesada,
-Marie-No�lle Monteil, William Ophuls, Marta H. Reed, Everett Reimer,
+Marie-No‘lle Monteil, William Ophuls, Marta H. Reed, Everett Reimer,
 Francisco Varela, Etienne Verne, Jacques Vidal and German
 Zabala. Dennis Sullivan has patiently and critically assisted me in
 editing the final version. After I had delivered this manuscript to
@@ -70,7 +70,7 @@ the publisher, I received valuable suggestions from J.P. Naik and his
 friends in India. These have seeped into the text to the extent this
 can happen in the correction of proofs. Second only to Valentina
 Borremans and Greer Taylor, Heinz von Foerster, Erich Fromm, Hermann
-Schwember and Abrah�n Diaz Gonzales have exerted the most decisive
+Schwember and Abrah‡n Diaz Gonzales have exerted the most decisive
 influence on the formulation of my ideas.
 
 
@@ -460,16 +460,18 @@ have no quantitative standards by which to add up the negative value
 of illusion, social control, prolonged suffering, loneliness, genetic
 deterioration, and frustration produced by medical treatment.
 
-Other industrial institutions have passed through the same two watersheds.
-This is certainly true for the major social agencies that have been reorganized
-according to scientific criteria during the last 150 years. Education, the
-mails, social work, transportation, and even civil engineering have followed
-this evolution. At first, new knowledge is applied to the solution of a clearly
-stated problem and scientific measuring sticks are applied to account for the
-new efficiency. But at a second point, the progress demonstrated in a previous
-achievement is used as a rationale for the exploitation of society as a whole in
-the service of a value which is determined and constantly revised by an element
-of society, by one of its self-certifying professional �lites.
+Other industrial institutions have passed through the same two
+watersheds.  This is certainly true for the major social agencies that
+have been reorganized according to scientific criteria during the last
+150 years. Education, the mails, social work, transportation, and even
+civil engineering have followed this evolution. At first, new
+knowledge is applied to the solution of a clearly stated problem and
+scientific measuring sticks are applied to account for the new
+efficiency. But at a second point, the progress demonstrated in a
+previous achievement is used as a rationale for the exploitation of
+society as a whole in the service of a value which is determined and
+constantly revised by an element of society, by one of its
+self-certifying professional Žlites.
 
 In the case of transportation it has taken almost a century to pass
 from an era served by motorized vehicles to the era in which society
@@ -616,7 +618,7 @@ the tools of the community and limit this freedom only in favor of another
 member's equal freedom.
 
 At present people tend to relinquish the task of envisaging the future to a
-professional �lite. They transfer power to politicians who promise to build up
+professional Žlite. They transfer power to politicians who promise to build up
 the machinery to deliver this future. They accept a growing range of power
 levels in society when inequality is needed to maintain high outputs. Political
 institutions themselves become draft mechanisms to press people into complicity
@@ -758,16 +760,18 @@ fully awake people. Turning basic institutions upside down and inside out is
 what the adoption of a convivial mode of production would require. Such an
 inversion of society is beyond the managers of present institutions.
 
-Today's managers form a new class of men, selected for their character,
-competence, and interest-which enable them to both expand the productive society
-and promote the further operant conditioning of their clients. They hold and
-manage power no matter who lives in the illusion that he owns the tools. This
-class of power-holders must be eliminated, but this cannot be done by mass
-slaughter or replacement. The new �lite would only claim more legitimacy in the
-manipulation of the inherited structured power. Management can be done away with
-only by eliminating the machinery that makes it necessary and, therefore, the
-demands for output that give it sway. In a convivial society there is little
-need for replacing the chairman of the board.
+Today's managers form a new class of men, selected for their
+character, competence, and interest-which enable them to both expand
+the productive society and promote the further operant conditioning of
+their clients. They hold and manage power no matter who lives in the
+illusion that he owns the tools. This class of power-holders must be
+eliminated, but this cannot be done by mass slaughter or
+replacement. The new Žlite would only claim more legitimacy in the
+manipulation of the inherited structured power. Management can be done
+away with only by eliminating the machinery that makes it necessary
+and, therefore, the demands for output that give it sway. In a
+convivial society there is little need for replacing the chairman of
+the board.
 
 In a society in which power-both political and physical-is bounded and
 spread by political decision there is place not only for a new
@@ -1122,8 +1126,8 @@ would need in a lifetime if his organism was properly maintained. Control over
 larger amounts of physical energy was the result of psychic manipulation or of
 political domination.
 
-Men did not need power tools to build the Mexican pyramids of Teotihuc�n or
-the Philippine rice terraces of Ibagu�. Their muscles provided the force to
+Men did not need power tools to build the Mexican pyramids of Teotihuc‡n or
+the Philippine rice terraces of IbaguŽ. Their muscles provided the force to
 raise St. Peter's and to dig the channels of Angkor Vat. Runners carried the
 messages between Caesar's generals and between village chiefs and Inca planners.
 Hands and feet moved the spindle and the loom, the pottery wheel and the saw.
@@ -1467,18 +1471,20 @@ or use(l by the professional. Lifelong familiarity with the specific dangers of
 a specific remedy is the best preparation for accepting or rejecting it in time
 of crisis.
 
-Take another tool--transportation--as an example. Under President C�rdenas in
-the early thirties, Mexico developed a modern system of transportation. Within a
-few years about 80 percent of the population had gained access to the advantages
-of the automobile. Most important, villages had been connected by dirt roads or
-tracks. Heavy, simple, and tough trucks traveled over them every now and then,
-moving at speeds far below twenty miles per hour. People were crowded together
-on rows of wooden benches nailed to the floor to make place for merchandise
-loaded in the back and on the roof. Over short distances the vehicle could not
-compete with people, who had been used to walking and to carrying their
-merchandise, but long-distance travel had become possible for all. instead of a
-man driving his pig to market, man and pig could go together in a truck. Any
-Mexican could now reach any point in his country in a few days.
+Take another tool--transportation--as an example. Under President
+C‡rdenas in the early thirties, Mexico developed a modern system of
+transportation. Within a few years about 80 percent of the population
+had gained access to the advantages of the automobile. Most important,
+villages had been connected by dirt roads or tracks. Heavy, simple,
+and tough trucks traveled over them every now and then, moving at
+speeds far below twenty miles per hour. People were crowded together
+on rows of wooden benches nailed to the floor to make place for
+merchandise loaded in the back and on the roof. Over short distances
+the vehicle could not compete with people, who had been used to
+walking and to carrying their merchandise, but long-distance travel
+had become possible for all. instead of a man driving his pig to
+market, man and pig could go together in a truck. Any Mexican could
+now reach any point in his country in a few days.
 
 Since 1945 the money spent on roads has increased every year. It has
 been used to build highways between a few major centers. Fragile cars
@@ -1522,7 +1528,7 @@ sickness, so is the pretense of higher speed.
 The railroads reflected the class societies they served simply by
 putting different fares on the same speed. But when a society commits
 itself to higher speeds, the speedometer becomes an indicator of
-social class. Any peasant could accompany L�zaro C�rdenas on
+social class. Any peasant could accompany L‡zaro C‡rdenas on
 horseback. Today only his personal staff can accompany a modern
 governor in his private helicopter. In capitalist countries _how
 _often you _can _cover great distances is determined by what your _can
@@ -1626,7 +1632,7 @@ water, some basic building elements, some convivial tools ranging from power
 drills to mechanized pushcarts, and, probably, to some limited credit. Such an
 inversion of the present policy could give a post-industrial society modern
 homes almost as desirable for its members as those which were standard for the
-old Mayas and are still the rule in Yucat�n.
+old Mayas and are still the rule in Yucat‡n.
 
 Our present tools are engineered to deliver professional
 energies. Such energies come in quanta. Less than a quantum cannot be
@@ -1712,7 +1718,7 @@ capital-intensive and promise greater cost-benefit ratios, so that the
 same kind of technological unemployment is produced everywhere. Basic
 needs are defined as those that international professions can
 meet. Since the local production of these wares is to the advantage of
-highly schooled national �lites, a country's doctors, teachers, and
+highly schooled national Žlites, a country's doctors, teachers, and
 engineers will defend it as an antidote to foreign domination. The
 knowledge capitalism of professional imperialism subjugates people
 more imperceptibly than and as effectively as international finance or
@@ -1728,7 +1734,7 @@ and high per capita consumption of professionally defined quanta only
 veil the enormously high invisible costs. People get better education,
 better health, better transportation, better entertainment, and often
 even better nourishment only if the experts' goals are taken as the
-measurement of what �better� means. The possibility of a convivial
+measurement of what “better” means. The possibility of a convivial
 society depends therefore on a new consensus about time
 destructiveness of imperialism on three levels: the pernicious spread
 of one nation beyond its boundaries; the omnipresent influence of
@@ -2003,7 +2009,7 @@ implies. Generally we mean by "monopoly" the exclusive control by one
 corporation over the means of producing (or selling) a commodity or
 service.  Coca-Cola can create a monopoly over the soft-drink market
 in Nicaragua by being the only maker of soft drinks which advertises
-with modern means. Nestl� might impose its brand of cocoa by
+with modern means. NestlŽ might impose its brand of cocoa by
 controlling the raw material, some car maker by restricting imports of
 other makes, a television channel by licensing.  Monopolies of this
 kind have been recognized for a century as dangerous by-products of
@@ -2404,7 +2410,7 @@ efficient use. The housing industry in Latin-American countries is a
 good example of the educational diseconomies produced by
 architects. All the major cities in such countries are surrounded by
 vast tracts of self-built _favelas, barriadas, _or
-_poblac�ones. _Components for new houses and utilities could be made
+_poblac’ones. _Components for new houses and utilities could be made
 very cheaply and designed for self-assembly. People could build more
 durable, more comfortable, and more sanitary dwellings, as well as
 learn about new materials and systems. But instead of supporting the
@@ -2450,7 +2456,7 @@ education has led schools over their second watershed. Planners make
 programs more varied and complex, but their marginal utility thereby
 declines. Compulsory attendance has been extended to the point that it
 now can be defined by teachers as independent study on the city
-streets, or as a field project supervised by the weavers of Teotitl�n
+streets, or as a field project supervised by the weavers of Teotitl‡n
 del Valle.
 
 Parallel with the growing pretensions
@@ -2622,7 +2628,7 @@ rapid growth of the Indian population. Significant benefits for the poor demand
 a reduction of the resources used by the rich, while significant benefits for
 the rich make murderous demands on the resources of the poor. Yet the rich
 pretend that by exploiting the poor nations they will become rich enough to
-create a hyperindustrial abundance for all. The �lites of poor countries share
+create a hyperindustrial abundance for all. The Žlites of poor countries share
 this fantasy.
 
 The rich will get richer and many more
@@ -2698,7 +2704,7 @@ greater efficiency.
 
 Never before have tools approached
 present power. Never before have they been so integrated at the service of a
-small �lite. Kings could not claim divine right with as little challenge as
+small Žlite. Kings could not claim divine right with as little challenge as
 executives claim services for the sake of greater production. The Russians
 justify supersonic transport by saying it will economize the time of their
 scientists. High-speed transportation, broad band-width communication, special
@@ -3189,14 +3195,15 @@ the difference in power which separates the few from the many. Finally, an
 increase in the rate of innovation is of value only when with it rootedness in
 tradition, fullness of meaning, and security are also strengthened.
 
-A tool can grow out of man�s control, first to become his master and finally
-to become his executioner. Tools can rule men sooner than they expect: the plow
-makes man the lord of a garden but also the refugee from a dust bowl. Nature's
-revenge can produce children less fit for life than their fathers, and born into
-a world less fit for them. _Homo faber _can be turned into a sorcerer's
-apprentice. Specialization can make his every day so complicated that it becomes
-estranged from his activity. Addiction to progress can enslave all men to a race
-in which none ever reaches the goal.
+A tool can grow out of man's control, first to become his master and
+finally to become his executioner. Tools can rule men sooner than they
+expect: the plow makes man the lord of a garden but also the refugee
+from a dust bowl. Nature's revenge can produce children less fit for
+life than their fathers, and born into a world less fit for
+them. _Homo faber _can be turned into a sorcerer's
+apprentice. Specialization can make his every day so complicated that
+it becomes estranged from his activity. Addiction to progress can
+enslave all men to a race in which none ever reaches the goal.
 
 There are two ranges in the growth of tools: the range within
 which machines are used to extend human capability and the range in which
@@ -3784,7 +3791,7 @@ the best of ideologies can do is interpret this interest. The stance each man or
 woman takes when a social problem becomes an overwhelming threat depends on two
 factors: the first is how a smoldering conflict erupts into a political issue
 demanding attention and partisan action; the second is the existence of new
-�lites which can provide an interpretative framework for new-and hitherto
+Žlites which can provide an interpretative framework for new-and hitherto
 unexpected-alignments of interest.
 
 ### 2. _From Breakdown to Chaos_
@@ -3939,7 +3946,7 @@ against the revolution itself becoming an institution. Whether the
 application of this procedure to the inversion of all major
 institutions of society is then called a cultural revolution, or the
 recuperation of the formal structure of law, or participatory
-socialism or a return to the spirit of the _Fueros de Espa�a, _is
+socialism or a return to the spirit of the _Fueros de Espa–a, _is
 merely a matter of labeling.
 
 ### 4. _Sudden Change_
@@ -3963,9 +3970,9 @@ reduction of power within society, the greater the probability that the
 inevitable will be recognized as such.
 
 I am also not speaking about a majority opposed to growth on some abstract
-principles. Such a majority is unfeasible. A well-organized �lite, vocally
+principles. Such a majority is unfeasible. A well-organized Žlite, vocally
 promulgating an antigrowth orthodoxy, is indeed conceivable. It is probably now
-forming. But such a programmatic antigrowth �lite would be highly undesirable.
+forming. But such a programmatic antigrowth Žlite would be highly undesirable.
 By pushing people to accept limits to industrial output without questioning the
 basic industrial structure of modern society, it would inevitably provide more
 power to the growth-optimizing bureaucrats and become their pawn. One of the
