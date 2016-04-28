@@ -1,12 +1,9 @@
-# Tools for Conviviality
+Tools for Conviviality
+======================
 
-> > > Ivan Illich
-> > >
-> > >
-> >
-> >
->
->
+**Ivan Illich**
+---------------
+
 
 ## Contents
 
@@ -59,19 +56,19 @@ Borremans and myself and submitted as a guideline for a meeting of two
 dozen Chilean socialists and other Latin Americans at CIDOC (the
 Center for Intercultural Documentation) in Cuernavaca, Mexico. The
 next version was presented at the Zeno Symposium organized by
-Professor Richard Wollheim in Cyprus. It was published in _Esprit,
-_Paris, March 1972,****with criticisms by Th. Adam, Pierre Caussat,
+Professor Richard Wollheim in Cyprus. It was published in Esprit,
+Paris, March 1972, with criticisms by Th. Adam, Pierre Caussat,
 J. P. Chevenement, Paul Fraisse, Yves Goussault, Pierre Kende, J. W.
 Lapierre, Michel Panoff, Henri Pequignot, Jean Marie Domenach, and
 Paul Thibaud.  A third version served me and my deceased friend Greer
 Taylor as the basis for our participation in the Canadian Conference
-on the Law in January 1972****in Ottawa. Comments by David Weisstub,
-Nils Christie, Allen M. Linden, J. G.  Castel, H. w. Arthurs, Jos�
-Antonio Viera-Gallo, J. C. Smith, and Bonaventura de Sousa Santos, and
-other critical papers by jurists, will be published in mid-1973 in
-Toronto. During the summer of 1972**, **participants in my CIDOC
-seminar contributed very helpful papers. I'm especially grateful for
-the assistance of John Bradley, John Brewer, Jos� Maria and Veronica
+on the Law in January 1972 in Ottawa. Comments by David Weisstub, Nils
+Christie, Allen M. Linden, J. G.  Castel, H. w. Arthurs, Jos� Antonio
+Viera-Gallo, J. C. Smith, and Bonaventura de Sousa Santos, and other
+critical papers by jurists, will be published in mid-1973 in
+Toronto. During the summer of 1972, participants in my CIDOC seminar
+contributed very helpful papers. I'm especially grateful for the
+assistance of John Bradley, John Brewer, Jos� Maria and Veronica
 Bulnes, Martin Cohen, Irene Curbelo de Diaz, Dennis Detzel, Joseph
 Fitzpatrick, Amnon Goldworth, Conrad Johnson, Hartmut von Hentig, John
 MacKnight, Michael Maccoby, Leslie Marcus, Francisco Mir6 Quesada,
@@ -104,15 +101,15 @@ chaos. To prepare for this task I submit this essay for critical
 comment.
 
 In its present form this book is the result of conversations at CIDOC
-in Cuernavaca during the summer of 1972**. **Participants in my
-seminar will recognize their ideas, and often their words. I ask my
+in Cuernavaca during the summer of 1972. Participants in my seminar
+will recognize their ideas, and often their words. I ask my
 collaborators to accept my sincere thanks, especially for their
 written contributions.
 
 This essay has become too long to appear as an article and too
 intricate to be read in several installments. It is a progress
 report. I respectfully thank Ruth Nanda Anshen for issuing this tract
-as a volume, in _World Perspectives, _published by Harper & Row.
+as a volume, in _World Perspectives_, published by Harper & Row.
 
 For several years at CIDOC in Cuernavaca we have conducted critical
 research on the monopoly of the industrial mode of production and have
@@ -122,14 +119,13 @@ educational devices. By 1970 we had found that:
 
 1. Universal education through compulsory schooling is not possible.
 
-
-2. ****Alternative devices for the production and marketing of mass
+2. Alternative devices for the production and marketing of mass
 education are technically more feasible and ethically less tolerable
 than compulsory graded schools. Such new educational arrangements are
 now on the verge of replacing traditional school systems in rich and
 in poor countries.  They are potentially more effective in the
 conditioning of job-holders and consumers in an industrial
-economy. They are therefore more attractive****for the management of
+economy. They are therefore more attractive for the management of
 present societies, more seductive for the people, and insidiously
 destructive of fundamental values.
 
@@ -138,9 +134,9 @@ personal intercourse must set pedagogical limits on industrial
 growth.
 
 I have published the results of this research in a previous volume of
-_World Perspectives, _entitled _Deschooling Society. _I clarified some
+_World Perspectives_, entitled _Deschooling Society_. I clarified some
 of the points left ill defined in that book by writing an article
-published in the _Saturday Review _of April 19, 1971\.
+published in the _Saturday Review_ of April 19, 1971\.
 
 Our analysis of schooling has led us to recognize the mass production of
 education as a paradigm for other industrial enterprises, each producing a
@@ -148,7 +144,7 @@ service commodity, each organized as a public utility, and each defining its
 output as a basic necessity. At first our attention was drawn to the compulsory
 insurance of professional health care, and to systems of public transport, which
 tend to become compulsory once traffic rolls above a certain speed. We found
-that the industrialization of****any service agency leads to destructive
+that the industrialization of any service agency leads to destructive
 side effects analogous to the unwanted secondary results well known from the
 overproduction of goods. we had to face a set of limits to growth in the service
 sector Of any society as inescapable as the limits inherent in the industrial
@@ -166,16 +162,19 @@ originally designed, and then rapidly becomes a threat to society
 itself. These scales must be identified and the parameters of human
 endeavors within which human life remains viable must be explored.
 
-Society can be destroyed when further growth of mass production renders the
-milieu hostile, when it extinguishes the free use of the natural abilities of
-society's members, when it isolates people from each other and locks them into a
-man-made shell, when it undermines the texture of community by promoting extreme
-social polarization and splintering specialization, or when cancerous****acceleration enforces social change at a rate that rules out legal,
-cultural, and political precedents as formal guidelines to present behavior.
-Corporate endeavors which thus threaten society cannot be tolerated. At this
-point it becomes irrelevant whether an enterprise is nominally owned by
-individuals, corporations, or the slate, because no form of management can make
-such fundamental destruction serve a social purpose.
+Society can be destroyed when further growth of mass production
+renders the milieu hostile, when it extinguishes the free use of the
+natural abilities of society's members, when it isolates people from
+each other and locks them into a man-made shell, when it undermines
+the texture of community by promoting extreme social polarization and
+splintering specialization, or when cancerous acceleration enforces
+social change at a rate that rules out legal, cultural, and political
+precedents as formal guidelines to present behavior.  Corporate
+endeavors which thus threaten society cannot be tolerated. At this
+point it becomes irrelevant whether an enterprise is nominally owned
+by individuals, corporations, or the slate, because no form of
+management can make such fundamental destruction serve a social
+purpose.
 
 Our present ideologies are useful to clarify the contradictions which appear
 in a society which relies on the capitalist control of industrial production;
@@ -506,13 +505,13 @@ further technological and bureaucratic escalation. Self-defeating escalation of
 power became the core-ritual practiced in highly industrialized nations. In this
 context the Vietnam war is both revealing and concealing. It makes this ritual
 visible for the entire world in a narrow theatre of war, yet it also distracts
-attention **from **the same ritual being played
+attention from the same ritual being played
 out in many so-called peaceful arenas. The conduct of the war proves that a
 convivial army limited to bicycle speeds is served by the opponent's escalation
 of anonymous power. And yet many Americans argue that the resources squandered
 on the war in the Far East could be used effectively to overwhelm poverty at
 home. Others are anxious to use the $20 billion the war now costs for increasing
-international development assistance from its present low of $2****billion.
+international development assistance from its present low of $2 billion.
 They fail to grasp the underlying institutional structure common to a peaceful
 war on poverty and a bloody war on dissidence. Both escalate what they are meant
 to eliminate.
@@ -699,12 +698,12 @@ which have turned into ends. My subject is tools and not intentions. The choice
 of this subject makes it impossible to undertake several related, relevant, and
 tempting tasks because:
 
-1\.****It would not serve my purpose to describe in detail any fictional
-community of the future. I want to provide guidelines for action, not for
-fantasy. A modern society, bounded for convivial living, could generate a new
-flowering of surprises far beyond anyone's imagination and hope. I am not
-proposing a Utopia, but a procedure that provides each community with the choice
-of its unique social arrangements.
+1\. It would not serve my purpose to describe in detail any fictional
+community of the future. I want to provide guidelines for action, not
+for fantasy. A modern society, bounded for convivial living, could
+generate a new flowering of surprises far beyond anyone's imagination
+and hope. I am not proposing a Utopia, but a procedure that provides
+each community with the choice of its unique social arrangements.
 
 2\. I do not want to contribute to an engineering manual for the
 design of convivial institutions or tools, nor do I want to engage in
@@ -734,7 +733,7 @@ imposed for the sake of growing tools. Much less do most of our contemporaries
 experience the sober joy of life in this voluntary though relative poverty which
 lies within our grasp.
 
-3\.****I will focus on the structure of tools, not on the character
+3\. I will focus on the structure of tools, not on the character
 structure of their users. The use of industrial tools stamps in an identical way
 the landscape of cities each having its own history and culture. Highways,
 hospital wards, classrooms, office buildings, apartments, and stores look
@@ -1069,7 +1068,7 @@ applied.
 At present the reverse guideline prevails, even in societies where the
 producer is told that he is in the saddle. The socialist planner
 competes with the free-market advocate in claiming that a society run
-on his principles is more productive. In 1931****Stalin translated
+on his principles is more productive. In 1931 Stalin translated
 "control over the means of production" to mean the increase of
 productivity by new methods used to control the producer. In the midst
 of the U.S. Depression he launched Russia on an industrial race. Since
@@ -1234,14 +1233,15 @@ to in dustries like brewing, dyeing, pottery-making, brick-making,
 sugar-refining, salt manufacture, and transportation went parallel with the
 construction of vastly improved water wheels and wind mills.
 
-From the High Middle Ages to the late Renaissance, new **social **tools developed that ensured the protection of the worker's self
-image and dignity, although he was now sometimes dwarfed by the size of
-machines. The guild system did indeed give the worker a new claim to the
-monopoly over tools specific to his trade. But the mill had not yet grown out of
-proportion to the miller. His monopoly over grain-processing protected the
-guildsman, pro vided him with extra holidays, and still maximized the services
-that he could render to his town. Guilds were neither unions nor professional
-associations.
+From the High Middle Ages to the late Renaissance, new social tools
+developed that ensured the protection of the worker's self image and
+dignity, although he was now sometimes dwarfed by the size of
+machines. The guild system did indeed give the worker a new claim to
+the monopoly over tools specific to his trade. But the mill had not
+yet grown out of proportion to the miller. His monopoly over
+grain-processing protected the guildsman, pro vided him with extra
+holidays, and still maximized the services that he could render to his
+town. Guilds were neither unions nor professional associations.
 
 Lewis Mumford in his _The Myth of the Machine: The Penta gon
 of Power _points out that one particular enterprise, namely mining,
@@ -1508,15 +1508,16 @@ gave him, without gaining any new freedom. Research done in two typical large
 states of Mexico-one dominated by deserts, the other by mountains and lush
 growth--confirms this conclusion. Less than one percent of the population in
 either state traveled a distance of over fifteen miles in any one hour during
-1970**. **More appropriate pushcarts and bicycles, both motorized when
-needed, would have presented a technologically much more efficient solution for
-99 percent of the population than the vaunted highway development. Such
-pushcarts could have been built and maintained by people trained on the job, and
-operated on roadbeds built to Inca standards, yet covered to diminish drag. The
-usual rationale given for the investment in standard roads and cars is that it
-is a condition for development and that without it a region cannot be integrated
-into the world market. Both claims are true, but can be considered as desirable
-only if monetary integration is the goal of development.
+1970. More appropriate pushcarts and bicycles, both motorized when
+needed, would have presented a technologically much more efficient
+solution for 99 percent of the population than the vaunted highway
+development. Such pushcarts could have been built and maintained by
+people trained on the job, and operated on roadbeds built to Inca
+standards, yet covered to diminish drag. The usual rationale given for
+the investment in standard roads and cars is that it is a condition
+for development and that without it a region cannot be integrated into
+the world market. Both claims are true, but can be considered as
+desirable only if monetary integration is the goal of development.
 
 During the last few years tire promoters of development have come to admit
 that cars, as operated now, are inefficient. This inefficiency is blamed on the
@@ -1538,13 +1539,13 @@ _often you _can _cover great distances is determined by what your _can
 _pay. In socialist countries your velocity depends on the social
 importance the bureaucracy attaches to you. In both cases the
 particular speed at which you travel puts you into your class and
-company.  Speed is one of the means by which an****efficiency-oriented
+company.  Speed is one of the means by which an efficiency-oriented
 society is stratified.
 
-Fostered addiction to speed is also a****means of social control.
-Transportation in its various forms now swallows 23****percent of the
+Fostered addiction to speed is also a means of social control.
+Transportation in its various forms now swallows 23 percent of the
 U.S.  gross expenditures. The United States may be rich enough
-to****allocate one-fourth of its energy resources and human time to
+to allocate one-fourth of its energy resources and human time to
 time enterprise of getting somewhere. Under Khufu, Egyptians might
 have spent that much during a few years to build the Great Pyramid and
 to get their ruler to the underworld.  Unfortunately, however,
@@ -1615,15 +1616,17 @@ doctors to provide better health and of engineers to provide higher
 speeds. The setting of abstract impossible goals turns the means by
 which these are t9 be achieved into ends.
 
-What happened in Mexico happened all over Latin America during the decade of
-the Alliance for Progress, including Cuba under Castro. It also happened in
-Massachusetts. In 1945, 32 percent of all one-family housing units in
-Massachusetts were still self-built: either built by their owners from
-foundation to roof or constructed under the full responsibility of the owner. By
-1970****the proportion had gone down to 11 percent. Meanwhile, _housing _had been discovered as a major _problem. _The technological capability
-to produce tools and materials that favor self-building had increased in the
-intervening decades, but social arrangements--like unions, codes, mortgage
-rules, and markets-had turned against this choice.
+What happened in Mexico happened all over Latin America during the
+decade of the Alliance for Progress, including Cuba under Castro. It
+also happened in Massachusetts. In 1945, 32 percent of all one-family
+housing units in Massachusetts were still self-built: either built by
+their owners from foundation to roof or constructed under the full
+responsibility of the owner. By 1970 the proportion had gone down to
+11 percent. Meanwhile, _housing_ had been discovered as a major
+_problem_. The technological capability to produce tools and materials
+that favor self-building had increased in the intervening decades, but
+social arrangements--like unions, codes, mortgage rules, and
+markets-had turned against this choice.
 
 Most people do not feel at home unless a significant proportion of the value
 of their houses is the result of the input of their own labor. Convivial
@@ -1725,28 +1728,32 @@ knowledge capitalism of professional imperialism subjugates people
 more imperceptibly than and as effectively as international finance or
 weaponry.
 
-The principal source of injustice in our epoch is political approval for the
-existence of tools that by their very nature restrict to a very few the liberty
-to use them in an autonomous way. The pompous rituals by which each man is given
-a vote to choose between factions only cover up the fact that the imperialism of
-industrial tools is both arbitrary and growing. Statistics which prove increased
-outputs and high per capita consumption of professionally defined quanta only
-veil the enormously high invisible costs. People get better education, better
-health, better transportation, better entertainment, and often even better
-nourishment only if the experts' goals are taken as the measurement of what
-�better� means. The possibility of a convivial society depends therefore on****a new consensus about time destructiveness of imperialism on three levels:
-the pernicious spread of one nation beyond its boundaries; the omnipresent
-influence of multinational corporations; and the mushrooming of professional
-monopolies over production. Politics for convivial reconstruction of society
-must especially face imperialism on this third level, where it takes the form of
-professionalism. The public owner-ship of resources and of the means of
-production, arid public control over the market and over net transfers of power,
-must be complemented by a public determination of the tolerable basic structure
-of modern tools. This means that politics in a postindustrial society must be
-mainly concerned with the development of design criteria for tools rather than
-as now with the choice of production goals. These politics would mean a
-structural inversion of the institutions now providing and defining new manmade
-essentials.
+The principal source of injustice in our epoch is political approval
+for the existence of tools that by their very nature restrict to a
+very few the liberty to use them in an autonomous way. The pompous
+rituals by which each man is given a vote to choose between factions
+only cover up the fact that the imperialism of industrial tools is
+both arbitrary and growing. Statistics which prove increased outputs
+and high per capita consumption of professionally defined quanta only
+veil the enormously high invisible costs. People get better education,
+better health, better transportation, better entertainment, and often
+even better nourishment only if the experts' goals are taken as the
+measurement of what �better� means. The possibility of a convivial
+society depends therefore on a new consensus about time
+destructiveness of imperialism on three levels: the pernicious spread
+of one nation beyond its boundaries; the omnipresent influence of
+multinational corporations; and the mushrooming of professional
+monopolies over production. Politics for convivial reconstruction of
+society must especially face imperialism on this third level, where it
+takes the form of professionalism. The public owner-ship of resources
+and of the means of production, arid public control over the market
+and over net transfers of power, must be complemented by a public
+determination of the tolerable basic structure of modern tools. This
+means that politics in a postindustrial society must be mainly
+concerned with the development of design criteria for tools rather
+than as now with the choice of production goals. These politics would
+mean a structural inversion of the institutions now providing and
+defining new manmade essentials.
 
 To invert politics, it will not be enough to show that a convivial
 life style is possible, or even to demonstrate that it is more
@@ -2676,13 +2683,13 @@ Religion, ideology, and the whip were the principal means of control. But the
 amount of power controlled was small. The centralization of power which now
 seems normal could not have been imagined even a century ago.
 
-In modern society, energy conversion
-enormously exceeds the body power of all men. Manpower stands to mechanical
-power in a ratio of 1:15****in
-China and 1:300 in the U.S.A. Switches concentrate the control over this power
-more effectively than whips ever could. The social distribution of control over
-power inputs has been radically changed. If capital means the power to make
-effective change, power inflation has reduced most people to paupers.
+In modern society, energy conversion enormously exceeds the body power
+of all men. Manpower stands to mechanical power in a ratio of 1:15 in
+China and 1:300 in the U.S.A. Switches concentrate the control over
+this power more effectively than whips ever could. The social
+distribution of control over power inputs has been radically
+changed. If capital means the power to make effective change, power
+inflation has reduced most people to paupers.
 
 As tools get bigger, the number of
 potential operators declines. There are always fewer operators of cranes than of
@@ -2820,14 +2827,14 @@ privilege.
 
 It does not really matter if forced obsolescence becomes destructive
 of old models or of old functions, if Ford discontinues the
-distribution of spare parts for its 1955****model, or if the police
-rule old cars off the road because they lack features that safety
-lobbyists have made standard. Renewal is intrinsic to the industrial
-mode of production coupled to the ideology of progress. Products
-cannot be improved unless huge machines are _retooled--and _in the
-technical sense engineers have given this word. To make this pay, huge
-markets must be created for the new model. The most effective way to
-open a market is to identify the use of what is new as an important
+distribution of spare parts for its 1955 model, or if the police rule
+old cars off the road because they lack features that safety lobbyists
+have made standard. Renewal is intrinsic to the industrial mode of
+production coupled to the ideology of progress. Products cannot be
+improved unless huge machines are _retooled--and _in the technical
+sense engineers have given this word. To make this pay, huge markets
+must be created for the new model. The most effective way to open a
+market is to identify the use of what is new as an important
 privilege. If this identification succeeds, the old model is devalued
 and the self-interest of the consumer is wedded to the ideology of
 never-ending and progressive consumption.  Individuals are socially
@@ -3100,28 +3107,34 @@ is conditioned by the consensus in a community about the level of its freedom as
 a concrete option of its civilization.
 
 Transportation beyond bicycle speeds demands power inputs from the
-environment. Velocity translates directly into power, and soon power needs
-increase exponentially. In the United States, 22 percent of the energy converted
-drives vehicles, and another 10 percent keeps roads open for them. The amount of
-energy is comparable to the total energy--except for domestic heating-required
-for the combined economies of India and China. The energy used up in the United
-States for the sole purpose of driving vehicles built to accelerate beyond
-bicycle speed would suffice to add auxiliary motors to about twenty times that
-many vehicles for people all over the world who want to move at bicycle speeds
-and do not or cannot push the pedals because they are sick or old, or because
-they want to transport a heavy load or move over a great distance, or because
-they just want to relax. Simply on the basis of equal distribution on a
-world-wide scale, speeds above those attained by bicycles could be ruled out. It
-is of course mere fantasy to assume an egalitarian consensus sufficiently strong
-to accept such a proposal. At closer inspection though, many communities will find that the very same
-speed limit necessary for equal distribution of mobility is also very close to
-the optimum velocity giving maximum value to community life. At 20 mph constant
-speed Phileas Fogg could have made his trip around the world in half of eighty
-days. Simulation studies would be useful for exploring imaginative policies that
-seek optimal liberty with convivial power tools. To whose advantage would
-Calcutta's traffic flow stabilize if speeds were limited to 10 mph? What price
-would Peru's military pay for limiting the nation's speed to 20****mph? What gains in equality, activity, health, and freedom would result from
-limiting all other vehicles to the speed of bicycles and sailing ships?
+environment. Velocity translates directly into power, and soon power
+needs increase exponentially. In the United States, 22 percent of the
+energy converted drives vehicles, and another 10 percent keeps roads
+open for them. The amount of energy is comparable to the total
+energy--except for domestic heating-required for the combined
+economies of India and China. The energy used up in the United States
+for the sole purpose of driving vehicles built to accelerate beyond
+bicycle speed would suffice to add auxiliary motors to about twenty
+times that many vehicles for people all over the world who want to
+move at bicycle speeds and do not or cannot push the pedals because
+they are sick or old, or because they want to transport a heavy load
+or move over a great distance, or because they just want to
+relax. Simply on the basis of equal distribution on a world-wide
+scale, speeds above those attained by bicycles could be ruled out. It
+is of course mere fantasy to assume an egalitarian consensus
+sufficiently strong to accept such a proposal. At closer inspection
+though, many communities will find that the very same speed limit
+necessary for equal distribution of mobility is also very close to the
+optimum velocity giving maximum value to community life. At 20 mph
+constant speed Phileas Fogg could have made his trip around the world
+in half of eighty days. Simulation studies would be useful for
+exploring imaginative policies that seek optimal liberty with
+convivial power tools. To whose advantage would Calcutta's traffic
+flow stabilize if speeds were limited to 10 mph? What price would
+Peru's military pay for limiting the nation's speed to 20 mph? What
+gains in equality, activity, health, and freedom would result from
+limiting all other vehicles to the speed of bicycles and sailing
+ships?
 
 Negative returns are not unique to transportation. Ninety percent of all
 medical care for patients with terminal diseases is unrelated to their health;
@@ -3312,11 +3325,13 @@ members will live.
 
 ### 2. _The Rediscovery of Language_
 
-Between 1830****and 1850 a dozen inventors formulated the law of the
-conservation of energy. Most of them were engineers, and independently from each
-other they redefined the floating life force of the universe in terms of work
-machines could perform. Measurements that could be taken in the laboratory
-became the scale by which the mysterious cosmic nexus--called _vis viva _for centuries--could henceforth be defined.
+Between 1830 and 1850 a dozen inventors formulated the law of the
+conservation of energy. Most of them were engineers, and independently
+from each other they redefined the floating life force of the universe
+in terms of work machines could perform. Measurements that could be
+taken in the laboratory became the scale by which the mysterious
+cosmic nexus--called _vis viva_ for centuries--could henceforth be
+defined.
 
 During the same period industry successfully competed with other modes of
 production for the first time. Industrial performance became the scale according
@@ -3748,7 +3763,7 @@ society and learn how to use them to establish and protect convivial life where
 it emerges. Such procedures may sound idealistic at the present moment. This is
 not proof that they cannot become effective as the present crisis deepens.
 
-1\. _Myths and Majorities_
+### 1. _Myths and Majorities_
 
 The ultimate obstacle to the restructuring of society is not the lack of
 information about which limits are needed, nor the lack
@@ -3782,7 +3797,7 @@ demanding attention and partisan action; the second is the existence of new
 �lites which can provide an interpretative framework for new-and hitherto
 unexpected-alignments of interest.
 
-2\. _From Breakdown to Chaos_
+### 2. _From Breakdown to Chaos_
 
 I can only conjecture on how the breakdown of industrial society will
 ultimately become a critical issue. But I can make rather firm
@@ -3876,7 +3891,7 @@ share of power within the structure. In the weakened labor market during the
 Second World War, industry could not do without black labor. The blacks began to
 assert their power.
 
-3\. _Insight into Crisis_
+### 3. _Insight into Crisis_
 
 Forces tending to limit production are already at work within society.
 Public, counterfoil research can significantly help these individuals become
@@ -3937,7 +3952,7 @@ recuperation of the formal structure of law, or participatory
 socialism or a return to the spirit of the _Fueros de Espa�a, _is
 merely a matter of labeling.
 
-4\. _Sudden Change_
+### 4. _Sudden Change_
 
 When I speak about emerging interest groups and their preparation, I am not
 speaking of action groups, or of a church, or of new kinds of experts. I am
@@ -4063,16 +4078,16 @@ of conviviality.
 [4]: #ChapterIII
 [5]: #ChapterIV
 [6]: #ChapterV
-[7]: #bd
-[8]: #rm
-[9]: #op
-[10]: #po
-[11]: #ob
-[12]: #fr
-[13]: #de
-[14]: #re
-[15]: #le
-[16]: #my
-[17]: #br
-[18]: #in
-[19]: #su
+[7]: #1-biological-degradation
+[8]: #2-radical-monopoly
+[9]: #3-overprogramming
+[10]: #4-polarization
+[11]: #5-obsolescence
+[12]: #6-frustration
+[13]: #1-the-demythologization-of-science
+[14]: #2-the-rediscovery-of-language
+[15]: #3-the-recovery-of-legal-procedure
+[16]: #1-myths-and-majorities
+[17]: #2-from-breakdown-to-chaos
+[18]: #3-insight-into-crisis
+[19]: #4-sudden-change
