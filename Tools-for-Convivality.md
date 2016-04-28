@@ -22,7 +22,7 @@ III. [The Multiple Balance][4]
 3. [_Overprogramming_][7]
 4. [_Polarization_][8]
 5. [_Obsolescence_][9]
-6. [_Frustration_][[10]
+6. [_Frustration_][10]
 
 IV. [Recovery][11]
 
@@ -30,7 +30,7 @@ IV. [Recovery][11]
 2. [_The Rediscovery of Language_][13]
 3. [_The Recovery of Legal Procedure_][14]
 
-[V Political Inversion][15]
+V. [Political Inversion][15]
 
 1. [_Myths and Majorities_][16]
 2. [_From Breakdown to Chaos_][17]
