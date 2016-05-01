@@ -6,3 +6,8 @@
 * [[John Horton Conway]]
 * [[Herbert Alexander Simon]]
 * [[Rick Falkvinge]]
+
+## Notable Others
+* [[Alexander Bloom]]
+* [[Edward O Wilson]]
+

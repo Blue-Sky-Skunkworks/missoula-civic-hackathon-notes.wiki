@@ -9,8 +9,13 @@
 * <a href="http://opentreemap.github.io/" target="_blank">http://opentreemap.github.io/</a>
 
 ### Existing Harvesting/Gleaning Organizations
+*****
 
-There is an extensive listing of municipal gleaning operations listed at
+**Branching off the Falling Fruit App**
+
+* [Atlanta, GA - Concrete Jungle](https://www.concrete-jungle.org)
+
+**Municipal Gleaning Operations**
 
 * [Northern California - Village Harvest](http://www.villageharvest.org/about)
 * http://www.villageharvest.org/harvestingdirectory
