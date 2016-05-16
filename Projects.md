@@ -1,5 +1,11 @@
 ## Potential Projects for The Missoula Civic Hackathon
 
+### Deploying Open Referral resource database
+
+:computer: 
+
+Deploying open-source resource database with local resources for Missoulians about financial help, healthcare, housing, and other areas. This project could deploy [Open Referral on GitHub](https://github.com/codeforamerica/OpenReferral), and be based on a similar [smc-connect](http://www.smc-connect.org/).
+
 ### Managing the Urban Forest
 
 :evergreen_tree: :deciduous_tree:
