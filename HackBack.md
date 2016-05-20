@@ -30,9 +30,9 @@
 
 
 
---[ 1 - Introduction ]----------------------------------------------------------
+# 1 - Introduction
 
-You'll notice the change in language since the last edition [1]. The
+You'll notice the change in language since the [last edition][1]. The
 English-speaking world already has tons of books, talks, guides, and
 info about hacking. In that world, there's plenty of hackers better than me,
 but they misuse their talents working for "defense" contractors, for intelligence
@@ -42,16 +42,16 @@ remains in its aesthetics - the rest has been assimilated. At least they can
 wear a t-shirt, dye their hair blue, use their hacker names, and feel like
 rebels while they work for the Man.
 
-You used to have to sneak into offices to leak documents [2]. You used to need
-a gun to rob a bank. Now you can do both from bed with a laptop in hand [3][4].
-Like the CNT said after the Gamma Group hack: "Let's take a step forward with
-new forms of struggle" [5]. Hacking is a powerful tool, let's learn and fight!
+You used to have to sneak into offices to [leak documents][2]. You used to need
+a gun to rob a bank. Now you can do both from bed with a [laptop][3] in [hand][4].
+Like the CNT said after the Gamma Group hack: ["Let's take a step forward with new forms of struggle"][5].
+Hacking is a powerful tool, let's learn and fight!
 
-[1] http://pastebin.com/raw.php?i=cRYvK4jb
-[2] https://en.wikipedia.org/wiki/Citizens%27_Commission_to_Investigate_the_FBI
-[3] http://www.aljazeera.com/news/2015/09/algerian-hacker-hero-hoodlum-150921083914167.html
-[4] https://securelist.com/files/2015/02/Carbanak_APT_eng.pdf
-[5] http://madrid.cnt.es/noticia/consideraciones-sobre-el-ataque-informatico-a-gamma-group
+[1]: http://pastebin.com/raw.php?i=cRYvK4jb
+[2]: https://en.wikipedia.org/wiki/Citizens%27_Commission_to_Investigate_the_FBI
+[3]: http://www.aljazeera.com/news/2015/09/algerian-hacker-hero-hoodlum-150921083914167.html
+[4]: https://securelist.com/files/2015/02/Carbanak_APT_eng.pdf
+[5]: http://madrid.cnt.es/noticia/consideraciones-sobre-el-ataque-informatico-a-gamma-group
 
 
 --[ 2 - Hacking Team ]----------------------------------------------------------
