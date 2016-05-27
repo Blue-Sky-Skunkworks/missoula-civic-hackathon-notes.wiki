@@ -24,6 +24,8 @@ are doing.
 
 <span class="icon" onclick="page('/wiki/Mailing-List');">:incoming_envelope:</span> Join the [[Mailing List]].
 
+Like us on [Facebook](https://www.facebook.com/MissoulaCivicHackathon/)
+
 <div style="height:30px;"></div>
 <center>
 Happy Hacking!

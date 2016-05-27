@@ -1,0 +1,21 @@
+### Deploying Open Referral resource database
+
+:computer: 
+
+One of the [[projects]] for the Hackathon could be deploying open-source resource database with local resources for Missoulians about financial help, healthcare, housing, and other areas. This project could deploy [Open Referral on GitHub](https://github.com/codeforamerica/OpenReferral), and be based on a similar [smc-connect](http://www.smc-connect.org/).
+
+Here are some resources for that project:
+
+* An [article](http://technical.ly/dc/2015/04/21/greg-bloom-open-referral-project/) about the Open Referral initiative. They're on GitHub here: https://github.com/codeforamerica/OpenReferral
+
+* A [YouTube video](https://youtu.be/f4AOYkXMDCg) explaining the need for Open Referral
+
+* An example of an area that has used their standards is San Mateo County, California: http://www.smc-connect.org/
+That project is also open source on GitHub. We could just redeploy it in Missoula.
+
+* [The Open Referral Google Group](https://groups.google.com/forum/#!forum/openreferral)
+
+Style is an important aspect of this type of database. Here is info on the AIRS Style Guide, which is pretty much the industry standard: https://openreferral.org/the-2016-airs-style-guide-newly-open-sourced/
+
+AIRS also has a human services taxonomy. Currently, that taxonomy is proprietary, but there are some alternatives, such as Open Eligibility: https://github.com/auntbertha/openeligibility
+
