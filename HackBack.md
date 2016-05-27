@@ -184,7 +184,7 @@ Some tools and techniques are:
 1) Google
 
    A lot of interesting things can be found with a few well-chosen search
-   queries. For example, the identity of DPR [1]. The bible of Google hacking
+   queries. For example, the identity of [DPR][1]. The bible of Google hacking
    is the book "Google Hacking for Penetration Testers". You can find a short
    summary in [Spanish][2].
 
