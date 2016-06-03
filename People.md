@@ -5,6 +5,7 @@
 * [[Charles Babbage]]
 * [[John Horton Conway]]
 * [[Herbert Alexander Simon]]
+* [[Andrew Tridgell]]
 * [[Rick Falkvinge]]
 
 ## Notable Others
