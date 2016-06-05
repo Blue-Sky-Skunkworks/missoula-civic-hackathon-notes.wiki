@@ -7,6 +7,7 @@
 * [[Herbert Alexander Simon]]
 * [[Andrew Tridgell]]
 * [[Rick Falkvinge]]
+* [[Richard Stallman]]
 
 ## Notable Others
 * [[Alexander Bloom]]
