@@ -271,7 +271,7 @@ custom, extended kinship, contract and alliance, spiritual affinities,
 etc. (American Indian society preserves certain aspects of this
 structure even now.)
 
-In our own post-Spectacular Society of Simulation many forces are
+ In our own post-Spectacular Society of Simulation many forces are
 working--largely invisibly--to phase out the nuclear family and bring
 back the band. Breakdowns in the structure of Work resonate in the
 shattered "stability" of the unit-home and unit-family. One's "band"
@@ -301,7 +301,7 @@ accumulated--a coup d'etat, a mapping of the year, a seizure of time
 itself, turning the organic cosmos into a clockwork universe. The
 death of the festival.
 
-Participants in insurrection invariably note its festive aspects, even
+ Participants in insurrection invariably note its festive aspects, even
 in the midst of armed struggle, danger, and risk. The uprising is like
 a saturnalia which has slipped loose (or been forced to vanish) from
 its intercalary interval and is now at liberty to pop up anywhere or
@@ -312,7 +312,7 @@ power" (to borrow occultist metaphors) which localize the TAZ
 spatio-temporally, or at least help to define its relation to moment
 and locale.
 
-The media invite us to "come celebrate the moments of your life" with
+ The media invite us to "come celebrate the moments of your life" with
 the spurious unification of commodity and spectacle, the famous
 *non-event* of pure representation. In response to this obscenity we
 have, on the one hand, the spectrum of *refusal* (chronicled by the
@@ -324,7 +324,7 @@ manifestation of it, appropriate to an age which offers TVs and
 telephones as ways to "reach out and touch" other human beings, ways
 to "Be There!"
 
-Pearl Andrews was right: the dinner party is already "the seed of the
+ Pearl Andrews was right: the dinner party is already "the seed of the
 new society taking shape within the shell of the old" (IWW
 Preamble). The sixties-style "tribal gathering," the forest conclave
 of eco-saboteurs, the idyllic Beltane of the neo-pagans, anarchist
@@ -337,7 +337,7 @@ always "open" because it is not "ordered"; it may be planned, but
 unless it "*happens*" it's a failure. The element of spontaneity is
 crucial.
 
-The essence of the party: face-to-face, a group of humans synergize
+ The essence of the party: face-to-face, a group of humans synergize
 their efforts to realize mutual desires, whether for good food and
 cheer, dance, conversation, the arts of life; perhaps even for erotic
 pleasure, or to create a communal artwork, or to attain the very
@@ -361,7 +361,7 @@ opened a multi-perspectived post- ideological worldview able to move
 Taoism-- able to see for the first time through eyes like some golden
 insect's, each facet giving a view of an entirely other world.
 
-But this vision was attained at the expense of inhabiting an epoch
+ But this vision was attained at the expense of inhabiting an epoch
 where speed and "commodity fetishism" have created a tyrannical false
 unity which tends to blur all cultural diversity and individuality, so
 that "one place is as good as another." This paradox creates
@@ -378,7 +378,7 @@ living through our automobiles, our vacations, our TVs, books, movies,
 telephones, changing jobs, changing "lifestyles," religions, diets,
 etc., etc.
 
-Psychic nomadism as a *tactic*, what Deleuze & Guattari metaphorically
+ Psychic nomadism as a *tactic*, what Deleuze & Guattari metaphorically
 call "the war machine," shifts the paradox from a passive to an active
 and perhaps even "violent" mode.  "God"'s last throes and deathbed
 rattles have been going on for such a long time--in the form of
@@ -391,7 +391,7 @@ black tents under the desert stars, interzones, hidden fortified oases
 along secret caravan routes, "liberated" bits of jungle and bad-land,
 no-go areas, black markets, and underground bazaars.
 
-These nomads chart their courses by strange stars, which might be
+ These nomads chart their courses by strange stars, which might be
 luminous clusters of data in cyberspace, or perhaps
 hallucinations. Lay down a map of the land; over that, set a map of
 political change; over that, a map of the Net, especially the
