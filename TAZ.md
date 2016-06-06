@@ -701,7 +701,7 @@ the computer as the tool par excellence.  Now I'm waiting for the
 hackers to prove I'm right, that my intuition is valid. Where are my
 turnips?
 
-# Gone to Croatan
+### Gone to Croatan
 
 WE HAVE NO DESIRE to define the TAZ or to elaborate dogmas about how
 it *must* be created. Our contention is rather that it has been
