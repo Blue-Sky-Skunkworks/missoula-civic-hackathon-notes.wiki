@@ -1,6 +1,6 @@
-## Electronics Waste
-
 :recycle:
+
+## Electronics Waste
 
 The wicked sharp and generous people at
 [Opportunity E-Cycling](https://www.opportunityecycling.org/), out
