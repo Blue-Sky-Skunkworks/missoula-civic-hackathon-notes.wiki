@@ -1,6 +1,6 @@
 ## Electronics Waste
 
-:universal_recycling_symbol:
+:recycle:
 
 The wicked sharp and generous people at
 [Opportunity E-Cycling](https://www.opportunityecycling.org/), out
