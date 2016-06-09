@@ -77,8 +77,8 @@ second Missoula Civic Hackathon.
     - 3 optical drives
 
 #### Floppy Drives
-    - Dell
-        - 1 4702Pa01
+- Dell
+    - 1 4702Pa01
 
 #### Mice
 
