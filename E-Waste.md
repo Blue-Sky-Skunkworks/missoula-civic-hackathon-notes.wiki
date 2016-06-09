@@ -12,6 +12,13 @@ second Missoula Civic Hackathon.
 
 ### One Man's Junk
 
+#### Condition Indicators
+
+- Just works :relieved_face:
+- Partially functional :hammer_and_pick:
+- Scrap :cross_mark:
+- Hazardous material :skull_and_crossbones:
+
 #### Printers
 
 - Okidata Microline 590
