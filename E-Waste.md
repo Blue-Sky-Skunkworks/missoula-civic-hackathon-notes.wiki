@@ -14,10 +14,10 @@ second Missoula Civic Hackathon.
 
 #### Condition Indicators
 
-- Just works :relieved_face:
-- Partially functional :hammer_and_pick:
-- Scrap :cross_mark:
-- Hazardous material :skull_and_crossbones:
+- Apparently works :relieved:
+- Partially functional :nut_and_bolt:
+- Scrap :bomb:
+- Hazardous material :skull:
 
 #### Printers
 
