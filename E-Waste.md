@@ -10,6 +10,7 @@ second Missoula Civic Hackathon.
 
 ### One Man's Junk
 
+#### Printers
 
-
+- Okidata Microline 590 [manual](http://my.okidata.com/Mandown.nsf/2679e2b658971ba585256ba00063319a/b9c8ca628ac12bf285256ba60063b9fa/$FILE/efsp590_591_UG.pdf)
 
