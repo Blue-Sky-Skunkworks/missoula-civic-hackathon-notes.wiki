@@ -12,5 +12,7 @@ second Missoula Civic Hackathon.
 
 #### Printers
 
-- Okidata Microline 590 [manual](http://my.okidata.com/Mandown.nsf/2679e2b658971ba585256ba00063319a/b9c8ca628ac12bf285256ba60063b9fa/$FILE/efsp590_591_UG.pdf)
+- Okidata Microline 590
+    - [manufacturer's manual](http://my.okidata.com/Mandown.nsf/2679e2b658971ba585256ba00063319a/b9c8ca628ac12bf285256ba60063b9fa/$FILE/efsp590_591_UG.pdf)
+    - [manual on github](https://github.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/blob/master/manuals/Okidata_Microline_590_591_UG.pdf)
 
