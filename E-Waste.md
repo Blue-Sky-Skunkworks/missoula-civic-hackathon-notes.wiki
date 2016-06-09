@@ -1,5 +1,5 @@
 ## Electronics Waste
-:2672:
+:u2672:
 
 The wicked sharp and generous people at
 [Opportunity E-Cycling](https://www.opportunityecycling.org/), out
