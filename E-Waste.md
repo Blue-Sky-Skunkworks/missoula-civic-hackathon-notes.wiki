@@ -8,7 +8,7 @@ of their “waste” stream. This page is the initial attempt to document
 our first look and the potential uses for the equipement during the
 second Missoula Civic Hackathon.
 
-### One Man's Junk
+### One Man's Junk :2672:
 
 #### Printers
 
