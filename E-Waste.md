@@ -27,4 +27,46 @@ second Missoula Civic Hackathon.
     - [Epson LQ-300](https://cdn.rawgit.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/master/manuals/lq300_pq.pdf)
     - [Epson ESC/P Reference Manual](https://cdn.rawgit.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/master/manuals/escp2ref.pdf)
 
+#### Laptops
 
+- ThinkPads: lonovo/IBM
+    - 1 4299-36U
+    - 1 6370-A49
+    - 1 2613-CT0
+    - 1 2687-DDU
+    - 1 2647-8AU
+    - docking stations
+	- 4 2504 (2 keys)
+	- 2 2505
+- MacBook pro
+    - 17" (2006)
+
+#### Batteries
+
+- Laptop
+- Lead-acid
+
+#### Optical Drives
+
+#### Mice
+
+- Optical
+- Ball
+
+#### Routers
+
+- WiFi
+- Other
+
+#### Switches
+
+- NetGear
+- Other
+
+#### Miscellaneous
+
+- Speakers
+- Heatsink
+- Cables
+- Fans
+- Cables
