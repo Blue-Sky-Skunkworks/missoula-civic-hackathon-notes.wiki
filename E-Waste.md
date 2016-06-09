@@ -24,4 +24,7 @@ second Missoula Civic Hackathon.
 - Okidata Microline 590
     - [manufacturer's manual](http://my.okidata.com/Mandown.nsf/2679e2b658971ba585256ba00063319a/b9c8ca628ac12bf285256ba60063b9fa/$FILE/efsp590_591_UG.pdf)
     - [manual on github](https://cdn.rawgit.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/master/manuals/Okidata_Microline_590_591_UG.pdf)
+    - [Epson LQ-300](https://cdn.rawgit.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/master/manuals/lq300_pq.pdf)
+    - [Epson ESC/P Reference Manual](https://cdn.rawgit.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/master/manuals/escp2ref.pdf)
+
 
