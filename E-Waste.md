@@ -36,8 +36,8 @@ second Missoula Civic Hackathon.
     - 1 2687-DDU
     - 1 2647-8AU
     - docking stations
-	- 4 2504 (2 keys)
-	- 2 2505
+        - 4 2504 (2 keys)
+        - 2 2505
 - MacBook pro
     - 17" (2006)
 
