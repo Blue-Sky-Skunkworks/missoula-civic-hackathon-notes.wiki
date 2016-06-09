@@ -1,4 +1,5 @@
 ## Electronics Waste
+:2672:
 
 The wicked sharp and generous people at
 [Opportunity E-Cycling](https://www.opportunityecycling.org/), out
@@ -8,7 +9,7 @@ of their “waste” stream. This page is the initial attempt to document
 our first look and the potential uses for the equipement during the
 second Missoula Civic Hackathon.
 
-### One Man's Junk :2672:
+### One Man's Junk
 
 #### Printers
 
