@@ -20,4 +20,6 @@ second Missoula Civic Hackathon.
     - [Epson LQ-300](https://cdn.rawgit.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/master/manuals/lq300_pq.pdf)
     - [Epson ESC/P Reference Manual](https://cdn.rawgit.com/Blue-Sky-Skunkworks/missoula-civic-hackathon-notes/master/manuals/escp2ref.pdf)
 
+#### Epson ESC/P
 
+http://lprng.sourceforge.net/DISTRIB/RESOURCES/PPD/epson.htm
