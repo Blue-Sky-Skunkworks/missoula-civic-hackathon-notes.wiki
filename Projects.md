@@ -181,7 +181,7 @@ information, for their help in developing a new
 
 :moneybag: :currency_exchange: :bank: :atm: :slot_machine: :credit_card: :money_with_wings: :dollar: :pound: :euro: :yen:
 
-I think that *local financing *is a key focus area. Without understanding
+I think that *local financing* is a key focus area. Without understanding
 and reorganizing the capital flows through this town, the other listed
 issues cannot be properly catalyzed.
 
