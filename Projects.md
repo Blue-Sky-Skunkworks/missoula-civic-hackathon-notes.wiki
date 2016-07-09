@@ -2,7 +2,7 @@
 
 ### Deploying Open Referral resource database
 
-:computer: 
+:computer:
 
 Deploying open-source [[resource database]] with local resources for Missoulians about financial help, healthcare, housing, and other areas. This project could deploy [Open Referral on GitHub](https://github.com/codeforamerica/OpenReferral), and be based on a similar [smc-connect](http://www.smc-connect.org/).
 
@@ -175,9 +175,6 @@ etc.
 Montana FWP is asking anglers and those interested in fish
 information, for their help in developing a new
 [fisheries information site](http://fwp.mt.gov/fishing/mFish/).
-
-I wonder if we can get the database, or if we'll have to scrape the
-web portal?
 
 
 ### Local Financing
