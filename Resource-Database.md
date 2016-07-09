@@ -17,5 +17,12 @@ That project is also open source on GitHub. We could just redeploy it in Missoul
 
 Style is an important aspect of this type of database. Here is info on the AIRS Style Guide, which is pretty much the industry standard: https://openreferral.org/the-2016-airs-style-guide-newly-open-sourced/
 
-AIRS also has a human services taxonomy. Currently, that taxonomy is proprietary, but there are some alternatives, such as Open Eligibility: https://github.com/auntbertha/openeligibility
+With so many resources, it's important to organize them according to a taxonomy. AIRS also has a human services taxonomy. Currently, that taxonomy is proprietary, but there are some alternatives, such as Open Eligibility: https://github.com/auntbertha/openeligibility
 
+Data on the site should adhere to the OpenReferral Human Services Data Specification v1.0: https://github.com/codeforamerica/OpenReferral/blob/master/Human%20Services%20Data%20Specification%20%20v1.0.md#csv
+
+## Project Updates
+
+At the June 18 Missoula Civic Hackathon, several participants worked on redeploying the San Mateo County website for Missoula. As of June 23, we have a redeploy here: https://harold-ohana-web.herokuapp.com/
+
+The next step will be to remove the San Mateo County community resource data and add some Missoula County data.
