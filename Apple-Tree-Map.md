@@ -28,7 +28,7 @@ Here are a few listed:
   [Neighborhood Harvest](https://neighborhoodharvestashland.wordpress.com/)
   is an organization dedicated to harvesting fruit and nuts that would
   otherwise go to waste from people's yards in and around Ashland.
-  (541) 488-8777, info@neighborhoodharvest.org
+  (541) 708-1807, info@neighborhoodharvest.org
 
 * Portland, OR:
   [Portland Fruit Tree Project](http://portlandfruit.org/) is a
