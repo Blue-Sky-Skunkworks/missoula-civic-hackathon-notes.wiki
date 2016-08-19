@@ -2,9 +2,11 @@
 
 :computer: 
 
-One of the [[projects]] for the Hackathon could be deploying open-source resource database with local resources for Missoulians about financial help, healthcare, housing, and other areas. This project could deploy [Open Referral on GitHub](https://github.com/codeforamerica/OpenReferral), and be based on a similar [smc-connect](http://www.smc-connect.org/).
+In June, the Missoula Civic Hackathon redeployed [smc-connect](http://www.smc-connect.org/) as [Missoula Connect](http:/http://missoulaconnect.herokuapp.com/).
 
 Here are some resources for that project:
+
+* The GitHub repos for the [Ohana-API redeploy](https://github.com/JordanLyons/ohana-api) and the [Ohana Web Search Redeploy](https://github.com/JordanLyons/ohana-web-search)
 
 * An [article](http://technical.ly/dc/2015/04/21/greg-bloom-open-referral-project/) about the Open Referral initiative. They're on GitHub here: https://github.com/codeforamerica/OpenReferral
 
